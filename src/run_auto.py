@@ -56,11 +56,63 @@ def _run(script, args, label):
     if DRY:
         print("    [DRY] 실제 실행 생략")
         return 0
-    return subprocess.run(
+    proc = subprocess.Popen(
         [PY, str(SRC / script)] + args,
         cwd=str(ROOT),
         env={**os.environ, "PYTHONIOENCODING": "utf-8", "PYTHONUNBUFFERED": "1"},
-    ).returncode
+        stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace",
+    )
+    # 자식 출력을 한 줄씩 받아 sys.stdout 으로 내보낸다 — 수동 실행이면 __main__ 에서 stdout 이 콘솔+파일 Tee 라
+    # 콘솔에 보이는 동시에 logs/pipeline_manual.log 에도 남는다 (2026-11-30: 수동 실행 실패 단계가 추적 불가했던 문제)
+    for line in proc.stdout:
+        print(line, end="")
+    proc.wait()
+    sys.stdout.flush()
+    return proc.returncode
+
+
+SKIPPED_RC = 3   # run_daily_update: 다른 파이프라인이 잠금을 쥐고 있어 건너뜀 (실패 아님)
+
+
+class _Tee:
+    """콘솔과 로그 파일에 동시에 쓰는 stdout 대체물 (수동 실행 전용)."""
+
+    def __init__(self, *streams):
+        self._streams = streams
+
+    def write(self, s):
+        for st in self._streams:
+            try:
+                st.write(s)
+            except Exception:
+                pass
+        return len(s)
+
+    def flush(self):
+        for st in self._streams:
+            try:
+                st.flush()
+            except Exception:
+                pass
+
+    def isatty(self):
+        return False
+
+
+def _enable_manual_log():
+    """콘솔(수동 실행)일 때만 logs/pipeline_manual.log 에 함께 기록. 스케줄 실행은 bat 이 pipeline_task.log 로 리다이렉트."""
+    try:
+        if not sys.stdout.isatty():
+            return
+        from datetime import datetime
+        log_dir = ROOT / "logs"
+        log_dir.mkdir(exist_ok=True)
+        f = open(log_dir / "pipeline_manual.log", "a", encoding="utf-8")
+        sys.stdout = _Tee(sys.stdout, f)
+        sys.stderr = _Tee(sys.stderr, f)
+        print(f"\n===== {datetime.now():%Y-%m-%d %H:%M:%S} run_auto START (manual, {' '.join(sys.argv[1:]) or 'no args'}) =====")
+    except Exception as e:  # 로그 파일 문제로 수동 실행이 막히면 안 됨
+        print(f"[안내] 수동 실행 로그 파일을 열지 못해 콘솔에만 출력합니다: {e}")
 
 
 def main():
@@ -80,6 +132,7 @@ def main():
     print(f"  판단 → 전체갱신: {'예' if full_due else '아니오(일일만)'} / 월간수입: {'예' if import_due else '아니오'} / 월간ML: {'예' if ml_due else '아니오'}")
 
     failed = []   # 실패 단계 — 종료 코드로 노출해 작업 스케줄러 '마지막 실행 결과'에 드러나게 함
+    skipped = []  # 다른 실행이 잠금을 쥐고 있어 건너뜀 (그쪽이 같은 일을 하므로 실패로 보지 않음)
 
     # 1) 일일 또는 전체
     if full_due:
@@ -87,10 +140,15 @@ def main():
         if rc == 0 and not DRY:
             _mark("last_full.txt")
             _mark("last_import.txt")   # --full은 식약처 수입 포함 → 월간 수입도 충족
+        elif rc == SKIPPED_RC:
+            skipped.append("전체 갱신")
         elif rc != 0:
             failed.append("전체 갱신")
     else:
-        if _run("run_daily_update.py", [], "일일 갱신 (미트박스·한우)") != 0:
+        rc = _run("run_daily_update.py", [], "일일 갱신 (미트박스·한우)")
+        if rc == SKIPPED_RC:
+            skipped.append("일일 갱신")
+        elif rc != 0:
             failed.append("일일 갱신")
 
     # 1-2) 월초 수입 갱신 (--full이 안 돈 경우에만 — 전월 수입 KMTA→식약처 보완)
@@ -98,6 +156,8 @@ def main():
         rc = _run("run_daily_update.py", ["--monthly"], "월간 수입 갱신 (전월 — KMTA→식약처 보완)")
         if rc == 0 and not DRY:
             _mark("last_import.txt")
+        elif rc == SKIPPED_RC:
+            skipped.append("월간 수입 갱신")
         elif rc != 0:
             failed.append("월간 수입 갱신")
 
@@ -110,6 +170,8 @@ def main():
             failed.append("월간 ML")
 
     print(f"\n{'='*64}\n[완료] 스마트 자동실행 종료. 상세는 위 로그·현황판 참고.")
+    if skipped:
+        print(f"[안내] 건너뜀: {', '.join(skipped)} — 다른 파이프라인 실행(수동/스케줄)이 같은 작업을 수행 중이었습니다 (실패 아님)")
     if failed:
         print(f"[!] 실패 포함: {', '.join(failed)} — 위 로그의 [FAIL] 항목 확인 (종료 코드 1)")
     print("=" * 64)
@@ -117,4 +179,9 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    _enable_manual_log()
+    _rc = main()
+    from datetime import datetime as _dt
+    print(f"===== {_dt.now():%Y-%m-%d %H:%M:%S} run_auto END (exit {_rc}) =====")
+    sys.stdout.flush()
+    sys.exit(_rc)

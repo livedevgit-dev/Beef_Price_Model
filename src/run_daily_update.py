@@ -941,5 +941,7 @@ if __name__ == "__main__":
         with pipeline_lock(PROJECT_ROOT / "data" / ".run_state" / "pipeline.lock", wait_sec=20 * 60):
             main()
     except PipelineLocked as e:
-        print(f"[중단] {e}")
-        raise SystemExit(1)
+        # 다른 실행(예: 바탕화면 수동 실행)이 같은 일을 하고 있는 것이므로 '실패'가 아니라 '건너뜀' — 종료 코드 3 으로 구분
+        # (2026-11-30: 수동 08:06 + 스케줄 08:08 겹침 → 스케줄이 20분 대기 후 exit 1 로 '실패'처럼 보였음)
+        print(f"[건너뜀] {e}")
+        raise SystemExit(3)
