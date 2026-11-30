@@ -50,7 +50,7 @@ load_dotenv()
 
 BASE_URL = "https://quickstats.nass.usda.gov/api/api_GET/"
 INITIAL_YEAR = 2019
-REQUEST_TIMEOUT = 60
+REQUEST_TIMEOUT = 45   # 정상 응답은 수 초. 2026-11-30 API 장애 때 60초×3회×3시리즈=9분 소요 → 45초×2회, 무응답 시 즉시 중단
 
 # 우선 수집할 ON FEED 시리즈(가장 확실한 것부터). 첫 실행 결과로 확정·확장.
 SHORT_DESCS = [
@@ -84,13 +84,14 @@ def _fetch(api_key: str, short_desc: str) -> list[dict] | None:
         "year__GE": str(INITIAL_YEAR),
         "format": "JSON",
     }
-    for attempt in range(3):
+    for attempt in range(2):
         try:
             r = requests.get(BASE_URL, params=params, timeout=REQUEST_TIMEOUT, verify=VERIFY_SSL)
         except requests.RequestException as e:
             time.sleep(1.0)
-            if attempt == 2:
+            if attempt == 1:
                 print(f"   └ [예외] '{short_desc}': 연결 실패 ({type(e).__name__})")
+                _OUTAGE.append(type(e).__name__)
             continue
         if r.status_code != 200:
             # NASS 는 잘못된 필터/초과 시 JSON error 를 줌
@@ -166,6 +167,12 @@ def collect_cattle_on_feed() -> int:
     ok_series: set[str] = set()
     errors: list[str] = []
     for sd in SHORT_DESCS:
+        if _OUTAGE:
+            # Quick Stats 가 응답하지 않는 날(2026-11-30: 전 요청 ReadTimeout) — 남은 시리즈도 같은 결과이므로 바로 멈춰
+            # 파이프라인 전체를 수십 분 끌지 않는다. 월간 자료라 다음 실행에서 자연 복구된다.
+            print(f"   └ [중단] NASS API 무응답 — 남은 시리즈 건너뜀 ('{sd}')")
+            errors.append(sd)
+            continue
         recs = _fetch(api_key, sd)
         if recs is None:
             errors.append(sd)
@@ -205,9 +212,16 @@ def collect_cattle_on_feed() -> int:
         print("[안내] 수집된 Cattle on Feed 데이터가 없습니다 (시리즈명/키 확인 필요 — 위 로그 참조).")
 
     if errors:
+        if _OUTAGE and len(errors) == len(SHORT_DESCS):
+            # 서버 무응답은 우리 쪽 오류가 아니고 월간 자료라 다음 실행에서 복구 → 경고 후 정상 종료 (KMA 5xx 와 같은 정책)
+            print(f"[경고] NASS Quick Stats 무응답({_OUTAGE[0]}) — 이번 실행 수집 생략, 기존 값 유지. 다음 실행 때 재시도")
+            return 0
         print(f"[오류] 실패 시리즈 {len(errors)}개 (기존 값 유지): {errors}")
         return 1
     return 0
+
+
+_OUTAGE: list[str] = []   # 연결 실패(타임아웃 등) 기록 — 하나라도 생기면 남은 호출을 건너뜀
 
 
 if __name__ == "__main__":

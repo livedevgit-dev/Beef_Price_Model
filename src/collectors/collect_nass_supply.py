@@ -69,8 +69,9 @@ load_dotenv()
 # 상수
 # --------------------------------------------------------------------------
 BASE_URL = "https://quickstats.nass.usda.gov/api/api_GET/"
-REQUEST_TIMEOUT = 90
-RETRIES = 3
+REQUEST_TIMEOUT = 45   # 정상 응답은 수 초. 2026-11-30 API 장애 때 90초×3회×6호출로 수십 분 소요 → 45초×2회, 무응답 시 즉시 중단
+RETRIES = 2
+_OUTAGE: list[str] = []   # 연결 실패(타임아웃 등) 기록 — 하나라도 생기면 남은 호출을 건너뜀
 SLEEP_BETWEEN_CALLS = 0.5
 REFETCH_YEARS = 2                         # 증분 시 재수집 연도 수 (올해·작년)
 MIN_BACKFILL_YEAR = 1990
@@ -193,6 +194,7 @@ def _fetch_year(api_key: str, params: dict, year: int, label: str) -> list[dict]
         except requests.RequestException as e:
             if attempt == RETRIES - 1:
                 print(f"   └ [예외] {label} {year}: 연결 실패 ({type(e).__name__})")
+                _OUTAGE.append(type(e).__name__)
                 return None
             time.sleep(1.5)
             continue
@@ -331,6 +333,11 @@ def collect_nass_supply(backfill_from: int | None = None) -> int:
         seen: set[str] = set()
         failed = False
         for y in years:
+            if _OUTAGE:
+                # Quick Stats 무응답(2026-11-30) — 남은 호출도 같은 결과이므로 바로 멈춰 파이프라인을 끌지 않는다
+                print(f"   └ [중단] NASS API 무응답 — 남은 호출 건너뜀 ({label} {y}~)")
+                failed = True
+                break
             recs = _fetch_year(api_key, query["params"], y, label)
             time.sleep(SLEEP_BETWEEN_CALLS)
             if recs is None:
@@ -370,6 +377,10 @@ def collect_nass_supply(backfill_from: int | None = None) -> int:
         print("[안내] NASS 신규 데이터가 없습니다.")
 
     if errors:
+        if _OUTAGE and not new_rows:
+            # 서버 무응답은 우리 쪽 오류가 아니고 월·주간 자료라 다음 실행에서 복구 → 경고 후 정상 종료 (KMA 5xx 와 같은 정책)
+            print(f"[경고] NASS Quick Stats 무응답({_OUTAGE[0]}) — 이번 실행 수집 생략, 기존 값 유지. 다음 실행 때 재시도")
+            return 0
         print(f"[오류] NASS 수집 실패 {len(errors)}종 (기존 값 유지): {errors}")
         return 1
     return 0
