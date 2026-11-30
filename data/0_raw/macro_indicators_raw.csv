@@ -43213,7 +43213,7 @@
 2026-08-01,KR,kr_retail_dept,소매판매액지수 — 백화점,133.5,2020=100,M,ECOS
 2026-08-01,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),93.7,2020=100,M,ECOS
 2026-08-01,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,80.5,2020=100,M,ECOS
-2026-08-01,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,111.9,2020=100,M,ECOS
+2026-08-01,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,112.0,2020=100,M,ECOS
 2026-08-01,KR,kr_temp_avg,평균기온(전국대표),31.16,°C,D,KMA
 2026-08-01,KR,kr_temp_max,최고기온(전국대표),36.06,°C,D,KMA
 2026-08-01,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",183730.765,t,M,NASS
@@ -43500,7 +43500,7 @@
 2026-09-01,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,114.8,2020=100,M,ECOS
 2026-09-01,KR,kr_temp_avg,평균기온(전국대표),26.58,°C,D,KMA
 2026-09-01,KR,kr_temp_max,최고기온(전국대표),30.84,°C,D,KMA
-2026-09-01,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",181439.67,t,M,NASS
+2026-09-01,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",181641.972,t,M,NASS
 2026-09-01,US,us_beef_steak_price,Average Price: All Uncooked Beef Steaks (미국 도시 평균),12.69,USD/lb,M,FRED
 2026-09-01,US,us_corn,Global Price of Corn (사료비 proxy),236.9161241071429,USD/metric ton,M,FRED
 2026-09-01,US,us_corn_fut,CBOT Corn Futures (근월물 연속),518.75,US cents/bushel,D,YAHOO
@@ -43766,8 +43766,10 @@
 2026-10-01,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,135.43,2020=100,M,ECOS
 2026-10-01,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,119.41,2020=100,M,ECOS
 2026-10-01,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
+2026-10-01,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,111.1,2020=100,M,ECOS
 2026-10-01,KR,kr_temp_avg,평균기온(전국대표),19.38,°C,D,KMA
 2026-10-01,KR,kr_temp_max,최고기온(전국대표),23.88,°C,D,KMA
+2026-10-01,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",190894.803,t,M,NASS
 2026-10-01,US,us_beef_steak_price,Average Price: All Uncooked Beef Steaks (미국 도시 평균),12.845,USD/lb,M,FRED
 2026-10-01,US,us_corn_fut,CBOT Corn Futures (근월물 연속),497.75,US cents/bushel,D,YAHOO
 2026-10-01,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED
@@ -44129,6 +44131,8 @@
 2026-11-14,KR,kr_precip,일강수량(전국대표),14.26,mm,D,KMA
 2026-11-14,KR,kr_temp_avg,평균기온(전국대표),12.98,°C,D,KMA
 2026-11-14,KR,kr_temp_max,최고기온(전국대표),14.16,°C,D,KMA
+2026-11-14,US,us_beef_production_wk,USDA NASS 주간 연방검사(FI) 쇠고기 생산량,225299.33,t,W,NASS
+2026-11-14,US,us_cattle_slaughter_wk,"USDA NASS 주간 연방검사(FI) 소 도축두수 (500lb 이상, 송아지 제외)",549900.0,head,W,NASS
 2026-11-15,KR,kr_precip,일강수량(전국대표),1.58,mm,D,KMA
 2026-11-15,KR,kr_temp_avg,평균기온(전국대표),13.0,°C,D,KMA
 2026-11-15,KR,kr_temp_max,최고기온(전국대표),17.14,°C,D,KMA
@@ -44229,12 +44233,19 @@
 2026-11-27,KR,kr_temp_max,최고기온(전국대표),19.38,°C,D,KMA
 2026-11-27,US,us_corn_fut,CBOT Corn Futures (근월물 연속),446.75,US cents/bushel,D,YAHOO
 2026-11-27,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),331.2,US cents/lb,D,YAHOO
-2026-11-27,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),228.125,US cents/lb,D,YAHOO
+2026-11-27,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),224.35,US cents/lb,D,YAHOO
 2026-11-28,KR,kr_precip,일강수량(전국대표),2.32,mm,D,KMA
 2026-11-28,KR,kr_temp_avg,평균기온(전국대표),7.94,°C,D,KMA
 2026-11-28,KR,kr_temp_max,최고기온(전국대표),12.32,°C,D,KMA
 2026-11-29,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
 2026-11-29,KR,kr_temp_avg,평균기온(전국대표),5.04,°C,D,KMA
 2026-11-29,KR,kr_temp_max,최고기온(전국대표),9.74,°C,D,KMA
-2026-11-29,US,us_corn_fut,CBOT Corn Futures (근월물 연속),463.0,US cents/bushel,D,YAHOO
+2026-11-29,US,us_corn_fut,CBOT Corn Futures (근월물 연속),456.25,US cents/bushel,D,YAHOO
+2026-11-29,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),328.35,US cents/lb,D,YAHOO
+2026-11-29,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),227.175,US cents/lb,D,YAHOO
+2026-11-30,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1054.6935,AU c/kg cwt,D,MLA
+2026-11-30,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),489.0004,AU c/kg lwt,D,MLA
 2026-11-30,KR,kr_fx_aud,원/호주달러 환율(매매기준율),891.16,원,D,ECOS
+2026-11-30,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
+2026-11-30,KR,kr_temp_avg,평균기온(전국대표),10.6,°C,D,KMA
+2026-11-30,KR,kr_temp_max,최고기온(전국대표),16.98,°C,D,KMA
