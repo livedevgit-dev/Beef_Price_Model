@@ -1,7 +1,7 @@
 {
-  "pooled_n": 347,
-  "oos_n": 185,
-  "rank_ic": 0.164,
+  "pooled_n": 371,
+  "oos_n": 209,
+  "rank_ic": 0.199,
   "direction_hit": 0.584,
   "note": "IC>0·적중>0.5 면 약한 예측력. 소표본이라 방향성 참고용."
 }
