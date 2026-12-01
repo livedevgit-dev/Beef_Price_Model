@@ -224,12 +224,12 @@ MACRO_PROCESSORS = [
 ANALYSIS_PROCESSORS = [
     ("거래 활성 품목 선정 (동적 universe)", _util("select_universe.py")),
     ("삼겹양지 통합 시계열 (미트박스 + 도매상)", _util("build_samgyup_series.py")),
+    # 통관 코호트 처분압력·KMTA 재고 회전 — 삼겹양지 모델 피처(press_us·press_au) 입력이므로 모델보다 먼저
+    ("수입육 재고 연령·처분 압력 지표", SRC_DIR / "analysis" / "import_aging_stock.py"),
     ("삼겹양지 피처·예측·변수영향력", _util("build_samgyup_model.py")),
     ("품목 전환(상대가치) 시그널", _util("build_switch_signal.py")),
     # 레지스트리(config/indicators.csv) 전 지표 × 수입육 가격 지평 1·3·6개월 선행 상관 — 새 지표 유용성 자동 점검(정보성)
     ("지표 유용성 스크리닝 (indicators.csv 전 지표)", SRC_DIR / "analysis" / "indicator_screen.py"),
-    # 통관 코호트 처분압력·KMTA 재고 회전 (도매상 확인 '12개월 전매 풀 → 18개월 한도' 구조의 정량화, 정보성 + 대시보드 카드)
-    ("수입육 재고 연령·처분 압력 지표", SRC_DIR / "analysis" / "import_aging_stock.py"),
 ]
 
 USDA_PROCESSORS = [

@@ -8,7 +8,7 @@
         + AR(lag1,2, 달력 기준). walk-forward(expanding window) out-of-sample 평가. naive(당월값) baseline 과 비교.
 - 시점 규칙: 피처 CSV 의 행 t 는 원계열 (t − AVAIL_LAG) 값 → 같은 행으로 t+1 을 예측해도 룩어헤드 없음.
         타깃 시계열에 빈 달이 있어 행 단위 shift 는 2개월 뒤를 '익월'로 쓰는 오류가 생김 → 연속 월 격자에서 shift.
-- 결측: stock_yj 는 재고 조사 단절(2023-05) 이전이 NaN → XGBoost 결측 분기로 처리(행 삭제 안 함).
+- 결측: NAN_OK 피처만 결측 허용(XGBoost 결측 분기). 2026-12 재고 피처(stock_yj)를 통관 코호트 처분 압력으로 교체해 현재 비어 있음.
         그 외 피처는 결측 행 제외. 최신 행 예측은 실제 최신 월 행을 그대로 사용(결측 피처는 출력).
 - 주의: 표본 작음 → 과적합 위험. OOS 로만 평가하고 baseline 못 이기면 그대로 보고.
 """
@@ -23,7 +23,7 @@ from utils.io_safe import atomic_to_csv
 import xgboost as xgb
 
 OUT = Path(__file__).resolve().parents[2] / "data" / "3_reports" / "ml"
-NAN_OK = {"stock_yj"}     # 구조적으로 앞부분이 비어 있는 피처 (XGBoost 결측 분기 사용)
+NAN_OK: set[str] = set()  # 구조적으로 앞부분이 비어 있는 피처 (XGBoost 결측 분기 사용). 2026-12 stock_yj 제거로 현재 없음
 
 
 def main():

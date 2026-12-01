@@ -3,7 +3,7 @@
 - 파일명: build_samgyup_model.py
 - 역할: 분석 (삼겹양지 예측 피처 통합 + 예측 + 변수 영향력)
 - 대상: 수입육 삼겹양지
-- 데이터 소스: samgyup_unified_monthly + USDA Plate원가 + 환율 + 재고/수입(양지)
+- 데이터 소스: samgyup_unified_monthly + USDA Plate원가 + 환율 + 통관 코호트 처분 압력(미국·호주)
               + FAS 수출(중국/한국) + Cattle on Feed + macro(raw, 발표값 그대로)
 - 출력:
     - data/1_processed/samgyup_model_features.csv  (월별 통합 피처 — train_samgyup_xgb.py 입력)
@@ -11,11 +11,14 @@
     - data/2_dashboard/samgyup_feature_importance.csv (표준화 릿지 영향력, 해석용) 컬럼: feature,std_coef
 - 피처 시점 규칙 (룩어헤드 방지):
     · 피처 행 t 의 값 = 월 t 말에 '실제로 알 수 있는' 값 = 원계열의 (t − AVAIL_LAG) 월 값.
-      (예: 2026-10 행의 stock_yj = 2026-08 재고. 10월 말 현재 KMTA 재고 최신이 8월이므로)
+      (예: 2026-10 행의 press_us = 2026-09 통관월 기준 처분 창. 10월 말 현재 관세청 최신이 9월이므로)
     · 발표 전 월을 앞 값으로 채우지(ffill) 않는다. macro 는 일별 ffill 된 processed 대신 raw 를 사용.
     · 시차 근거는 AVAIL_LAG 주석 참고. 실행 시 '관측 시차'(오늘 기준 최신 월)를 출력해 가정과 비교한다.
-- 재고 구조 단절: KMTA 재고는 2023-05 에 합계 279천→162천톤으로 단절(조사 표본 변경 추정, 2023-04 는 원본 오류로 결측).
-  → stock_yj 는 2023-05 이후 원계열만 사용(그 이전은 NaN). 단절 전후 레벨을 한 회귀에 섞으면 가짜 상관이 생김.
+- 재고·수입 피처 교체 (2026-12-01): 근월 양지 수입량(import_yj, lag1)·KMTA 양지 재고(stock_yj, lag2)를 제거하고
+  통관 코호트 처분 압력(press_us·press_au = 통관 후 10~15개월 창 냉동 뼈없음 물량 ÷ 직전 24개월 평균 월 통관량, 달치)으로 대체.
+  근거: 도매상 교차 확인 — 냉동 수입육은 입항 후 ~12개월 도매 간 전매, 그 뒤 유통기한(18개월)에 쫓겨 처분. KMTA 조사재고는
+  수입사 명의 재고(회전 3개월)만 잡아 전매 풀을 못 보고, walk-forward 에서 근월 재고·수입 피처는 일관되게 오차를 늘렸다
+  (analysis/import_aging_note.md). 코호트 피처는 '영향력 해석용'이며 예측 개선은 미확인.
 - FAS 주간 수출은 월 '주 평균' (주 합계는 4주/5주 달에 따라 ±25% 왜곡).
 - 비고: 영향력은 numpy 릿지(설명용). xgboost 학습은 src/Models/train_samgyup_xgb.py.
 """
@@ -28,7 +31,7 @@ warnings.filterwarnings("ignore")
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from config import (DATA_PROCESSED, DATA_DASHBOARD, USDA_PLATE_USD_KG_CSV,
-                    MASTER_IMPORT_VOLUME_CSV, EXCHANGE_RATE_XLSX, BEEF_STOCK_XLSX,
+                    IMPORT_AGING_STOCK_CSV, EXCHANGE_RATE_XLSX,
                     MACRO_RAW_CSV, FAS_EXPORT_SALES_CSV, US_CATTLE_ON_FEED_CSV,
                     ensure_dirs)
 from utils.io_safe import atomic_to_csv
@@ -45,14 +48,13 @@ AVAIL_LAG = {
     "fas_korea": 0,
     "cof_inventory": 0,   # Cattle on Feed '당월 1일 재고' — 당월 셋째~넷째 금요일 발표
     "cof_placements": 1,  # 전월 입식두수 — 당월 리포트에 발표
-    "import_yj": 1,       # KMTA 수입실적(식약처 잠정 포함) — 익월 중순 게시 (10월 말 최신 = 9월)
-    "stock_yj": 2,        # KMTA 재고 — 2개월 지연 게시 (10월 말 최신 = 8월)
+    "press_us": 1,        # 관세청 통관 코호트 처분 압력(미국) — 전월분 매월 15일경 게시 (10월 말 최신 = 9월)
+    "press_au": 1,        # 같은 지표(호주)
     "us_soybean_meal": 1, # FRED/IMF 월간 — 익월 초 발표
     "kr_cpi_food": 1,     # 통계청 CPI — 익월 초 발표
     "kr_ppi_food": 1,     # 한국은행 PPI — 익월 ~20일 발표
     "kr_base_rate": 1,    # ECOS 월간 계열 — 익월 갱신 (10월 말 최신 = 9월)
 }
-STOCK_REGIME_START = "2023-05-01"   # KMTA 재고 조사 기준 단절 이후만 사용
 MACRO_IDS = ["us_soybean_meal", "kr_ppi_food", "kr_cpi_food", "us_wti", "kr_base_rate",
              "kr_temp_avg", "kr_precip"]
 
@@ -74,18 +76,14 @@ def load_raw() -> dict:
         ex = pd.read_excel(EXCHANGE_RATE_XLSX); ex["m"] = _m(ex["Date"])
         raw["fx"] = pd.to_numeric(ex["Close"], errors="coerce").groupby(ex["m"]).mean()
     except Exception as e: print("  [skip] fx:", e)
-    # 수입 양지 (미국+호주 냉동). 결측(NaN)은 합계에서 0 으로 숨기지 않음
+    # 통관 코호트 처분 압력 (analysis/import_aging_stock.py 산출, 통관 후 10~15개월 창 '달치'). 미국·호주 냉동 뼈없음
     try:
-        imp = pd.read_csv(MASTER_IMPORT_VOLUME_CSV); imp["m"] = _m(imp["std_date"].astype(str) + "-01")
-        raw["import_yj"] = imp.groupby("m")["부위별_양지_합계"].sum(min_count=1)
-    except Exception as e: print("  [skip] import_yj:", e)
-    # 재고 양지 — 단절 이후만, 결측 처리된 월(2023-04)은 NaN 유지
-    try:
-        stk = pd.read_excel(BEEF_STOCK_XLSX); stk["m"] = _m(stk["기준년월"].astype(str) + "-01")
-        sj = stk[stk["부위별 부위별"].astype(str).str.contains("양지", na=False)]
-        s = pd.to_numeric(sj["조사재고량 조사재고량"], errors="coerce").groupby(sj["m"]).sum(min_count=1)
-        raw["stock_yj"] = s[s.index >= STOCK_REGIME_START]
-    except Exception as e: print("  [skip] stock_yj:", e)
+        ag = pd.read_csv(IMPORT_AGING_STOCK_CSV); ag["m"] = _m(ag["date"])
+        ag["value"] = pd.to_numeric(ag["value"], errors="coerce")
+        for ser, col in [("customs_US_frozen_boneless", "press_us"), ("customs_AU_frozen_boneless", "press_au")]:
+            sub = ag[(ag["series"] == ser) & (ag["indicator"] == "press_w10_15_months")]
+            if not sub.empty: raw[col] = sub.groupby("m")["value"].mean()
+    except Exception as e: print("  [skip] press_us/press_au:", e)
     # FAS 중국/한국 수출 — 월 주평균
     try:
         f = pd.read_csv(FAS_EXPORT_SALES_CSV); f["m"] = _m(f["week_ending"])
@@ -162,7 +160,8 @@ def ridge_importance(feat: pd.DataFrame) -> pd.DataFrame:
     return out
 
 
-def forecast(feat: pd.DataFrame, horizon_end="2026-12") -> pd.DataFrame:
+def forecast(feat: pd.DataFrame, horizon_months: int = 6) -> pd.DataFrame:
+    """계절+추세 예측. 마지막 실적월 다음 달부터 horizon_months 개월 (2026-12-01 수정: 종료월 "2026-12" 고정값이라 12월 실적이 생기자 예측이 비었음)."""
     s = feat["samgyup"].dropna()
     s = s[~s.index.duplicated()].asfreq("MS")
     s = s.interpolate(limit=2)
@@ -175,7 +174,7 @@ def forecast(feat: pd.DataFrame, horizon_end="2026-12") -> pd.DataFrame:
     level = s.dropna().iloc[-3:].mean()
     last = s.dropna().index.max()
     resid_std = (s/ma).std()*level if not np.isnan((s/ma).std()) else level*0.08
-    fut = pd.date_range(last+pd.offsets.MonthBegin(1), pd.Timestamp(horizon_end), freq="MS")
+    fut = pd.date_range(last+pd.offsets.MonthBegin(1), periods=horizon_months, freq="MS")
     rows=[]
     for d in fut:
         base = level*seas.get(d.month,1.0)

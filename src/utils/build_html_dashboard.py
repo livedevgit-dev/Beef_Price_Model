@@ -29,7 +29,8 @@ OUT_DIR = PROJECT_ROOT / "dashboard"
 OUT_FILE = OUT_DIR / "beef_dashboard.html"
 
 FEATURE_LABELS = {
-    "usda_plate": "USDA 플레이트 원가", "fx": "환율(USD/KRW)", "import_yj": "양지 수입량", "stock_yj": "양지 재고",
+    "usda_plate": "USDA 플레이트 원가", "fx": "환율(USD/KRW)", "press_us": "처분압력 미국(통관 10~15개월)", "press_au": "처분압력 호주(통관 10~15개월)",
+    "import_yj": "양지 수입량(구)", "stock_yj": "양지 재고(구)",
     "fas_china": "미국→중국 수출", "fas_korea": "미국→한국 수출", "cof_inventory": "미국 비육우 사육두수",
     "cof_placements": "미국 비육장 입식두수", "us_soybean_meal": "대두박 가격", "kr_ppi_food": "PPI 음식료품",
     "kr_cpi_food": "CPI 식료품", "us_wti": "WTI 유가", "kr_base_rate": "기준금리", "kr_temp_avg": "평균기온",
