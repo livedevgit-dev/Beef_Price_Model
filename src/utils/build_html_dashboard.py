@@ -136,6 +136,20 @@ def build_meatbox():
 def build_samgyup():
     f = pd.read_csv(DATA_DASHBOARD / "samgyup_forecast.csv", parse_dates=["date"]).set_index("date")
     act, fc = f[f["type"] == "actual"], f[f["type"] == "forecast"]
+    scen = None
+    if "model" in fc.columns:
+        ca = fc[fc["model"] == "cost_anchor"]
+        fc = fc[fc["model"] == "naive_band"] if (fc["model"] == "naive_band").any() else fc[fc["model"] == fc["model"].iloc[0]]
+        if len(ca):
+            cb = pd.concat([act.tail(1), ca])
+            scen = {**_xy(cb["base"], 0), "low": [None if pd.isna(v) else round(v) for v in cb["low"]],
+                    "high": [None if pd.isna(v) else round(v) for v in cb["high"]]}
+            try:
+                from analysis.cost_anchor_forecast import forecast_path
+                _, info = forecast_path()
+                scen["info"] = {k: v for k, v in info.items() if k != "resid_sd_pct"}
+            except Exception as e:
+                print(f"  [samgyup] cost_anchor info 생략: {e}")
     # 예측선은 마지막 실적에서 이어지도록 시작점 포함
     bridge = pd.concat([act.tail(1), fc])
     imp = pd.read_csv(DATA_DASHBOARD / "samgyup_feature_importance.csv")
@@ -145,6 +159,7 @@ def build_samgyup():
                          "low": [None if pd.isna(v) else round(v) for v in bridge["low"]],
                          "high": [None if pd.isna(v) else round(v) for v in bridge["high"]]},
             "importance": _records(imp[["label", "std_coef"]]),
+            "scenario": scen,
             "scorecard": _scorecard()}
 
 
@@ -158,7 +173,7 @@ def _scorecard():
     except Exception as e:
         print(f"  [samgyup] 성적표 생략: {e}")
         return None
-    names = {"xgb_next_month": "XGB 익월 예측", "seasonal_trend": "계절+추세 전망"}
+    names = {"xgb_next_month": "XGB 익월 예측", "seasonal_trend": "계절+추세 전망(구)", "naive_band": "나이브 전망(변화 0)", "cost_anchor": "원가 앵커 시나리오"}
     card["model_ko"] = card["model"].map(names).fillna(card["model"])
     recent = (scored.sort_values(["target_month", "run_date"]).tail(12)
               .assign(model_ko=lambda d: d["model"].map(names).fillna(d["model"])))

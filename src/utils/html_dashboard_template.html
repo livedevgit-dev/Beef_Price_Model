@@ -416,7 +416,7 @@ function renderSamgyup(panel) {
   const S = D.samgyup;
   if (!S) { panel.innerHTML = emptyPanel("예측 데이터가 없습니다."); return; }
   panel.innerHTML = `<div class="grid">
-    ${card({ title: "삼겹양지(미국산) 월평균 시세와 전망", sub: "실적: 미트박스+도매상 통합 월평균 · 전망: 계절+추세 모델(음영은 예측 범위)", id: "sgChart" })}
+    ${card({ title: "삼겹양지(미국산) 월평균 시세와 전망", sub: `실적: 미트박스+도매상 통합 월평균 · 전망(실선): 최신 실적 유지 — 2017~ 검증에서 어떤 규칙도 나이브를 안정적으로 이기지 못해 중심선은 변화 0, 음영은 과거 h개월 변동폭(±1.3σ) · 원가 앵커 시나리오(점선): 원가 대비 괴리 되돌림(반감기 12개월) + 플레이트 계절성 50%${S.scenario && S.scenario.info ? ` — 기준 ${esc(S.scenario.info.base_month)} 괴리 ${pct(S.scenario.info.gap_pct)} (원가 ${fmt(S.scenario.info.cost_krw)}원 = $${S.scenario.info.plate_usd}×${fmt(S.scenario.info.fx)})` : ""} · 두 모델 모두 매월 기록되어 '예측 성적표'에서 비교됨`, id: "sgChart" })}
     ${D.cost_signal ? `<div class="card"><h2>원가 대비 괴리 · 6개월 추세 신호</h2>
       <p class="sub">괴리 = 미트박스 도매가 ÷ (USDA 부위 원가 × 환율) 의 2025년 이후 평균 대비 % (양수 = 원가보다 비싸게 거래 중, 반감기 약 5개월로 되돌아오는 경향) ·
       3개월 변화는 최근 3개월 로그 변화 · 월 단위 가격 예측은 불가하므로 참고 지표로만 사용</p>
@@ -462,10 +462,11 @@ function renderSamgyup(panel) {
     { type: "scatter", mode: "lines", x: f.x, y: band(f.low), line: { width: 0 }, fill: "tonexty",
       fillcolor: s2.startsWith("#") ? s2 + "26" : s2, hoverinfo: "skip", name: "예측 범위" },
     line(S.actual, "실적", 0),
-    line({ x: f.x, y: f.y }, "전망", 1, { mode: "lines+markers", marker: { size: 8, line: { width: 2, color: css("--surface") } } }),
+    line({ x: f.x, y: f.y }, "전망(변화 0)", 1, { mode: "lines+markers", marker: { size: 8, line: { width: 2, color: css("--surface") } } }),
   ];
+  if (S.scenario) traces.push(line({ x: S.scenario.x, y: S.scenario.y }, "원가 앵커 시나리오", 2, { mode: "lines+markers", line: { dash: "dot" }, marker: { size: 6 } }));
   plot($("#sgChart", panel), traces, timeLayout("원/kg"));
-  traceTable($("#sgChart-table", panel), [traces[2], traces[3]], 24);
+  traceTable($("#sgChart-table", panel), traces.slice(2), 24);
 
   const imp = [...S.importance].sort((a, b) => Math.abs(a.std_coef) - Math.abs(b.std_coef));
   const pos = css("--div-pos"), neg = css("--div-neg");

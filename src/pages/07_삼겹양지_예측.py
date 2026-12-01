@@ -41,6 +41,7 @@ else:
     fc["date"] = pd.to_datetime(fc["date"])
     act = fc[fc["type"] == "actual"]
     fut = fc[fc["type"] == "forecast"]
+    fut = fut[fut["model"] == "naive_band"] if "model" in fut.columns and (fut["model"] == "naive_band").any() else fut
     fig = go.Figure()
     fig.add_trace(go.Scatter(x=act["date"], y=act["base"], name="실측", mode="lines",
                              line=dict(color="#37474F", width=2)))

@@ -7,7 +7,7 @@
               + FAS 수출(중국/한국) + Cattle on Feed + macro(raw, 발표값 그대로)
 - 출력:
     - data/1_processed/samgyup_model_features.csv  (월별 통합 피처 — train_samgyup_xgb.py 입력)
-    - data/2_dashboard/samgyup_forecast.csv        (계절+추세 예측 + 밴드, BI용) 컬럼: date,type,base,low,high
+    - data/2_dashboard/samgyup_forecast.csv        (naive_band 전망 + cost_anchor 시나리오, BI용) 컬럼: date,type,base,low,high,model
     - data/2_dashboard/samgyup_feature_importance.csv (표준화 릿지 영향력, 해석용) 컬럼: feature,std_coef
 - 피처 시점 규칙 (룩어헤드 방지):
     · 피처 행 t 의 값 = 월 t 말에 '실제로 알 수 있는' 값 = 원계열의 (t − AVAIL_LAG) 월 값.
@@ -161,28 +161,41 @@ def ridge_importance(feat: pd.DataFrame) -> pd.DataFrame:
 
 
 def forecast(feat: pd.DataFrame, horizon_months: int = 6) -> pd.DataFrame:
-    """계절+추세 예측. 마지막 실적월 다음 달부터 horizon_months 개월 (2026-12-01 수정: 종료월 "2026-12" 고정값이라 12월 실적이 생기자 예측이 비었음)."""
-    s = feat["samgyup"].dropna()
+    """삼겹양지 1~6개월 전망 — 두 모델을 나란히 산출해 forecast_log 성적표가 가리게 한다 (2026-12-02).
+    · naive_band : 중심 = 최신 실적 그대로(변화 0), 밴드 = 과거 h개월 로그변화 표준편차 × 1.3.
+                   삼겹양지 2017~ 표본(41~44개월)에서 어떤 규칙도 나이브를 안정적으로 이기지 못했으므로 공식 '전망' 중심선.
+    · cost_anchor: 원가 대비 괴리 되돌림(반감기 12개월) + 플레이트 계절성 50% (analysis/cost_anchor_forecast.py, 무학습 구조 규칙).
+                   전 구간 OOS 에서 h3~6 나이브 대비 −6~−10% 였지만 2025~26 두 해에 집중(2019·2024 는 더 나쁨) → '시나리오'로 표시.
+    · 이전 운영 모델(최근 3개월 평균 × 자기 계절지수)은 같은 달에서 나이브보다 14~25% 나빠 폐기.
+    출력 컬럼: date,type,base,low,high,model (model: actual 행은 빈칸)."""
+    try:
+        from analysis.cost_anchor_forecast import load_target
+        s = load_target("samgyup")                      # 부분 월(월초 며칠치) 제외 규칙을 cost_anchor 와 공유 → 두 모델 기준월 일치
+    except Exception as e:
+        print(f"  [forecast] load_target 실패, 피처 테이블 사용: {e}")
+        s = feat["samgyup"].dropna()
     s = s[~s.index.duplicated()].asfreq("MS")
-    s = s.interpolate(limit=2)
-    # 계절지수: 12개월 중심이동평균 대비 비율의 월평균
-    ma = s.rolling(12, center=True, min_periods=6).mean()
-    ratio = (s/ma).dropna()
-    seas = ratio.groupby(ratio.index.month).mean()
-    seas = seas/seas.mean()
-    # 레벨: 최근 3개월 평균
-    level = s.dropna().iloc[-3:].mean()
     last = s.dropna().index.max()
-    resid_std = (s/ma).std()*level if not np.isnan((s/ma).std()) else level*0.08
-    fut = pd.date_range(last+pd.offsets.MonthBegin(1), periods=horizon_months, freq="MS")
-    rows=[]
-    for d in fut:
-        base = level*seas.get(d.month,1.0)
-        rows.append({"date":d.strftime("%Y-%m-%d"),"type":"forecast",
-                     "base":round(base), "low":round(base-1.3*resid_std), "high":round(base+1.3*resid_std)})
-    hist = [{"date":d.strftime("%Y-%m-%d"),"type":"actual","base":round(v),"low":None,"high":None}
-            for d,v in s.dropna().items()]
-    return pd.DataFrame(hist+rows)
+    P0 = float(s.dropna().iloc[-1])
+    lp = np.log(s)
+    fut = pd.date_range(last + pd.offsets.MonthBegin(1), periods=horizon_months, freq="MS")
+    rows = []
+    for h, d in enumerate(fut, start=1):
+        dl = (lp - lp.shift(h)).dropna()
+        sd = float(dl.std()) if len(dl) >= 12 else 0.08 * np.sqrt(h)
+        rows.append({"date": d.strftime("%Y-%m-%d"), "type": "forecast", "base": round(P0),
+                     "low": round(P0 * np.exp(-1.3 * sd)), "high": round(P0 * np.exp(1.3 * sd)), "model": "naive_band"})
+    try:
+        from analysis.cost_anchor_forecast import forecast_path
+        path, info = forecast_path(hmax=horizon_months)
+        print(f"  [cost_anchor] 기준 {info['base_month']} {info['base_price']:,}원, 원가 {info['cost_krw']:,}원(플레이트 ${info['plate_usd']}×{info['fx']:,}), "
+              f"괴리 {info['gap_pct']:+.1f}% → 되돌림 반감기 {info['hl_months']:.0f}개월, 계절 반영 {info['kappa']}")
+        rows += path[["date", "type", "base", "low", "high", "model"]].to_dict("records")
+    except Exception as e:
+        print(f"  [cost_anchor] 시나리오 생략: {type(e).__name__}: {e}")
+    hist = [{"date": d.strftime("%Y-%m-%d"), "type": "actual", "base": round(v), "low": None, "high": None, "model": ""}
+            for d, v in s.dropna().items()]
+    return pd.DataFrame(hist + rows)
 
 
 def main():
@@ -204,8 +217,8 @@ def main():
     fc = forecast(feat)
     atomic_to_csv(fc, DATA_DASHBOARD/"samgyup_forecast.csv", index=False, encoding="utf-8-sig")
     f_only = fc[fc["type"]=="forecast"]
-    print(f"[완료] 예측(계절+추세): samgyup_forecast.csv")
-    print(f_only.to_string(index=False))
+    print(f"[완료] 전망(naive_band 중심 + cost_anchor 시나리오): samgyup_forecast.csv")
+    print(f_only.pivot_table(index="date", columns="model", values="base").to_string())
 
 if __name__ == "__main__":
     main()

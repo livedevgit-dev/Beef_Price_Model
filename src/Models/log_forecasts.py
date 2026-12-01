@@ -67,12 +67,14 @@ def rows_from_seasonal(text: str, run_date: str) -> list[dict]:
         return []
     base = _ms(act["date"].max())
     out = []
+    has_model = "model" in fc.columns
     for r in fut.itertuples():
         t = _ms(r.date)
         h = (t.year - base.year) * 12 + (t.month - base.month)
         if h <= 0:
             continue
-        out.append({"run_date": run_date, "model": "seasonal_trend", "base_month": base.strftime("%Y-%m"),
+        model = (str(r.model) if has_model and isinstance(r.model, str) and r.model else "seasonal_trend")
+        out.append({"run_date": run_date, "model": model, "base_month": base.strftime("%Y-%m"),
                     "target_month": t.strftime("%Y-%m"), "horizon_m": h, "pred": round(float(r.base)),
                     "low": None if pd.isna(r.low) else round(float(r.low)), "high": None if pd.isna(r.high) else round(float(r.high)),
                     "note": ""})

@@ -58,6 +58,7 @@ with c1:
         fc["date"] = pd.to_datetime(fc["date"])
         act = fc[fc["type"] == "actual"].sort_values("date")
         fut = fc[fc["type"] == "forecast"].sort_values("date")
+        fut = fut[fut["model"] == "naive_band"] if "model" in fut.columns and (fut["model"] == "naive_band").any() else fut
         cur = act["base"].iloc[-1] if not act.empty else None
         nxt = fut["base"].iloc[0] if not fut.empty else None
         if cur is not None:
@@ -107,6 +108,7 @@ with c4:
 if fc is not None and not fc.empty:
     act = fc[fc["type"] == "actual"].sort_values("date").tail(24)
     fut = fc[fc["type"] == "forecast"].sort_values("date")
+        fut = fut[fut["model"] == "naive_band"] if "model" in fut.columns and (fut["model"] == "naive_band").any() else fut
     fig = go.Figure()
     fig.add_trace(go.Scatter(x=act["date"], y=act["base"], name="실측", mode="lines",
                              line=dict(color="#37474F", width=2)))
