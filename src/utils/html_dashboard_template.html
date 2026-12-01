@@ -488,7 +488,31 @@ function renderSupply(panel) {
       ${D.customs.safeguard.by_year.map((r) => `<tr><td>${r.year}</td><td class="num">${fmt(r.quota_kt, 1)}</td><td class="num">${fmt(r.total_kt, 1)}</td>
         <td class="num">${r.final_pct === null ? "–" : fmt(r.final_pct, 1) + "%"}</td><td>${esc(r.hit_month || "미도달")}</td><td class="muted">${esc(r.status)}</td></tr>`).join("")}
       </table></div></details></div>` : ""}
+    ${D.aging ? card({ title: "재고 연령 · 처분 압력 (통관 코호트)", sub: "도매상 확인(2026-12): 입항 후 ~12개월은 도매 간 전매 풀, 그 뒤 유통기한(18개월)에 쫓겨 소매·양념육으로 처분 · 지표 = 통관 후 해당 월령 창에 들어온 냉동 뼈없음 통관량 ÷ 직전 24개월 평균 월 통관량(=몇 달치) · 값이 높을수록 처분 압박 물량이 많음",
+             controls: `<label>원산지 <select id="agSer">${options([["미국", "미국"], ["호주", "호주"], ["전체", "전체"]], "미국")}</select></label>`, id: "agChart" }) : ""}
+    ${D.aging ? `<div class="card"><h2>처분 압력 요약 — 최신 통관월 기준</h2>
+      <p class="sub">10~15개월 창 = 도매상 설명과 가장 가까운 처분 창(제조 후 12~17개월) · 백분위 = 2010년 이후 같은 지표 분포에서의 위치 · 전매 풀 = 통관 후 0~9개월 물량(몇 달치)</p>
+      <div class="table-wrap free"><table><tr><th>원산지</th><th>통관월</th><th class="num">10~15개월 창(천톤)</th><th class="num">몇 달치</th><th class="num">백분위</th><th class="num">12~17개월 창(달치)</th><th class="num">전매 풀(달치)</th></tr>
+      ${D.aging.latest.map((r) => `<tr><td>${esc(r.series)}</td><td>${esc(r.date)}</td><td class="num">${fmt(r.kt_10_15, 1)}</td><td class="num">${fmt(r.m_10_15, 2)}</td>
+        <td class="num ${r.pct_10_15 >= 80 ? "down" : r.pct_10_15 <= 20 ? "up" : ""}">${fmt(r.pct_10_15, 0)}%</td><td class="num">${fmt(r.m_12_17, 2)}</td><td class="num">${fmt(r.pool, 2)}</td></tr>`).join("")}
+      </table></div>
+      ${D.aging.kmta_latest ? `<p class="sub">KMTA 양지 재고 ${esc(D.aging.kmta_latest.date)}: 조사재고 ${fmt(D.aging.kmta_latest.stock_kt, 1)}천톤, 최근 12개월 월평균 소진(재고 + 수입 − 다음달 재고) ${fmt(D.aging.kmta_latest.exit_avg_kt, 2)}천톤 → 회전 ${fmt(D.aging.kmta_latest.turnover_m, 1)}개월. 조사 재고는 수입사 명의 표본이라 2·3차 도매상에게 넘어간 전매 풀은 잡히지 않음 → 회전기간은 하한.</p>` : ""}
+      ${D.aging.verdict ? `<details><summary>검증: 창 위치별 6개월 뒤 가격 변화와의 상관(평균 r, 선행 0~3개월)</summary><div class="table-wrap"><table><tr><th>타깃</th>${["w06_11", "w08_13", "w10_15", "w12_17"].map((w) => `<th class="num">${w.replace("w", "").replace("_", "~")}개월 창</th>`).join("")}</tr>
+      ${Object.entries(D.aging.verdict).map(([t, v]) => `<tr><td>${esc(t)}</td>${["w06_11", "w08_13", "w10_15", "w12_17"].map((w) => `<td class="num ${v[w] < -0.1 ? "down" : v[w] > 0.1 ? "up" : ""}">${fmt(v[w], 2)}</td>`).join("")}</tr>`).join("")}
+      </table></div><p class="sub">음(−) = 창 물량이 많을수록 이후 가격 하락. 이른 창(6~11개월)은 0~양, 늦은 창(10~17개월)은 음으로 부호가 갈리면 '12개월 지나면 처분 압박' 설명과 부합. 단, |r| 0.1~0.2 수준으로 단독 예측 변수로는 약함(2026-12 평가).</p></details>` : ""}
+    </div>` : ""}
   </div>`;
+  if (D.aging) {
+    const drawAg = () => {
+      const sname = $("#agSer", panel).value, src = D.aging.press[sname] || {};
+      const traces = [["w10_15", "처분 창 10~15개월(달치)", 0, {}], ["w12_17", "처분 창 12~17개월(달치)", 1, { line: { dash: "dot" } }], ["pool", "전매 풀 0~9개월(달치)", 2, { line: { dash: "dash" } }]]
+        .filter(([k]) => src[k]).map(([k, nm, i, ex]) => line(src[k], nm, i, ex));
+      plot($("#agChart", panel), traces, timeLayout("달치"));
+      traceTable($("#agChart-table", panel), traces, 24);
+    };
+    $("#agSer", panel).addEventListener("change", drawAg);
+    drawAg();
+  }
   if (D.customs) {
     const drawCs = () => {
       const g = $("#csGroup", panel).value, kind = $("#csKind", panel).value;

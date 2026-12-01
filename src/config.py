@@ -67,6 +67,7 @@ US_CATTLE_ON_FEED_CSV = DATA_RAW / "us_cattle_on_feed.csv"
 # 관세청 국가별×HSK10 쇠고기 수입실적 (공공데이터포털 15100475, 월별 통관 중량·금액) + 호주산 KAFTA ASG 소진율 (2026-11-23)
 KR_CUSTOMS_BEEF_CSV = DATA_RAW / "kr_customs_beef_import.csv"
 KR_CUSTOMS_BEEF_MONTHLY_CSV = DATA_PROCESSED / "kr_customs_beef_monthly.csv"
+IMPORT_AGING_STOCK_CSV = DATA_PROCESSED / "import_aging_stock.csv"   # 통관 코호트 처분압력·KMTA 재고 회전 (analysis/import_aging_stock.py)
 AU_SAFEGUARD_USAGE_CSV = DATA_PROCESSED / "au_safeguard_usage.csv"
 # USDA FAS GATS 미국→한국 쇠고기 수출(HS10, 월별 kg·USD, 선적 기준 FOB) (2026-11-23)
 US_EXPORT_GATS_CSV = DATA_RAW / "us_export_korea_gats.csv"

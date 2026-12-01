@@ -358,11 +358,53 @@ def build_cost_signal():
     return {"items": items, "trend": trend}
 
 
+def build_aging():
+    """수입육 재고 연령·처분 압력 (analysis/import_aging_stock.py 산출).
+    도매상 확인(2026-12): 입항 후 ~12개월은 도매 간 전매, 그 뒤 유통기한(18개월)에 쫓겨 처분 → 통관 후 10~15·12~17개월 창 물량을
+    직전 24개월 평균 월 통관량으로 나눈 '몇 달치' 지표. KMTA 재고는 수입사 명의 표본이라 회전기간은 하한."""
+    from config import IMPORT_AGING_STOCK_CSV
+    a = pd.read_csv(IMPORT_AGING_STOCK_CSV, parse_dates=["date"])
+    a = a[a["date"] >= "2010-01-01"]
+    def ser(series, ind):
+        s = a[(a["series"] == series) & (a["indicator"] == ind)].set_index("date")["value"].sort_index()
+        return s
+    names = {"customs_US_frozen_boneless": "미국", "customs_AU_frozen_boneless": "호주", "customs_ALL_frozen_boneless": "전체"}
+    press, latest = {}, []
+    for key, nm in names.items():
+        press[nm] = {w: _xy(ser(key, f"press_{w}_months"), 2, keep_gaps=True) for w in ("w10_15", "w12_17")}
+        press[nm]["pool"] = _xy(ser(key, "pool_months"), 2, keep_gaps=True)
+        m15, m17, pool = ser(key, "press_w10_15_months"), ser(key, "press_w12_17_months"), ser(key, "pool_months")
+        kt15 = ser(key, "press_w10_15_kt")
+        if len(m15):
+            d = m15.dropna().index.max()
+            hist = m15.dropna()
+            latest.append({"series": nm, "date": d.strftime("%Y-%m"), "kt_10_15": round(float(kt15.get(d, float("nan"))), 1),
+                           "m_10_15": round(float(m15[d]), 2), "pct_10_15": round(float((hist < m15[d]).mean() * 100), 0),
+                           "m_12_17": None if pd.isna(m17.get(d)) else round(float(m17[d]), 2),
+                           "pool": None if pd.isna(pool.get(d)) else round(float(pool[d]), 2)})
+    k_stock, k_exit, k_turn = ser("kmta_yangji", "stock_kt"), ser("kmta_yangji", "exit_kt"), ser("kmta_yangji", "turnover_m")
+    kmta = {"stock_kt": _xy(k_stock, 1, keep_gaps=True), "exit_kt": _xy(k_exit, 1, keep_gaps=True),
+            "turnover_m": _xy(k_turn, 1, keep_gaps=True)}
+    kl = k_turn.dropna()
+    kmta_latest = {"date": kl.index.max().strftime("%Y-%m"), "stock_kt": round(float(k_stock[kl.index.max()]), 1),
+                   "exit_avg_kt": round(float(k_exit.tail(12).mean()), 2), "turnover_m": round(float(kl.iloc[-1]), 1)} if len(kl) else None
+    # 스크리닝 요약 (처분 창 위치별 평균 r) — 카드 설명용
+    verdict = None
+    try:
+        sc = pd.read_csv(DATA_REPORTS / "analysis" / "import_aging_screen.csv")
+        w = sc[(sc["form"] == "level") & sc["indicator"].str.startswith("press_") & (sc["lead_m"] <= 3) & (sc["horizon_m"] == 6)]
+        verdict = {t: {i.replace("press_", "").replace("_months", ""): round(float(r), 2)
+                       for i, r in g.groupby("indicator")["r"].mean().items()} for t, g in w.groupby("target")}
+    except Exception as e:
+        print(f"  [aging] 스크리닝 요약 생략: {e}")
+    return {"press": press, "latest": latest, "kmta": kmta, "kmta_latest": kmta_latest, "verdict": verdict}
+
+
 SECTIONS = {
     "status": build_status, "report": build_report, "switch": build_switch, "meatbox": build_meatbox,
     "samgyup": build_samgyup, "usda_fx": build_usda_fx, "import_stock": build_import_stock,
     "hanwoo": build_hanwoo, "macro": build_macro, "fas": build_fas, "margin": build_margin, "quota": build_quota,
-    "cost_signal": build_cost_signal, "customs": build_customs,
+    "cost_signal": build_cost_signal, "customs": build_customs, "aging": build_aging,
 }
 
 

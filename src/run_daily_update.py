@@ -228,6 +228,8 @@ ANALYSIS_PROCESSORS = [
     ("품목 전환(상대가치) 시그널", _util("build_switch_signal.py")),
     # 레지스트리(config/indicators.csv) 전 지표 × 수입육 가격 지평 1·3·6개월 선행 상관 — 새 지표 유용성 자동 점검(정보성)
     ("지표 유용성 스크리닝 (indicators.csv 전 지표)", SRC_DIR / "analysis" / "indicator_screen.py"),
+    # 통관 코호트 처분압력·KMTA 재고 회전 (도매상 확인 '12개월 전매 풀 → 18개월 한도' 구조의 정량화, 정보성 + 대시보드 카드)
+    ("수입육 재고 연령·처분 압력 지표", SRC_DIR / "analysis" / "import_aging_stock.py"),
 ]
 
 USDA_PROCESSORS = [
