@@ -144,7 +144,29 @@ def build_samgyup():
             "forecast": {**_xy(bridge["base"], 0),
                          "low": [None if pd.isna(v) else round(v) for v in bridge["low"]],
                          "high": [None if pd.isna(v) else round(v) for v in bridge["high"]]},
-            "importance": _records(imp[["label", "std_coef"]])}
+            "importance": _records(imp[["label", "std_coef"]]),
+            "scorecard": _scorecard()}
+
+
+def _scorecard():
+    """예측 성적표 (Models/log_forecasts.py 산출). 없으면 None — 월간 ML 이 돌기 전에는 비어 있을 수 있다."""
+    ml = DATA_REPORTS / "ml"
+    try:
+        card = pd.read_csv(ml / "forecast_scorecard.csv")
+        scored = pd.read_csv(ml / "forecast_log_scored.csv", dtype={"base_month": str, "target_month": str, "run_date": str})
+        log = pd.read_csv(ml / "forecast_log.csv", dtype={"base_month": str, "target_month": str, "run_date": str})
+    except Exception as e:
+        print(f"  [samgyup] 성적표 생략: {e}")
+        return None
+    names = {"xgb_next_month": "XGB 익월 예측", "seasonal_trend": "계절+추세 전망"}
+    card["model_ko"] = card["model"].map(names).fillna(card["model"])
+    recent = (scored.sort_values(["target_month", "run_date"]).tail(12)
+              .assign(model_ko=lambda d: d["model"].map(names).fillna(d["model"])))
+    pend = log[~log["target_month"].isin(scored["target_month"])].sort_values(["target_month", "model"])
+    pend = pend.assign(model_ko=lambda d: d["model"].map(names).fillna(d["model"])).drop_duplicates(subset=["model", "target_month"], keep="last")
+    return {"card": _records(card), "recent": _records(recent[["run_date", "model_ko", "base_month", "target_month", "horizon_m", "pred", "actual", "err", "dir_hit"]]),
+            "pending": _records(pend[["run_date", "model_ko", "base_month", "target_month", "horizon_m", "pred", "low", "high"]]),
+            "n_log": int(len(log)), "first_run": str(log["run_date"].min()) if len(log) else None}
 
 
 def build_usda_fx():

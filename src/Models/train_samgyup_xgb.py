@@ -23,6 +23,7 @@ from utils.io_safe import atomic_to_csv
 import xgboost as xgb
 
 OUT = Path(__file__).resolve().parents[2] / "data" / "3_reports" / "ml"
+MAX_MISSING_SHARE = 0.25   # 기준 행 피처 결측 비율 상한 (초과 시 직전 달로 물림)
 NAN_OK: set[str] = set()  # 구조적으로 앞부분이 비어 있는 피처 (XGBoost 결측 분기 사용). 2026-12 stock_yj 제거로 현재 없음
 
 
@@ -70,14 +71,23 @@ def main():
     mf = xgb.XGBRegressor(n_estimators=120, max_depth=2, learning_rate=0.05, random_state=42)
     mf.fit(d[feats], d["target"])
     imp = pd.DataFrame({"feature": feats, "importance": mf.feature_importances_}).sort_values("importance", ascending=False)
-    latest = df.iloc[[-1]]                             # 실제 최신 월 (예전 행으로 대체하지 않음)
+    # 기준 행 = 최신 월. 단, 월초 실행처럼 최신 행의 피처가 대부분 비어 있으면(결측 > MAX_MISSING_SHARE) 직전 달로 물린다.
+    # (2026-12-01: 12월 1일 실행에서 15/15 피처 결측 행으로 예측해 10,018 이 나온 뒤 추가. 월말(28일 이후) 정상 실행은 영향 없음)
+    req_feats = [c for c in feats if c not in NAN_OK]
+    pick, fallback = len(df) - 1, False
+    while pick > 0 and df.iloc[pick][req_feats].isna().mean() > MAX_MISSING_SHARE:
+        pick -= 1; fallback = True
+    latest = df.iloc[[pick]]
     miss = [c for c in feats if pd.isna(latest[c].iloc[0])]
     next_pred = float(mf.predict(latest[feats])[0])
     metrics["next_month_pred"] = round(next_pred)
     metrics["next_month_from"] = str(latest["date"].iloc[0].date())
+    if fallback:
+        metrics["next_month_base_fallback"] = True
+        print(f"[주의] 최신 행 {df.iloc[-1]['date']:%Y-%m} 피처가 대부분 결측 → 기준 행을 {latest['date'].iloc[0]:%Y-%m} 로 물림")
     if miss:
         metrics["next_month_missing_features"] = miss
-        print(f"[주의] 최신 행 결측 피처(결측 분기로 예측): {miss}")
+        print(f"[주의] 기준 행 결측 피처(결측 분기로 예측): {miss}")
 
     atomic_to_csv(res, OUT / "samgyup_pred.csv", index=False, encoding="utf-8-sig")
     atomic_to_csv(imp, OUT / "samgyup_importance.csv", index=False, encoding="utf-8-sig")

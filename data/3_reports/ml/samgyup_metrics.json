@@ -6,23 +6,10 @@
   "xgb_beats_naive": false,
   "oos_period": "2025-06~2026-10",
   "note": "OOS walk-forward. 익월 가격 예측. 피처는 발표시차 반영(월말 공개값만). naive=당월값 그대로.",
-  "next_month_pred": 10018,
-  "next_month_from": "2026-12-01",
+  "next_month_pred": 9577,
+  "next_month_from": "2026-11-01",
+  "next_month_base_fallback": true,
   "next_month_missing_features": [
-    "usda_plate",
-    "fx",
-    "press_us",
-    "press_au",
-    "fas_china",
-    "fas_korea",
-    "cof_inventory",
-    "cof_placements",
-    "us_soybean_meal",
-    "kr_ppi_food",
-    "kr_cpi_food",
-    "us_wti",
-    "kr_base_rate",
-    "kr_temp_avg",
-    "kr_precip"
+    "us_soybean_meal"
   ]
 }

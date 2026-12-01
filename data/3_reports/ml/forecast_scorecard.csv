@@ -1,0 +1,7 @@
+﻿model,horizon_m,n,mae,mae_naive,vs_naive_pct,dir_hit_pct,in_band_pct,first_target,last_target
+seasonal_trend,1,4,624,240,160.4,50.0,75.0,2026-07,2026-11
+seasonal_trend,2,3,430,192,123.4,33.3,100.0,2026-08,2026-11
+seasonal_trend,3,2,570,558,2.2,50.0,100.0,2026-09,2026-11
+seasonal_trend,4,1,438,433,1.2,0.0,100.0,2026-10,2026-10
+seasonal_trend,5,1,269,740,-63.6,100.0,100.0,2026-11,2026-11
+xgb_next_month,1,3,183,296,-38.2,66.7,,2026-04,2026-11

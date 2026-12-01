@@ -37,6 +37,7 @@ GIT_PIPELINE_PATHS = [
     "data/0_raw",
     "data/1_processed",
     "data/2_dashboard",
+    "data/3_reports/ml",         # 2026-12-01: 월간 ML 산출물·예측 이력 로그(forecast_log.csv)도 자동 커밋 → 성적 추적 가능
     "docs/DATA_DICTIONARY.md",
 ]
 
