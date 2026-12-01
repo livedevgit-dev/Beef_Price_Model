@@ -85,6 +85,7 @@ def build_meatbox():
         d = d[~d["is_filled"].astype(str).str.lower().eq("true")]
     uni = pd.read_csv(DATA_DASHBOARD / "meatbox_universe.csv").set_index("part")["status"].to_dict()
     series, summary = {}, []
+    brands, brand_summary = {}, []
     for (part, cat), g in d.groupby(["part", "category"]):
         pv = g.pivot_table(index="date", columns="brand", values="wholesale_price", aggfunc="mean").sort_index()
         # 일별 평균은 브랜드 구성에 민감 → 평소(최근 60관측일 중앙값) 브랜드 수의 절반 미만만 잡힌 날은 제외
@@ -108,9 +109,27 @@ def build_meatbox():
         summary.append({"part": part, "country": cat, "date": last_date.strftime("%Y-%m-%d"),
                         "price": round(float(last)), "chg7": chg(7), "chg30": chg(30),
                         "status": uni.get(part, "-")})
+        # 브랜드별 (예전 Streamlit 화면 방식) — 최근 1년 일별 선 + 브랜드별 최신·7일/30일·1년 고저
+        cutoff = pv.index.max() - pd.Timedelta(days=365)
+        pv1y = pv[pv.index >= cutoff]
+        for b in pv1y.columns:
+            sb = pv1y[b].dropna()
+            if sb.empty:
+                continue
+            brands.setdefault(part, {}).setdefault(cat, {})[str(b)] = _xy(sb, 0)
+            b_last_date, b_last = sb.index[-1], float(sb.iloc[-1])
+
+            def bchg(days):
+                cut = b_last_date - pd.Timedelta(days=days)
+                w = sb[(sb.index <= cut) & (sb.index > cut - pd.Timedelta(days=14))]
+                return round((b_last / float(w.iloc[-1]) - 1) * 100, 1) if len(w) else None
+            brand_summary.append({"part": part, "country": cat, "brand": str(b), "date": b_last_date.strftime("%Y-%m-%d"),
+                                  "price": round(b_last), "chg7": bchg(7), "chg30": bchg(30),
+                                  "hi1y": round(float(sb.max())), "lo1y": round(float(sb.min())), "n_obs": int(len(sb)),
+                                  "stale_days": int((last_date - b_last_date).days)})
     parts = sorted(series, key=lambda p: (str(uni.get(p, "")).startswith("제외"), p))
     return {"parts": [{"name": p, "status": uni.get(p, "-")} for p in parts],
-            "series": series, "summary": summary}
+            "series": series, "summary": summary, "brands": brands, "brand_summary": brand_summary}
 
 
 def build_samgyup():

@@ -175,7 +175,8 @@ const fmt = (v, d = 0) => (v === null || v === undefined || Number.isNaN(v)) ? "
 const pct = (v) => (v === null || v === undefined) ? "–" : (v > 0 ? "+" : "") + fmt(v, 1) + "%";
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
-function seriesColor(i) { return css(`--series-${i + 1}`); }
+const FALLBACK_COLORS = ["#4e79a7", "#f28e2b", "#59a14f", "#e15759", "#76b7b2", "#edc948", "#b07aa1", "#ff9da7", "#9c755f", "#bab0ac", "#1f77b4", "#d62728"];
+function seriesColor(i) { return css(`--series-${i + 1}`) || FALLBACK_COLORS[i % FALLBACK_COLORS.length]; }  // 브랜드별 보기(10개 이상 선) 대비
 
 function baseLayout(extra = {}) {
   const ink2 = css("--text-secondary"), grid = css("--grid"), axis = css("--axis");
@@ -343,24 +344,58 @@ function renderMeatbox(panel) {
       <td class="num">${fmt(r.price)}</td><td class="num ${r.chg7 > 0 ? "up" : r.chg7 < 0 ? "down" : ""}">${pct(r.chg7)}</td>
       <td class="num ${r.chg30 > 0 ? "up" : r.chg30 < 0 ? "down" : ""}">${pct(r.chg30)}</td>
       <td class="muted">${esc(r.status)}</td></tr>`).join("");
+  const chgCls = (v) => v > 0 ? "up" : v < 0 ? "down" : "";
+  const bs = M.brand_summary || [];
+  const latestAll = bs.reduce((m, r) => r.date > m ? r.date : m, "");
+  const active = bs.filter((r) => r.stale_days <= 7 && r.chg30 !== null && r.n_obs >= 10);
+  const moverRow = (r) => `<tr><td>${esc(r.part)} <span class="muted">${esc(r.brand)} (${esc(r.country)})</span></td>
+      <td class="num">${fmt(r.price)}</td><td class="num ${chgCls(r.chg7)}">${pct(r.chg7)}</td><td class="num ${chgCls(r.chg30)}">${pct(r.chg30)}</td></tr>`;
+  const ups = [...active].sort((a, b) => b.chg30 - a.chg30).slice(0, 10).map(moverRow).join("");
+  const downs = [...active].sort((a, b) => a.chg30 - b.chg30).slice(0, 10).map(moverRow).join("");
   panel.innerHTML = `<div class="grid">
-    ${card({ title: "미트박스 도매시세 추이", sub: "브랜드 평균 일별 도매가(원/kg) · 냉동 · 미국/호주",
-             controls: `<label>부위 <select id="mbPart">${options(opts, def)}</select></label>`, id: "mbChart" })}
-    <div class="card"><h2>부위별 최신 시세</h2><p class="sub">최근 수집일 기준 · 7일/30일 전 대비 변동률 (▲빨강 상승 / 파랑 하락)</p>
+    ${card({ title: "미트박스 도매시세 추이", sub: "일별 도매가(원/kg) · 냉동 · '브랜드 평균'은 미국/호주 평균선, '브랜드별'은 선택 원산지의 브랜드마다 한 선(최근 1년)",
+             controls: `<label>부위 <select id="mbPart">${options(opts, def)}</select></label>
+                        <label>보기 <select id="mbMode">${options([["avg", "브랜드 평균 (미국·호주)"], ["미국", "미국 브랜드별"], ["호주", "호주 브랜드별"]], "avg")}</select></label>`, id: "mbChart" })}
+    <div class="card"><h2>브랜드별 최신 시세 — <span id="mbBrandTitle"></span></h2>
+      <p class="sub">선택 부위의 브랜드별 최근 관측가 · 7일/30일은 같은 브랜드 기준 · 1년 고저 · 최근 7일 안에 관측이 없는 브랜드는 회색(거래 끊김 가능)</p>
+      <div class="table-wrap free"><table id="mbBrandTable"></table></div></div>
+    <div class="card half"><h2>브랜드별 30일 상승 Top 10</h2><p class="sub">최근 7일 내 관측된 품목·브랜드 중 · 기준 ${esc(latestAll)}</p>
+      <div class="table-wrap free"><table><tr><th>품목 (브랜드)</th><th class="num">가격</th><th class="num">7일</th><th class="num">30일</th></tr>${ups}</table></div></div>
+    <div class="card half"><h2>브랜드별 30일 하락 Top 10</h2><p class="sub">같은 기준</p>
+      <div class="table-wrap free"><table><tr><th>품목 (브랜드)</th><th class="num">가격</th><th class="num">7일</th><th class="num">30일</th></tr>${downs}</table></div></div>
+    <div class="card"><h2>부위별 최신 시세 (브랜드 평균)</h2><p class="sub">최근 수집일 기준 · 7일/30일 전 대비 변동률 (▲빨강 상승 / 파랑 하락)</p>
       <div class="table-wrap"><table><tr><th>부위</th><th>원산지</th><th>최신일</th><th class="num">가격(원/kg)</th>
       <th class="num">7일</th><th class="num">30일</th><th>거래 상태</th></tr>${sumRows}</table></div></div>
     ${D.margin && D.margin.items.length ? card({ title: "소비자가 vs 도매가 (유통마진)",
         sub: "KAMIS 수입 쇠고기 소매가 vs 미트박스 같은 부위·원산지 도매가 · 월평균 원/kg · 마진 = 소매 ÷ 도매 − 1",
         controls: `<label>품목 <select id="mgItem">${options(D.margin.items.map((x) => [x.key, x.label]), D.margin.items[0].key)}</select></label>
                    <span class="muted" id="mgNote"></span>`, id: "mgChart" }) : ""}</div>`;
+  const drawBrandTable = (part) => {
+    const rows = bs.filter((r) => r.part === part).sort((a, b) => a.country.localeCompare(b.country, "ko") || b.price - a.price);
+    $("#mbBrandTitle", panel).textContent = part;
+    $("#mbBrandTable", panel).innerHTML = `<tr><th>원산지</th><th>브랜드</th><th>최근 관측</th><th class="num">가격(원/kg)</th>
+      <th class="num">7일</th><th class="num">30일</th><th class="num">1년 최저</th><th class="num">1년 최고</th><th class="num">관측일수</th></tr>` +
+      rows.map((r) => `<tr class="${r.stale_days > 7 ? "muted" : ""}"><td>${esc(r.country)}</td><td>${esc(r.brand)}</td>
+        <td>${esc(r.date)}${r.stale_days > 7 ? ` <span class="muted">(${r.stale_days}일 전)</span>` : ""}</td>
+        <td class="num">${fmt(r.price)}</td><td class="num ${chgCls(r.chg7)}">${pct(r.chg7)}</td><td class="num ${chgCls(r.chg30)}">${pct(r.chg30)}</td>
+        <td class="num">${fmt(r.lo1y)}</td><td class="num">${fmt(r.hi1y)}</td><td class="num">${fmt(r.n_obs)}</td></tr>`).join("");
+  };
   const draw = () => {
-    const part = $("#mbPart", panel).value;
-    const s = M.series[part] || {};
-    const traces = ["미국", "호주"].filter((c) => s[c]).map((c) => line(s[c], c, c === "미국" ? 0 : 1));
+    const part = $("#mbPart", panel).value, mode = $("#mbMode", panel).value;
+    let traces;
+    if (mode === "avg") {
+      const s = M.series[part] || {};
+      traces = ["미국", "호주"].filter((c) => s[c]).map((c) => line(s[c], c, c === "미국" ? 0 : 1));
+    } else {
+      const b = ((M.brands || {})[part] || {})[mode] || {};
+      traces = Object.keys(b).sort().map((name, i) => line(b[name], name, i, { mode: "lines+markers", marker: { size: 4 } }));
+    }
     plot($("#mbChart", panel), traces, timeLayout("원/kg"));
     traceTable($("#mbChart-table", panel), traces, 30);
+    drawBrandTable(part);
   };
   $("#mbPart", panel).addEventListener("change", draw);
+  $("#mbMode", panel).addEventListener("change", draw);
   draw();
   if (D.margin && D.margin.items.length) {
     const drawMargin = () => {
