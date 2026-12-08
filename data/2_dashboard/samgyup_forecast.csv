@@ -80,7 +80,7 @@
 2027-05-01,forecast,9501,7877.0,11459.0,naive_band
 2026-12-01,forecast,9307,8631.0,10036.0,cost_anchor
 2027-01-01,forecast,9511,8594.0,10526.0,cost_anchor
-2027-02-01,forecast,9514,8398.0,10779.0,cost_anchor
+2027-02-01,forecast,9514,8387.0,10793.0,cost_anchor
 2027-03-01,forecast,9732,8359.0,11331.0,cost_anchor
 2027-04-01,forecast,9892,8441.0,11592.0,cost_anchor
-2027-05-01,forecast,10010,8410.0,11915.0,cost_anchor
+2027-05-01,forecast,10010,8399.0,11931.0,cost_anchor

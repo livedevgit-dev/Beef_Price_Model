@@ -43211,7 +43211,7 @@
 2026-08-01,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
 2026-08-01,KR,kr_retail_cvs,소매판매액지수 — 편의점,101.3,2020=100,M,ECOS
 2026-08-01,KR,kr_retail_dept,소매판매액지수 — 백화점,133.5,2020=100,M,ECOS
-2026-08-01,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),93.7,2020=100,M,ECOS
+2026-08-01,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),93.6,2020=100,M,ECOS
 2026-08-01,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,80.5,2020=100,M,ECOS
 2026-08-01,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,112.0,2020=100,M,ECOS
 2026-08-01,KR,kr_temp_avg,평균기온(전국대표),31.16,°C,D,KMA
@@ -43471,7 +43471,7 @@
 2026-08-31,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),320.35,US cents/lb,D,YAHOO
 2026-08-31,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),212.075,US cents/lb,D,YAHOO
 2026-08-31,US,us_wti,"WTI Crude Oil (Cushing, OK)",87.03,USD/barrel,D,FRED
-2026-09-01,AU,au_beef_price,IMF Global Price of Beef (호주·NZ 냉동 정육 CIF 미국),300.6136363636364,US cents/lb,M,FRED
+2026-09-01,AU,au_beef_price,IMF Global Price of Beef (호주·NZ 냉동 정육 CIF 미국),300.4090909091,US cents/lb,M,FRED
 2026-09-01,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",995.3245,AU c/kg cwt,D,MLA
 2026-09-01,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),443.1877,AU c/kg lwt,D,MLA
 2026-09-01,KR,kr_base_rate,한국은행 기준금리,3.0,연%,M,ECOS
@@ -43495,7 +43495,7 @@
 2026-09-01,KR,kr_precip,일강수량(전국대표),4.74,mm,D,KMA
 2026-09-01,KR,kr_retail_cvs,소매판매액지수 — 편의점,102.3,2020=100,M,ECOS
 2026-09-01,KR,kr_retail_dept,소매판매액지수 — 백화점,136.3,2020=100,M,ECOS
-2026-09-01,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),99.9,2020=100,M,ECOS
+2026-09-01,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),99.7,2020=100,M,ECOS
 2026-09-01,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,85.5,2020=100,M,ECOS
 2026-09-01,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,114.8,2020=100,M,ECOS
 2026-09-01,KR,kr_temp_avg,평균기온(전국대표),26.58,°C,D,KMA
@@ -43745,6 +43745,7 @@
 2026-09-30,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),338.875,US cents/lb,D,YAHOO
 2026-09-30,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),219.3,US cents/lb,D,YAHOO
 2026-09-30,US,us_wti,"WTI Crude Oil (Cushing, OK)",97.18,USD/barrel,D,FRED
+2026-10-01,AU,au_beef_price,IMF Global Price of Beef (호주·NZ 냉동 정육 CIF 미국),293.0454545455,US cents/lb,M,FRED
 2026-10-01,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",920.4802,AU c/kg cwt,D,MLA
 2026-10-01,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),455.0768,AU c/kg lwt,D,MLA
 2026-10-01,KR,kr_base_rate,한국은행 기준금리,3.0,연%,M,ECOS
@@ -43766,11 +43767,16 @@
 2026-10-01,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,135.43,2020=100,M,ECOS
 2026-10-01,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,119.41,2020=100,M,ECOS
 2026-10-01,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
+2026-10-01,KR,kr_retail_cvs,소매판매액지수 — 편의점,103.4,2020=100,M,ECOS
+2026-10-01,KR,kr_retail_dept,소매판매액지수 — 백화점,127.1,2020=100,M,ECOS
+2026-10-01,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),95.6,2020=100,M,ECOS
+2026-10-01,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,79.1,2020=100,M,ECOS
 2026-10-01,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,111.1,2020=100,M,ECOS
 2026-10-01,KR,kr_temp_avg,평균기온(전국대표),19.38,°C,D,KMA
 2026-10-01,KR,kr_temp_max,최고기온(전국대표),23.88,°C,D,KMA
 2026-10-01,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",190894.803,t,M,NASS
 2026-10-01,US,us_beef_steak_price,Average Price: All Uncooked Beef Steaks (미국 도시 평균),12.845,USD/lb,M,FRED
+2026-10-01,US,us_corn,Global Price of Corn (사료비 proxy),216.923334375,USD/metric ton,M,FRED
 2026-10-01,US,us_corn_fut,CBOT Corn Futures (근월물 연속),497.75,US cents/bushel,D,YAHOO
 2026-10-01,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED
 2026-10-01,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),334.625,US cents/lb,D,YAHOO
@@ -43778,6 +43784,8 @@
 2026-10-01,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",6.755,USD/lb,M,FRED
 2026-10-01,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),218.85,US cents/lb,D,YAHOO
 2026-10-01,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED
+2026-10-01,US,us_soybean,Global Price of Soybeans (사료비),458.8316234249,USD/metric ton,M,FRED
+2026-10-01,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",488.2560290976,USD/metric ton,M,FRED
 2026-10-01,US,us_wti,"WTI Crude Oil (Cushing, OK)",99.77,USD/barrel,D,FRED
 2026-10-02,KR,kr_fx_aud,원/호주달러 환율(매매기준율),941.93,원,D,ECOS
 2026-10-02,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
@@ -44017,7 +44025,16 @@
 2026-10-31,KR,kr_temp_max,최고기온(전국대표),20.34,°C,D,KMA
 2026-10-31,US,us_beef_production_wk,USDA NASS 주간 연방검사(FI) 쇠고기 생산량,223076.728,t,W,NASS
 2026-10-31,US,us_cattle_slaughter_wk,"USDA NASS 주간 연방검사(FI) 소 도축두수 (500lb 이상, 송아지 제외)",546600.0,head,W,NASS
+2026-11-01,KR,kr_base_rate,한국은행 기준금리,3.25,연%,M,ECOS
 2026-11-01,KR,kr_ccsi,소비자심리지수(CCSI),103.1,p (장기평균=100),M,ECOS
+2026-11-01,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,119.47,2020=100,M,ECOS
+2026-11-01,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,151.41,2020=100,M,ECOS
+2026-11-01,KR,kr_cpi_diesel,소비자물가지수 — 경유,153.09,2020=100,M,ECOS
+2026-11-01,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),129.44,2020=100,M,ECOS
+2026-11-01,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),124.53,2020=100,M,ECOS
+2026-11-01,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,127.42,2020=100,M,ECOS
+2026-11-01,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,131.14,2020=100,M,ECOS
+2026-11-01,KR,kr_cpi_total,소비자물가지수 — 총지수,120.4,2020=100,M,ECOS
 2026-11-01,KR,kr_esi,"경제심리지수(ESI, 원계열)",99.9,p,M,ECOS
 2026-11-01,KR,kr_precip,일강수량(전국대표),14.98,mm,D,KMA
 2026-11-01,KR,kr_temp_avg,평균기온(전국대표),10.24,°C,D,KMA
@@ -44188,6 +44205,8 @@
 2026-11-21,KR,kr_precip,일강수량(전국대표),0.2,mm,D,KMA
 2026-11-21,KR,kr_temp_avg,평균기온(전국대표),1.76,°C,D,KMA
 2026-11-21,KR,kr_temp_max,최고기온(전국대표),6.28,°C,D,KMA
+2026-11-21,US,us_beef_production_wk,USDA NASS 주간 연방검사(FI) 쇠고기 생산량,225979.719,t,W,NASS
+2026-11-21,US,us_cattle_slaughter_wk,"USDA NASS 주간 연방검사(FI) 소 도축두수 (500lb 이상, 송아지 제외)",553100.0,head,W,NASS
 2026-11-22,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
 2026-11-22,KR,kr_temp_avg,평균기온(전국대표),2.52,°C,D,KMA
 2026-11-22,KR,kr_temp_max,최고기온(전국대표),8.52,°C,D,KMA
@@ -44221,6 +44240,7 @@
 2026-11-25,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
 2026-11-25,KR,kr_temp_avg,평균기온(전국대표),4.24,°C,D,KMA
 2026-11-25,KR,kr_temp_max,최고기온(전국대표),9.92,°C,D,KMA
+2026-11-25,US,us_wti,"WTI Crude Oil (Cushing, OK)",84.02,USD/barrel,D,FRED
 2026-11-26,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1053.3709,AU c/kg cwt,D,MLA
 2026-11-26,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),487.6589,AU c/kg lwt,D,MLA
 2026-11-26,KR,kr_fx_aud,원/호주달러 환율(매매기준율),890.8,원,D,ECOS
@@ -44234,18 +44254,74 @@
 2026-11-27,US,us_corn_fut,CBOT Corn Futures (근월물 연속),446.75,US cents/bushel,D,YAHOO
 2026-11-27,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),331.2,US cents/lb,D,YAHOO
 2026-11-27,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),224.35,US cents/lb,D,YAHOO
+2026-11-27,US,us_wti,"WTI Crude Oil (Cushing, OK)",83.44,USD/barrel,D,FRED
 2026-11-28,KR,kr_precip,일강수량(전국대표),2.32,mm,D,KMA
 2026-11-28,KR,kr_temp_avg,평균기온(전국대표),7.94,°C,D,KMA
 2026-11-28,KR,kr_temp_max,최고기온(전국대표),12.32,°C,D,KMA
 2026-11-29,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
 2026-11-29,KR,kr_temp_avg,평균기온(전국대표),5.04,°C,D,KMA
 2026-11-29,KR,kr_temp_max,최고기온(전국대표),9.74,°C,D,KMA
-2026-11-29,US,us_corn_fut,CBOT Corn Futures (근월물 연속),456.25,US cents/bushel,D,YAHOO
-2026-11-29,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),328.35,US cents/lb,D,YAHOO
-2026-11-29,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),227.175,US cents/lb,D,YAHOO
+2026-11-29,US,us_corn_fut,CBOT Corn Futures (근월물 연속),440.5,US cents/bushel,D,YAHOO
+2026-11-29,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),328.075,US cents/lb,D,YAHOO
+2026-11-29,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),223.5,US cents/lb,D,YAHOO
 2026-11-30,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1054.6935,AU c/kg cwt,D,MLA
 2026-11-30,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),489.0004,AU c/kg lwt,D,MLA
 2026-11-30,KR,kr_fx_aud,원/호주달러 환율(매매기준율),891.16,원,D,ECOS
 2026-11-30,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
 2026-11-30,KR,kr_temp_avg,평균기온(전국대표),10.6,°C,D,KMA
 2026-11-30,KR,kr_temp_max,최고기온(전국대표),16.98,°C,D,KMA
+2026-11-30,US,us_corn_fut,CBOT Corn Futures (근월물 연속),446.0,US cents/bushel,D,YAHOO
+2026-11-30,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",5.474,USD/gallon,W,FRED
+2026-11-30,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),333.9,US cents/lb,D,YAHOO
+2026-11-30,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),224.7,US cents/lb,D,YAHOO
+2026-11-30,US,us_wti,"WTI Crude Oil (Cushing, OK)",82.77,USD/barrel,D,FRED
+2026-12-01,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1068.0179,AU c/kg cwt,D,MLA
+2026-12-01,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),485.5233,AU c/kg lwt,D,MLA
+2026-12-01,KR,kr_fx_aud,원/호주달러 환율(매매기준율),882.18,원,D,ECOS
+2026-12-01,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
+2026-12-01,KR,kr_temp_avg,평균기온(전국대표),12.44,°C,D,KMA
+2026-12-01,KR,kr_temp_max,최고기온(전국대표),18.46,°C,D,KMA
+2026-12-01,US,us_corn_fut,CBOT Corn Futures (근월물 연속),449.0,US cents/bushel,D,YAHOO
+2026-12-01,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),325.4,US cents/lb,D,YAHOO
+2026-12-01,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),220.05,US cents/lb,D,YAHOO
+2026-12-01,US,us_wti,"WTI Crude Oil (Cushing, OK)",86.72,USD/barrel,D,FRED
+2026-12-02,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1072.9568,AU c/kg cwt,D,MLA
+2026-12-02,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),481.5456,AU c/kg lwt,D,MLA
+2026-12-02,KR,kr_fx_aud,원/호주달러 환율(매매기준율),877.48,원,D,ECOS
+2026-12-02,KR,kr_precip,일강수량(전국대표),0.28,mm,D,KMA
+2026-12-02,KR,kr_temp_avg,평균기온(전국대표),11.68,°C,D,KMA
+2026-12-02,KR,kr_temp_max,최고기온(전국대표),18.34,°C,D,KMA
+2026-12-02,US,us_corn_fut,CBOT Corn Futures (근월물 연속),450.0,US cents/bushel,D,YAHOO
+2026-12-02,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),327.575,US cents/lb,D,YAHOO
+2026-12-02,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),220.8,US cents/lb,D,YAHOO
+2026-12-03,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1074.4646,AU c/kg cwt,D,MLA
+2026-12-03,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),482.1505,AU c/kg lwt,D,MLA
+2026-12-03,KR,kr_fx_aud,원/호주달러 환율(매매기준율),880.73,원,D,ECOS
+2026-12-03,KR,kr_precip,일강수량(전국대표),3.6,mm,D,KMA
+2026-12-03,KR,kr_temp_avg,평균기온(전국대표),11.42,°C,D,KMA
+2026-12-03,KR,kr_temp_max,최고기온(전국대표),16.58,°C,D,KMA
+2026-12-03,US,us_corn_fut,CBOT Corn Futures (근월물 연속),444.5,US cents/bushel,D,YAHOO
+2026-12-03,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),323.9,US cents/lb,D,YAHOO
+2026-12-03,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),218.55,US cents/lb,D,YAHOO
+2026-12-04,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),480.152,AU c/kg lwt,D,MLA
+2026-12-04,KR,kr_fx_aud,원/호주달러 환율(매매기준율),874.96,원,D,ECOS
+2026-12-04,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
+2026-12-04,KR,kr_temp_avg,평균기온(전국대표),8.38,°C,D,KMA
+2026-12-04,KR,kr_temp_max,최고기온(전국대표),14.14,°C,D,KMA
+2026-12-05,KR,kr_precip,일강수량(전국대표),44.12,mm,D,KMA
+2026-12-05,KR,kr_temp_avg,평균기온(전국대표),10.2,°C,D,KMA
+2026-12-05,KR,kr_temp_max,최고기온(전국대표),13.76,°C,D,KMA
+2026-12-06,KR,kr_precip,일강수량(전국대표),7.9,mm,D,KMA
+2026-12-06,KR,kr_temp_avg,평균기온(전국대표),13.4,°C,D,KMA
+2026-12-06,KR,kr_temp_max,최고기온(전국대표),15.8,°C,D,KMA
+2026-12-06,US,us_corn_fut,CBOT Corn Futures (근월물 연속),443.25,US cents/bushel,D,YAHOO
+2026-12-06,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),326.15,US cents/lb,D,YAHOO
+2026-12-06,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),222.025,US cents/lb,D,YAHOO
+2026-12-07,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1068.1738,AU c/kg cwt,D,MLA
+2026-12-07,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),476.9354,AU c/kg lwt,D,MLA
+2026-12-07,KR,kr_fx_aud,원/호주달러 환율(매매기준율),866.85,원,D,ECOS
+2026-12-07,KR,kr_precip,일강수량(전국대표),26.1,mm,D,KMA
+2026-12-07,KR,kr_temp_avg,평균기온(전국대표),13.5,°C,D,KMA
+2026-12-07,KR,kr_temp_max,최고기온(전국대표),14.9,°C,D,KMA
+2026-12-07,US,us_corn_fut,CBOT Corn Futures (근월물 연속),459.0,US cents/bushel,D,YAHOO
+2026-12-08,KR,kr_fx_aud,원/호주달러 환율(매매기준율),865.8,원,D,ECOS
