@@ -11822,8 +11822,8 @@
 2026-07-01,kmta_yangji,exit_avg12_kt,6.003666666666667
 2026-08-01,kmta_yangji,exit_avg12_kt,5.9857499999999995
 2026-09-01,kmta_yangji,exit_avg12_kt,5.926000000000001
-2026-10-01,kmta_yangji,exit_avg12_kt,6.019181818181818
-2026-11-01,kmta_yangji,exit_avg12_kt,6.0612
+2026-10-01,kmta_yangji,exit_avg12_kt,6.175916666666666
+2026-11-01,kmta_yangji,exit_avg12_kt,6.228363636363636
 2019-02-01,kmta_yangji,exit_kt,3.474999999999998
 2019-03-01,kmta_yangji,exit_kt,3.754999999999999
 2019-04-01,kmta_yangji,exit_kt,3.490000000000002
@@ -11914,6 +11914,7 @@
 2026-07-01,kmta_yangji,exit_kt,5.616
 2026-08-01,kmta_yangji,exit_kt,6.1860000000000035
 2026-09-01,kmta_yangji,exit_kt,5.216000000000001
+2026-10-01,kmta_yangji,exit_kt,7.899999999999999
 2019-01-01,kmta_yangji,fifo_oldest_age_m,1.0
 2019-02-01,kmta_yangji,fifo_oldest_age_m,2.0
 2019-03-01,kmta_yangji,fifo_oldest_age_m,3.0
@@ -12006,6 +12007,7 @@
 2026-07-01,kmta_yangji,fifo_oldest_age_m,2.0
 2026-08-01,kmta_yangji,fifo_oldest_age_m,2.0
 2026-09-01,kmta_yangji,fifo_oldest_age_m,2.0
+2026-10-01,kmta_yangji,fifo_oldest_age_m,2.0
 2019-01-01,kmta_yangji,fifo_share_over10m,0.0
 2019-02-01,kmta_yangji,fifo_share_over10m,0.0
 2019-03-01,kmta_yangji,fifo_share_over10m,0.0
@@ -12098,6 +12100,7 @@
 2026-07-01,kmta_yangji,fifo_share_over10m,0.0
 2026-08-01,kmta_yangji,fifo_share_over10m,0.0
 2026-09-01,kmta_yangji,fifo_share_over10m,0.0
+2026-10-01,kmta_yangji,fifo_share_over10m,0.0
 2019-01-01,kmta_yangji,fifo_stock_over10m_kt,0.0
 2019-02-01,kmta_yangji,fifo_stock_over10m_kt,0.0
 2019-03-01,kmta_yangji,fifo_stock_over10m_kt,0.0
@@ -12190,6 +12193,7 @@
 2026-07-01,kmta_yangji,fifo_stock_over10m_kt,0.0
 2026-08-01,kmta_yangji,fifo_stock_over10m_kt,0.0
 2026-09-01,kmta_yangji,fifo_stock_over10m_kt,0.0
+2026-10-01,kmta_yangji,fifo_stock_over10m_kt,0.0
 2019-01-01,kmta_yangji,import_kt,2.834
 2019-02-01,kmta_yangji,import_kt,3.991
 2019-03-01,kmta_yangji,import_kt,4.493
@@ -12377,6 +12381,7 @@
 2026-07-01,kmta_yangji,stock_kt,17.446
 2026-08-01,kmta_yangji,stock_kt,16.97
 2026-09-01,kmta_yangji,stock_kt,17.516
+2026-10-01,kmta_yangji,stock_kt,16.478
 2019-09-01,kmta_yangji,stock_months_of_import,5.33752670306195
 2019-10-01,kmta_yangji,stock_months_of_import,5.500083486391718
 2019-11-01,kmta_yangji,stock_months_of_import,5.468501934770591
@@ -12461,6 +12466,7 @@
 2026-07-01,kmta_yangji,stock_months_of_import,3.077529180019405
 2026-08-01,kmta_yangji,stock_months_of_import,2.962984518682342
 2026-09-01,kmta_yangji,stock_months_of_import,3.0137646249139705
+2026-10-01,kmta_yangji,stock_months_of_import,2.767047760316816
 2019-10-01,kmta_yangji,turnover_m,6.441981747066493
 2019-11-01,kmta_yangji,turnover_m,6.229530907982601
 2019-12-01,kmta_yangji,turnover_m,5.971475837176659
@@ -12544,3 +12550,4 @@
 2026-07-01,kmta_yangji,turnover_m,2.9058908444839266
 2026-08-01,kmta_yangji,turnover_m,2.835066616547634
 2026-09-01,kmta_yangji,turnover_m,2.955788052649341
+2026-10-01,kmta_yangji,turnover_m,2.668105949184332

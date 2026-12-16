@@ -2905,6 +2905,8 @@
 2026-12-13,AU,au_beef_price,IMF Global Price of Beef (호주·NZ 냉동 정육 CIF 미국),293.0455,US cents/lb,M,FRED,293.0455,-6.6734,-2.4512
 2026-12-14,AU,au_beef_price,IMF Global Price of Beef (호주·NZ 냉동 정육 CIF 미국),293.0455,US cents/lb,M,FRED,293.0455,-6.6734,-2.4512
 2026-12-15,AU,au_beef_price,IMF Global Price of Beef (호주·NZ 냉동 정육 CIF 미국),293.0455,US cents/lb,M,FRED,293.0455,-6.6734,-2.4512
+2026-12-16,AU,au_beef_price,IMF Global Price of Beef (호주·NZ 냉동 정육 CIF 미국),293.0455,US cents/lb,M,FRED,293.0455,-6.6734,-2.4512
+2026-12-17,AU,au_beef_price,IMF Global Price of Beef (호주·NZ 냉동 정육 CIF 미국),293.0455,US cents/lb,M,FRED,293.0455,-6.6734,-2.4512
 2019-01-02,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",472.7273,AU c/kg cwt,D,MLA,,,
 2019-01-03,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",472.7273,AU c/kg cwt,D,MLA,,,
 2019-01-04,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",472.7273,AU c/kg cwt,D,MLA,,,
@@ -5748,10 +5750,16 @@
 2026-12-05,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1074.4646,AU c/kg cwt,D,MLA,1052.0421,23.0865,2.9413
 2026-12-06,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1074.4646,AU c/kg cwt,D,MLA,1053.0654,23.0865,2.9413
 2026-12-07,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1068.1738,AU c/kg cwt,D,MLA,1053.8791,22.3658,2.3386
-2026-12-08,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1068.1738,AU c/kg cwt,D,MLA,1054.6927,23.0461,2.3386
-2026-12-09,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1068.1738,AU c/kg cwt,D,MLA,1055.2585,23.7537,1.6146
-2026-12-10,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1068.1738,AU c/kg cwt,D,MLA,1055.7411,23.7987,1.3741
-2026-12-11,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1068.1738,AU c/kg cwt,D,MLA,1056.3289,24.0243,1.6785
+2026-12-08,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1066.9139,AU c/kg cwt,D,MLA,1054.6507,22.901,2.2179
+2026-12-09,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1063.383,AU c/kg cwt,D,MLA,1055.0568,23.1987,1.1589
+2026-12-10,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1062.929,AU c/kg cwt,D,MLA,1055.3646,23.1909,0.8763
+2026-12-11,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1062.929,AU c/kg cwt,D,MLA,1055.7775,23.4153,1.1793
+2026-12-12,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1062.929,AU c/kg cwt,D,MLA,1056.2109,23.4153,1.2383
+2026-12-13,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1062.929,AU c/kg cwt,D,MLA,1056.6443,23.4153,1.2383
+2026-12-14,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1066.2875,AU c/kg cwt,D,MLA,1057.1896,23.8052,1.5581
+2026-12-15,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1060.5007,AU c/kg cwt,D,MLA,1057.542,22.8459,1.007
+2026-12-16,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1057.477,AU c/kg cwt,D,MLA,1057.9172,23.6366,1.0758
+2026-12-17,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1057.477,AU c/kg cwt,D,MLA,1058.5196,22.8996,1.7388
 2019-01-02,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),280.5917,AU c/kg lwt,D,MLA,,,
 2019-01-03,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),280.5917,AU c/kg lwt,D,MLA,,,
 2019-01-04,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),280.233,AU c/kg lwt,D,MLA,,,
@@ -8610,10 +8618,16 @@
 2026-12-05,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),480.152,AU c/kg lwt,D,MLA,486.3982,6.5562,-1.5066
 2026-12-06,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),480.152,AU c/kg lwt,D,MLA,486.1534,6.5562,-1.5066
 2026-12-07,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),476.9354,AU c/kg lwt,D,MLA,485.8014,5.8424,-2.1664
-2026-12-08,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),476.9354,AU c/kg lwt,D,MLA,485.4493,5.7013,-2.1664
-2026-12-09,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),476.9354,AU c/kg lwt,D,MLA,485.1533,7.1006,-1.8277
-2026-12-10,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),476.9354,AU c/kg lwt,D,MLA,484.7537,7.968,-2.4524
-2026-12-11,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),476.9354,AU c/kg lwt,D,MLA,484.3648,8.0525,-2.3875
+2026-12-08,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),478.2234,AU c/kg lwt,D,MLA,485.4922,5.9868,-1.9022
+2026-12-09,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),474.5667,AU c/kg lwt,D,MLA,485.1173,6.5687,-2.3152
+2026-12-10,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),476.2421,AU c/kg lwt,D,MLA,484.6945,7.8111,-2.5942
+2026-12-11,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),475.3525,AU c/kg lwt,D,MLA,484.2529,7.6939,-2.7114
+2026-12-12,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),475.3525,AU c/kg lwt,D,MLA,483.7922,7.4727,-2.8254
+2026-12-13,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),475.3525,AU c/kg lwt,D,MLA,483.3315,7.4727,-2.8254
+2026-12-14,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),475.3705,AU c/kg lwt,D,MLA,482.8714,7.4768,-2.8217
+2026-12-15,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),470.8198,AU c/kg lwt,D,MLA,482.2596,6.5885,-3.752
+2026-12-16,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),471.4654,AU c/kg lwt,D,MLA,481.6228,7.1042,-3.8946
+2026-12-17,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),471.4654,AU c/kg lwt,D,MLA,481.0669,6.4962,-3.4164
 2019-01-01,KR,kr_base_rate,한국은행 기준금리,1.75,연%,M,ECOS,,,
 2019-01-02,KR,kr_base_rate,한국은행 기준금리,1.75,연%,M,ECOS,,,
 2019-01-03,KR,kr_base_rate,한국은행 기준금리,1.75,연%,M,ECOS,,,
@@ -11520,6 +11534,8 @@
 2026-12-13,KR,kr_base_rate,한국은행 기준금리,3.25,연%,M,ECOS,3.25,30.0,8.3333
 2026-12-14,KR,kr_base_rate,한국은행 기준금리,3.25,연%,M,ECOS,3.25,30.0,8.3333
 2026-12-15,KR,kr_base_rate,한국은행 기준금리,3.25,연%,M,ECOS,3.25,30.0,8.3333
+2026-12-16,KR,kr_base_rate,한국은행 기준금리,3.25,연%,M,ECOS,3.25,30.0,8.3333
+2026-12-17,KR,kr_base_rate,한국은행 기준금리,3.25,연%,M,ECOS,3.25,30.0,8.3333
 2019-01-01,KR,kr_ccsi,소비자심리지수(CCSI),98.3,p (장기평균=100),M,ECOS,,,
 2019-01-02,KR,kr_ccsi,소비자심리지수(CCSI),98.3,p (장기평균=100),M,ECOS,,,
 2019-01-03,KR,kr_ccsi,소비자심리지수(CCSI),98.3,p (장기평균=100),M,ECOS,,,
@@ -14426,6 +14442,8 @@
 2026-12-13,KR,kr_ccsi,소비자심리지수(CCSI),103.1,p (장기평균=100),M,ECOS,103.1,-8.1923,-2.1822
 2026-12-14,KR,kr_ccsi,소비자심리지수(CCSI),103.1,p (장기평균=100),M,ECOS,103.1,-8.1923,-2.1822
 2026-12-15,KR,kr_ccsi,소비자심리지수(CCSI),103.1,p (장기평균=100),M,ECOS,103.1,-8.1923,-2.1822
+2026-12-16,KR,kr_ccsi,소비자심리지수(CCSI),103.1,p (장기평균=100),M,ECOS,103.1,-8.1923,-2.1822
+2026-12-17,KR,kr_ccsi,소비자심리지수(CCSI),103.1,p (장기평균=100),M,ECOS,103.1,-8.1923,-2.1822
 2019-01-01,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,91.195,2020=100,M,ECOS,91.0007,2.177,0.2209
 2019-01-02,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,91.195,2020=100,M,ECOS,91.0074,2.177,0.2209
 2019-01-03,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,91.195,2020=100,M,ECOS,91.0141,2.177,0.2209
@@ -17332,6 +17350,8 @@
 2026-12-13,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,119.47,2020=100,M,ECOS,119.47,9.3447,-0.3254
 2026-12-14,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,119.47,2020=100,M,ECOS,119.47,9.3447,-0.3254
 2026-12-15,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,119.47,2020=100,M,ECOS,119.47,9.3447,-0.3254
+2026-12-16,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,119.47,2020=100,M,ECOS,119.47,9.3447,-0.3254
+2026-12-17,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,119.47,2020=100,M,ECOS,119.47,9.3447,-0.3254
 2019-01-01,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,96.731,2020=100,M,ECOS,97.0751,3.3528,-0.3667
 2019-01-02,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,96.731,2020=100,M,ECOS,97.0633,3.3528,-0.3667
 2019-01-03,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,96.731,2020=100,M,ECOS,97.0514,3.3528,-0.3667
@@ -20238,6 +20258,8 @@
 2026-12-13,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,151.41,2020=100,M,ECOS,151.41,7.5279,2.1178
 2026-12-14,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,151.41,2020=100,M,ECOS,151.41,7.5279,2.1178
 2026-12-15,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,151.41,2020=100,M,ECOS,151.41,7.5279,2.1178
+2026-12-16,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,151.41,2020=100,M,ECOS,151.41,7.5279,2.1178
+2026-12-17,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,151.41,2020=100,M,ECOS,151.41,7.5279,2.1178
 2019-01-01,KR,kr_cpi_diesel,소비자물가지수 — 경유,104.995,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_cpi_diesel,소비자물가지수 — 경유,104.995,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_cpi_diesel,소비자물가지수 — 경유,104.995,2020=100,M,ECOS,,,
@@ -23144,6 +23166,8 @@
 2026-12-13,KR,kr_cpi_diesel,소비자물가지수 — 경유,153.09,2020=100,M,ECOS,153.09,13.7032,-0.0653
 2026-12-14,KR,kr_cpi_diesel,소비자물가지수 — 경유,153.09,2020=100,M,ECOS,153.09,13.7032,-0.0653
 2026-12-15,KR,kr_cpi_diesel,소비자물가지수 — 경유,153.09,2020=100,M,ECOS,153.09,13.7032,-0.0653
+2026-12-16,KR,kr_cpi_diesel,소비자물가지수 — 경유,153.09,2020=100,M,ECOS,153.09,13.7032,-0.0653
+2026-12-17,KR,kr_cpi_diesel,소비자물가지수 — 경유,153.09,2020=100,M,ECOS,153.09,13.7032,-0.0653
 2019-01-01,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),98.891,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),98.891,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),98.891,2020=100,M,ECOS,,,
@@ -26050,6 +26074,8 @@
 2026-12-13,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),129.44,2020=100,M,ECOS,129.44,2.9753,0.2245
 2026-12-14,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),129.44,2020=100,M,ECOS,129.44,2.9753,0.2245
 2026-12-15,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),129.44,2020=100,M,ECOS,129.44,2.9753,0.2245
+2026-12-16,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),129.44,2020=100,M,ECOS,129.44,2.9753,0.2245
+2026-12-17,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),129.44,2020=100,M,ECOS,129.44,2.9753,0.2245
 2019-01-01,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),96.662,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),96.662,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),96.662,2020=100,M,ECOS,,,
@@ -28956,6 +28982,8 @@
 2026-12-13,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),124.53,2020=100,M,ECOS,124.53,3.1475,0.2092
 2026-12-14,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),124.53,2020=100,M,ECOS,124.53,3.1475,0.2092
 2026-12-15,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),124.53,2020=100,M,ECOS,124.53,3.1475,0.2092
+2026-12-16,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),124.53,2020=100,M,ECOS,124.53,3.1475,0.2092
+2026-12-17,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),124.53,2020=100,M,ECOS,124.53,3.1475,0.2092
 2019-01-01,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,95.789,2020=100,M,ECOS,95.8402,2.6413,-0.0553
 2019-01-02,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,95.789,2020=100,M,ECOS,95.8385,2.6413,-0.0553
 2019-01-03,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,95.789,2020=100,M,ECOS,95.8367,2.6413,-0.0553
@@ -31862,6 +31890,8 @@
 2026-12-13,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,127.42,2020=100,M,ECOS,127.42,0.2675,-1.5986
 2026-12-14,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,127.42,2020=100,M,ECOS,127.42,0.2675,-1.5986
 2026-12-15,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,127.42,2020=100,M,ECOS,127.42,0.2675,-1.5986
+2026-12-16,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,127.42,2020=100,M,ECOS,127.42,0.2675,-1.5986
+2026-12-17,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,127.42,2020=100,M,ECOS,127.42,0.2675,-1.5986
 2019-01-01,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,84.205,2020=100,M,ECOS,87.425,-6.7032,-3.8053
 2019-01-02,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,84.205,2020=100,M,ECOS,87.3139,-6.7032,-3.8053
 2019-01-03,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,84.205,2020=100,M,ECOS,87.2029,-6.7032,-3.8053
@@ -34768,6 +34798,8 @@
 2026-12-13,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,131.14,2020=100,M,ECOS,131.14,0.9235,-5.2662
 2026-12-14,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,131.14,2020=100,M,ECOS,131.14,0.9235,-5.2662
 2026-12-15,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,131.14,2020=100,M,ECOS,131.14,0.9235,-5.2662
+2026-12-16,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,131.14,2020=100,M,ECOS,131.14,0.9235,-5.2662
+2026-12-17,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,131.14,2020=100,M,ECOS,131.14,0.9235,-5.2662
 2019-01-01,KR,kr_cpi_total,소비자물가지수 — 총지수,98.884,2020=100,M,ECOS,98.9845,0.793,-0.1051
 2019-01-02,KR,kr_cpi_total,소비자물가지수 — 총지수,98.884,2020=100,M,ECOS,98.9811,0.793,-0.1051
 2019-01-03,KR,kr_cpi_total,소비자물가지수 — 총지수,98.884,2020=100,M,ECOS,98.9776,0.793,-0.1051
@@ -37674,6 +37706,8 @@
 2026-12-13,KR,kr_cpi_total,소비자물가지수 — 총지수,120.4,2020=100,M,ECOS,120.4,2.7304,-0.2733
 2026-12-14,KR,kr_cpi_total,소비자물가지수 — 총지수,120.4,2020=100,M,ECOS,120.4,2.7304,-0.2733
 2026-12-15,KR,kr_cpi_total,소비자물가지수 — 총지수,120.4,2020=100,M,ECOS,120.4,2.7304,-0.2733
+2026-12-16,KR,kr_cpi_total,소비자물가지수 — 총지수,120.4,2020=100,M,ECOS,120.4,2.7304,-0.2733
+2026-12-17,KR,kr_cpi_total,소비자물가지수 — 총지수,120.4,2020=100,M,ECOS,120.4,2.7304,-0.2733
 2019-01-01,KR,kr_esi,"경제심리지수(ESI, 원계열)",92.6,p,M,ECOS,,,
 2019-01-02,KR,kr_esi,"경제심리지수(ESI, 원계열)",92.6,p,M,ECOS,,,
 2019-01-03,KR,kr_esi,"경제심리지수(ESI, 원계열)",92.6,p,M,ECOS,,,
@@ -40580,6 +40614,8 @@
 2026-12-13,KR,kr_esi,"경제심리지수(ESI, 원계열)",99.9,p,M,ECOS,99.9,5.7143,-0.8929
 2026-12-14,KR,kr_esi,"경제심리지수(ESI, 원계열)",99.9,p,M,ECOS,99.9,5.7143,-0.8929
 2026-12-15,KR,kr_esi,"경제심리지수(ESI, 원계열)",99.9,p,M,ECOS,99.9,5.7143,-0.8929
+2026-12-16,KR,kr_esi,"경제심리지수(ESI, 원계열)",99.9,p,M,ECOS,99.9,5.7143,-0.8929
+2026-12-17,KR,kr_esi,"경제심리지수(ESI, 원계열)",99.9,p,M,ECOS,99.9,5.7143,-0.8929
 2019-01-01,KR,kr_fx_aud,원/호주달러 환율(매매기준율),787.81,원,D,ECOS,804.2307,-5.6696,-4.0216
 2019-01-02,KR,kr_fx_aud,원/호주달러 환율(매매기준율),787.98,원,D,ECOS,803.0233,-5.7756,-4.0009
 2019-01-03,KR,kr_fx_aud,원/호주달러 환율(매매기준율),768.47,원,D,ECOS,801.331,-7.7733,-6.7617
@@ -43472,7 +43508,9 @@
 2026-12-12,KR,kr_fx_aud,원/호주달러 환율(매매기준율),858.0,원,D,ECOS,885.0303,-12.3909,-6.2193
 2026-12-13,KR,kr_fx_aud,원/호주달러 환율(매매기준율),858.0,원,D,ECOS,883.3937,-12.3909,-5.4129
 2026-12-14,KR,kr_fx_aud,원/호주달러 환율(매매기준율),868.34,원,D,ECOS,882.1017,-11.3351,-4.273
-2026-12-15,KR,kr_fx_aud,원/호주달러 환율(매매기준율),868.34,원,D,ECOS,880.8097,-11.2426,-4.273
+2026-12-15,KR,kr_fx_aud,원/호주달러 환율(매매기준율),852.76,원,D,ECOS,880.2903,-12.8351,-5.9905
+2026-12-16,KR,kr_fx_aud,원/호주달러 환율(매매기준율),859.72,원,D,ECOS,878.815,-12.2457,-4.8961
+2026-12-17,KR,kr_fx_aud,원/호주달러 환율(매매기준율),859.72,원,D,ECOS,877.4993,-11.9518,-4.3895
 2019-01-01,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),96.96,2020=100,M,ECOS,97.0373,14.5152,-0.0824
 2019-01-02,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),96.96,2020=100,M,ECOS,97.0347,14.5152,-0.0824
 2019-01-03,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),96.96,2020=100,M,ECOS,97.032,14.5152,-0.0824
@@ -46379,6 +46417,8 @@
 2026-12-13,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),151.62,2020=100,M,ECOS,151.62,-6.338,0.0462
 2026-12-14,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),151.62,2020=100,M,ECOS,151.62,-6.338,0.0462
 2026-12-15,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),151.62,2020=100,M,ECOS,151.62,-6.338,0.0462
+2026-12-16,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),151.62,2020=100,M,ECOS,151.62,-6.338,0.0462
+2026-12-17,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),151.62,2020=100,M,ECOS,151.62,-6.338,0.0462
 2019-01-01,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),101.98,2020=100,M,ECOS,101.98,8.8716,0.0
 2019-01-02,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),101.98,2020=100,M,ECOS,101.98,8.8716,0.0
 2019-01-03,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),101.98,2020=100,M,ECOS,101.98,8.8716,0.0
@@ -49285,6 +49325,8 @@
 2026-12-13,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),133.47,2020=100,M,ECOS,133.47,1.8466,-0.172
 2026-12-14,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),133.47,2020=100,M,ECOS,133.47,1.8466,-0.172
 2026-12-15,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),133.47,2020=100,M,ECOS,133.47,1.8466,-0.172
+2026-12-16,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),133.47,2020=100,M,ECOS,133.47,1.8466,-0.172
+2026-12-17,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),133.47,2020=100,M,ECOS,133.47,1.8466,-0.172
 2019-01-01,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,102.69,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,102.69,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,102.69,2020=100,M,ECOS,,,
@@ -52191,6 +52233,8 @@
 2026-12-13,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,133.46,2020=100,M,ECOS,133.46,2.4016,0.0
 2026-12-14,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,133.46,2020=100,M,ECOS,133.46,2.4016,0.0
 2026-12-15,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,133.46,2020=100,M,ECOS,133.46,2.4016,0.0
+2026-12-16,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,133.46,2020=100,M,ECOS,133.46,2.4016,0.0
+2026-12-17,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,133.46,2020=100,M,ECOS,133.46,2.4016,0.0
 2019-01-01,KR,kr_ppi_food,생산자물가지수 — 음식료품,98.7,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_ppi_food,생산자물가지수 — 음식료품,98.7,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_ppi_food,생산자물가지수 — 음식료품,98.7,2020=100,M,ECOS,,,
@@ -55097,6 +55141,8 @@
 2026-12-13,KR,kr_ppi_food,생산자물가지수 — 음식료품,128.1,2020=100,M,ECOS,128.1,2.0798,0.0703
 2026-12-14,KR,kr_ppi_food,생산자물가지수 — 음식료품,128.1,2020=100,M,ECOS,128.1,2.0798,0.0703
 2026-12-15,KR,kr_ppi_food,생산자물가지수 — 음식료품,128.1,2020=100,M,ECOS,128.1,2.0798,0.0703
+2026-12-16,KR,kr_ppi_food,생산자물가지수 — 음식료품,128.1,2020=100,M,ECOS,128.1,2.0798,0.0703
+2026-12-17,KR,kr_ppi_food,생산자물가지수 — 음식료품,128.1,2020=100,M,ECOS,128.1,2.0798,0.0703
 2019-01-01,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,113.54,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,113.54,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,113.54,2020=100,M,ECOS,,,
@@ -58003,6 +58049,8 @@
 2026-12-13,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,135.43,2020=100,M,ECOS,135.43,53.2187,1.0823
 2026-12-14,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,135.43,2020=100,M,ECOS,135.43,53.2187,1.0823
 2026-12-15,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,135.43,2020=100,M,ECOS,135.43,53.2187,1.0823
+2026-12-16,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,135.43,2020=100,M,ECOS,135.43,53.2187,1.0823
+2026-12-17,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,135.43,2020=100,M,ECOS,135.43,53.2187,1.0823
 2019-01-01,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,98.47,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,98.47,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,98.47,2020=100,M,ECOS,,,
@@ -60909,6 +60957,8 @@
 2026-12-13,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,119.41,2020=100,M,ECOS,119.41,6.0385,0.235
 2026-12-14,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,119.41,2020=100,M,ECOS,119.41,6.0385,0.235
 2026-12-15,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,119.41,2020=100,M,ECOS,119.41,6.0385,0.235
+2026-12-16,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,119.41,2020=100,M,ECOS,119.41,6.0385,0.235
+2026-12-17,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,119.41,2020=100,M,ECOS,119.41,6.0385,0.235
 2019-01-01,KR,kr_precip,일강수량(전국대표),0.02,mm,D,KMA,,,
 2019-01-02,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA,,,
 2019-01-03,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA,,,
@@ -63814,6 +63864,8 @@
 2026-12-12,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA,4.5833,,
 2026-12-13,KR,kr_precip,일강수량(전국대표),2.66,mm,D,KMA,4.6353,,
 2026-12-14,KR,kr_precip,일강수량(전국대표),2.04,mm,D,KMA,4.228,,
+2026-12-15,KR,kr_precip,일강수량(전국대표),0.06,mm,D,KMA,4.1773,,
+2026-12-16,KR,kr_precip,일강수량(전국대표),9.54,mm,D,KMA,4.484,,
 2019-01-01,KR,kr_retail_cvs,소매판매액지수 — 편의점,98.6,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_retail_cvs,소매판매액지수 — 편의점,98.6,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_retail_cvs,소매판매액지수 — 편의점,98.6,2020=100,M,ECOS,,,
@@ -66720,6 +66772,8 @@
 2026-12-13,KR,kr_retail_cvs,소매판매액지수 — 편의점,103.4,2020=100,M,ECOS,103.4,2.6812,1.0753
 2026-12-14,KR,kr_retail_cvs,소매판매액지수 — 편의점,103.4,2020=100,M,ECOS,103.4,2.6812,1.0753
 2026-12-15,KR,kr_retail_cvs,소매판매액지수 — 편의점,103.4,2020=100,M,ECOS,103.4,2.6812,1.0753
+2026-12-16,KR,kr_retail_cvs,소매판매액지수 — 편의점,103.4,2020=100,M,ECOS,103.4,2.6812,1.0753
+2026-12-17,KR,kr_retail_cvs,소매판매액지수 — 편의점,103.4,2020=100,M,ECOS,103.4,2.6812,1.0753
 2019-01-01,KR,kr_retail_dept,소매판매액지수 — 백화점,112.4,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_retail_dept,소매판매액지수 — 백화점,112.4,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_retail_dept,소매판매액지수 — 백화점,112.4,2020=100,M,ECOS,,,
@@ -69626,6 +69680,8 @@
 2026-12-13,KR,kr_retail_dept,소매판매액지수 — 백화점,127.1,2020=100,M,ECOS,127.1,-5.9215,-6.7498
 2026-12-14,KR,kr_retail_dept,소매판매액지수 — 백화점,127.1,2020=100,M,ECOS,127.1,-5.9215,-6.7498
 2026-12-15,KR,kr_retail_dept,소매판매액지수 — 백화점,127.1,2020=100,M,ECOS,127.1,-5.9215,-6.7498
+2026-12-16,KR,kr_retail_dept,소매판매액지수 — 백화점,127.1,2020=100,M,ECOS,127.1,-5.9215,-6.7498
+2026-12-17,KR,kr_retail_dept,소매판매액지수 — 백화점,127.1,2020=100,M,ECOS,127.1,-5.9215,-6.7498
 2019-01-01,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),105.0,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),105.0,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),105.0,2020=100,M,ECOS,,,
@@ -72532,6 +72588,8 @@
 2026-12-13,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),95.6,2020=100,M,ECOS,95.6,-7.3643,-4.1123
 2026-12-14,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),95.6,2020=100,M,ECOS,95.6,-7.3643,-4.1123
 2026-12-15,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),95.6,2020=100,M,ECOS,95.6,-7.3643,-4.1123
+2026-12-16,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),95.6,2020=100,M,ECOS,95.6,-7.3643,-4.1123
+2026-12-17,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),95.6,2020=100,M,ECOS,95.6,-7.3643,-4.1123
 2019-01-01,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,101.1,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,101.1,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,101.1,2020=100,M,ECOS,,,
@@ -75438,6 +75496,8 @@
 2026-12-13,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,79.1,2020=100,M,ECOS,79.1,-12.6932,-7.4854
 2026-12-14,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,79.1,2020=100,M,ECOS,79.1,-12.6932,-7.4854
 2026-12-15,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,79.1,2020=100,M,ECOS,79.1,-12.6932,-7.4854
+2026-12-16,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,79.1,2020=100,M,ECOS,79.1,-12.6932,-7.4854
+2026-12-17,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,79.1,2020=100,M,ECOS,79.1,-12.6932,-7.4854
 2019-01-01,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,120.8,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,120.8,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,120.8,2020=100,M,ECOS,,,
@@ -78344,6 +78404,8 @@
 2026-12-13,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,111.1,2020=100,M,ECOS,111.1,-3.6427,-3.223
 2026-12-14,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,111.1,2020=100,M,ECOS,111.1,-3.6427,-3.223
 2026-12-15,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,111.1,2020=100,M,ECOS,111.1,-3.6427,-3.223
+2026-12-16,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,111.1,2020=100,M,ECOS,111.1,-3.6427,-3.223
+2026-12-17,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,111.1,2020=100,M,ECOS,111.1,-3.6427,-3.223
 2019-01-01,KR,kr_temp_avg,평균기온(전국대표),-1.46,°C,D,KMA,,,
 2019-01-02,KR,kr_temp_avg,평균기온(전국대표),-1.52,°C,D,KMA,,,
 2019-01-03,KR,kr_temp_avg,평균기온(전국대표),-0.54,°C,D,KMA,,,
@@ -81249,6 +81311,8 @@
 2026-12-12,KR,kr_temp_avg,평균기온(전국대표),5.86,°C,D,KMA,8.8253,,
 2026-12-13,KR,kr_temp_avg,평균기온(전국대표),7.18,°C,D,KMA,8.6393,,
 2026-12-14,KR,kr_temp_avg,평균기온(전국대표),7.52,°C,D,KMA,8.4573,,
+2026-12-15,KR,kr_temp_avg,평균기온(전국대표),7.16,°C,D,KMA,8.2627,,
+2026-12-16,KR,kr_temp_avg,평균기온(전국대표),7.2,°C,D,KMA,8.0707,,
 2019-01-01,KR,kr_temp_max,최고기온(전국대표),2.28,°C,D,KMA,,,
 2019-01-02,KR,kr_temp_max,최고기온(전국대표),3.58,°C,D,KMA,,,
 2019-01-03,KR,kr_temp_max,최고기온(전국대표),5.7,°C,D,KMA,,,
@@ -84154,6 +84218,8 @@
 2026-12-12,KR,kr_temp_max,최고기온(전국대표),10.18,°C,D,KMA,13.156,,
 2026-12-13,KR,kr_temp_max,최고기온(전국대표),9.76,°C,D,KMA,12.892,,
 2026-12-14,KR,kr_temp_max,최고기온(전국대표),9.68,°C,D,KMA,12.7427,,
+2026-12-15,KR,kr_temp_max,최고기온(전국대표),9.3,°C,D,KMA,12.4813,,
+2026-12-16,KR,kr_temp_max,최고기온(전국대표),8.78,°C,D,KMA,12.1273,,
 2019-01-01,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",231429.177,t,M,NASS,225031.8621,1.6881,2.9438
 2019-01-02,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",231429.177,t,M,NASS,225252.4591,1.6881,2.9438
 2019-01-03,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",231429.177,t,M,NASS,225473.0562,1.6881,2.9438
@@ -87060,6 +87126,8 @@
 2026-12-13,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",190894.803,t,M,NASS,190894.803,1.5214,5.094
 2026-12-14,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",190894.803,t,M,NASS,190894.803,1.5214,5.094
 2026-12-15,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",190894.803,t,M,NASS,190894.803,1.5214,5.094
+2026-12-16,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",190894.803,t,M,NASS,190894.803,1.5214,5.094
+2026-12-17,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",190894.803,t,M,NASS,190894.803,1.5214,5.094
 2019-01-01,US,us_beef_production_wk,USDA NASS 주간 연방검사(FI) 쇠고기 생산량,165107.623,t,W,NASS,234768.8269,-12.7517,-31.5403
 2019-01-02,US,us_beef_production_wk,USDA NASS 주간 연방검사(FI) 쇠고기 생산량,165107.623,t,W,NASS,232233.2456,-12.7517,-31.5403
 2019-01-03,US,us_beef_production_wk,USDA NASS 주간 연방검사(FI) 쇠고기 생산량,165107.623,t,W,NASS,229697.6642,-12.7517,-31.5403
@@ -92862,6 +92930,8 @@
 2026-12-13,US,us_beef_steak_price,Average Price: All Uncooked Beef Steaks (미국 도시 평균),13.039,USD/lb,M,FRED,13.039,6.1376,1.5103
 2026-12-14,US,us_beef_steak_price,Average Price: All Uncooked Beef Steaks (미국 도시 평균),13.039,USD/lb,M,FRED,13.039,6.1376,1.5103
 2026-12-15,US,us_beef_steak_price,Average Price: All Uncooked Beef Steaks (미국 도시 평균),13.039,USD/lb,M,FRED,13.039,6.1376,1.5103
+2026-12-16,US,us_beef_steak_price,Average Price: All Uncooked Beef Steaks (미국 도시 평균),13.039,USD/lb,M,FRED,13.039,6.1376,1.5103
+2026-12-17,US,us_beef_steak_price,Average Price: All Uncooked Beef Steaks (미국 도시 평균),13.039,USD/lb,M,FRED,13.039,6.1376,1.5103
 2019-01-01,US,us_cattle_slaughter_wk,"USDA NASS 주간 연방검사(FI) 소 도축두수 (500lb 이상, 송아지 제외)",441600.0,head,W,NASS,628570.0,-11.2897,-31.1184
 2019-01-02,US,us_cattle_slaughter_wk,"USDA NASS 주간 연방검사(FI) 소 도축두수 (500lb 이상, 송아지 제외)",441600.0,head,W,NASS,621920.0,-11.2897,-31.1184
 2019-01-03,US,us_cattle_slaughter_wk,"USDA NASS 주간 연방검사(FI) 소 도축두수 (500lb 이상, 송아지 제외)",441600.0,head,W,NASS,615270.0,-11.2897,-31.1184
@@ -98664,6 +98734,8 @@
 2026-12-13,US,us_corn,Global Price of Corn (사료비 proxy),216.9233,USD/metric ton,M,FRED,216.9233,9.5475,-8.4388
 2026-12-14,US,us_corn,Global Price of Corn (사료비 proxy),216.9233,USD/metric ton,M,FRED,216.9233,9.5475,-8.4388
 2026-12-15,US,us_corn,Global Price of Corn (사료비 proxy),216.9233,USD/metric ton,M,FRED,216.9233,9.5475,-8.4388
+2026-12-16,US,us_corn,Global Price of Corn (사료비 proxy),216.9233,USD/metric ton,M,FRED,216.9233,9.5475,-8.4388
+2026-12-17,US,us_corn,Global Price of Corn (사료비 proxy),216.9233,USD/metric ton,M,FRED,216.9233,9.5475,-8.4388
 2019-01-01,US,us_corn_fut,CBOT Corn Futures (근월물 연속),375.75,US cents/bushel,D,YAHOO,375.8667,6.3694,2.5239
 2019-01-02,US,us_corn_fut,CBOT Corn Futures (근월물 연속),379.75,US cents/bushel,D,YAHOO,376.05,7.5779,2.2896
 2019-01-03,US,us_corn_fut,CBOT Corn Futures (근월물 연속),383.0,US cents/bushel,D,YAHOO,376.3417,9.1168,2.338
@@ -101567,9 +101639,11 @@
 2026-12-10,US,us_corn_fut,CBOT Corn Futures (근월물 연속),427.25,US cents/bushel,D,YAHOO,441.0333,-1.838,-4.6317
 2026-12-11,US,us_corn_fut,CBOT Corn Futures (근월물 연속),427.25,US cents/bushel,D,YAHOO,440.525,-0.9849,-3.4463
 2026-12-12,US,us_corn_fut,CBOT Corn Futures (근월물 연속),427.25,US cents/bushel,D,YAHOO,439.9167,-0.9849,-4.0965
-2026-12-13,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.75,US cents/bushel,D,YAHOO,439.925,3.3024,0.0561
-2026-12-14,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.75,US cents/bushel,D,YAHOO,439.9333,1.3644,0.0561
-2026-12-15,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.75,US cents/bushel,D,YAHOO,439.8333,2.1191,-0.6685
+2026-12-13,US,us_corn_fut,CBOT Corn Futures (근월물 연속),425.25,US cents/bushel,D,YAHOO,439.2417,-1.4484,-4.5455
+2026-12-14,US,us_corn_fut,CBOT Corn Futures (근월물 연속),443.75,US cents/bushel,D,YAHOO,439.1833,0.9096,-0.3928
+2026-12-15,US,us_corn_fut,CBOT Corn Futures (근월물 연속),437.5,US cents/bushel,D,YAHOO,438.8083,0.2291,-2.507
+2026-12-16,US,us_corn_fut,CBOT Corn Futures (근월물 연속),437.5,US cents/bushel,D,YAHOO,438.5,-0.681,-2.0705
+2026-12-17,US,us_corn_fut,CBOT Corn Futures (근월물 연속),437.5,US cents/bushel,D,YAHOO,438.5667,-1.5748,0.4592
 2019-01-07,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",3.013,USD/gallon,W,FRED,,,
 2019-01-08,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",3.013,USD/gallon,W,FRED,,,
 2019-01-09,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",3.013,USD/gallon,W,FRED,,,
@@ -104468,7 +104542,10 @@
 2026-12-11,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",5.286,USD/gallon,W,FRED,5.6893,44.2292,-13.7261
 2026-12-12,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",5.286,USD/gallon,W,FRED,5.6613,44.2292,-13.7261
 2026-12-13,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",5.286,USD/gallon,W,FRED,5.6333,44.2292,-13.7261
-2026-12-14,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",5.286,USD/gallon,W,FRED,5.6052,44.2292,-13.7261
+2026-12-14,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",5.015,USD/gallon,W,FRED,5.5962,36.8349,-18.1492
+2026-12-15,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",5.015,USD/gallon,W,FRED,5.5591,39.0352,-18.1492
+2026-12-16,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",5.015,USD/gallon,W,FRED,5.5284,39.0352,-15.5297
+2026-12-17,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",5.015,USD/gallon,W,FRED,5.4977,39.0352,-15.5297
 2019-01-01,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),188.2,Index 1982=100,M,FRED,,,
 2019-01-02,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),188.2,Index 1982=100,M,FRED,,,
 2019-01-03,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),188.2,Index 1982=100,M,FRED,,,
@@ -107330,51 +107407,53 @@
 2026-10-29,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.3989,-5.8637,0.6957
 2026-10-30,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
 2026-10-31,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-01,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-02,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-03,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-04,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-05,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-06,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-07,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-08,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-09,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-10,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-11,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-12,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-13,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-14,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-15,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-16,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-17,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-18,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-19,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-20,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-21,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-22,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-23,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-24,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-25,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-26,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-27,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-28,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-29,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-11-30,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-01,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-02,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-03,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-04,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-05,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-06,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-07,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-08,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-09,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-10,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-11,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-12,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-13,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-14,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
-2026-12-15,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),343.478,Index 1982=100,M,FRED,343.478,-5.8637,0.6957
+2026-11-01,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,342.8426,-6.0435,-5.55
+2026-11-02,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,342.2071,-6.0435,-5.55
+2026-11-03,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,341.5717,-6.0435,-5.55
+2026-11-04,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,340.9363,-6.0435,-5.55
+2026-11-05,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,340.3008,-6.0435,-5.55
+2026-11-06,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,339.6654,-6.0435,-5.55
+2026-11-07,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,339.03,-6.0435,-5.55
+2026-11-08,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,338.3945,-6.0435,-5.55
+2026-11-09,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,337.7591,-6.0435,-5.55
+2026-11-10,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,337.1237,-6.0435,-5.55
+2026-11-11,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,336.4882,-6.0435,-5.55
+2026-11-12,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,335.8528,-6.0435,-5.55
+2026-11-13,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,335.2174,-6.0435,-5.55
+2026-11-14,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,334.5819,-6.0435,-5.55
+2026-11-15,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,333.9465,-6.0435,-5.55
+2026-11-16,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,333.3111,-6.0435,-5.55
+2026-11-17,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,332.6756,-6.0435,-5.55
+2026-11-18,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,332.0402,-6.0435,-5.55
+2026-11-19,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,331.4048,-6.0435,-5.55
+2026-11-20,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,330.7693,-6.0435,-5.55
+2026-11-21,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,330.1339,-6.0435,-5.55
+2026-11-22,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,329.4985,-6.0435,-5.55
+2026-11-23,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,328.863,-6.0435,-5.55
+2026-11-24,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,328.2276,-6.0435,-5.55
+2026-11-25,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,327.5922,-6.0435,-5.55
+2026-11-26,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,326.9567,-6.0435,-5.55
+2026-11-27,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,326.3213,-6.0435,-5.55
+2026-11-28,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,325.6859,-6.0435,-5.55
+2026-11-29,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,325.0504,-6.0435,-5.55
+2026-11-30,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-01,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-02,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-03,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-04,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-05,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-06,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-07,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-08,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-09,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-10,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-11,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-12,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-13,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-14,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-15,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-16,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-17,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
 2019-01-01,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),147.95,US cents/lb,D,YAHOO,146.9558,-1.0533,1.8764
 2019-01-02,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),146.525,US cents/lb,D,YAHOO,147.0267,-1.9079,1.4014
 2019-01-03,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),144.9,US cents/lb,D,YAHOO,147.0433,-2.768,0.3463
@@ -110278,9 +110357,11 @@
 2026-12-10,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),320.975,US cents/lb,D,YAHOO,330.8817,-6.5303,-3.5024
 2026-12-11,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),320.975,US cents/lb,D,YAHOO,330.3917,-5.345,-4.3792
 2026-12-12,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),320.975,US cents/lb,D,YAHOO,329.79,-5.345,-5.3241
-2026-12-13,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),321.875,US cents/lb,D,YAHOO,329.2183,-5.0796,-5.0586
-2026-12-14,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),321.875,US cents/lb,D,YAHOO,328.6467,-5.31,-5.0586
-2026-12-15,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),321.875,US cents/lb,D,YAHOO,328.13,-6.2477,-4.5943
+2026-12-13,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),321.7,US cents/lb,D,YAHOO,329.2125,-5.1312,-5.1102
+2026-12-14,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),319.975,US cents/lb,D,YAHOO,328.5775,-5.8689,-5.6191
+2026-12-15,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),315.875,US cents/lb,D,YAHOO,327.8608,-7.9953,-6.3727
+2026-12-16,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),315.875,US cents/lb,D,YAHOO,327.2042,-7.5104,-5.8705
+2026-12-17,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),315.875,US cents/lb,D,YAHOO,326.5,-7.1707,-6.2685
 2019-01-01,US,us_food_ppi,PPI: Processed Foods and Feeds,206.2,Index 1982=100,M,FRED,,,
 2019-01-02,US,us_food_ppi,PPI: Processed Foods and Feeds,206.2,Index 1982=100,M,FRED,,,
 2019-01-03,US,us_food_ppi,PPI: Processed Foods and Feeds,206.2,Index 1982=100,M,FRED,,,
@@ -113050,143 +113131,145 @@
 2026-07-29,US,us_food_ppi,PPI: Processed Foods and Feeds,278.303,Index 1982=100,M,FRED,278.3474,1.078,-0.476
 2026-07-30,US,us_food_ppi,PPI: Processed Foods and Feeds,278.303,Index 1982=100,M,FRED,278.303,1.078,-0.476
 2026-07-31,US,us_food_ppi,PPI: Processed Foods and Feeds,278.303,Index 1982=100,M,FRED,278.303,1.078,-0.476
-2026-08-01,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,278.2514,-0.1368,-0.5566
-2026-08-02,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,278.1997,-0.1368,-0.5566
-2026-08-03,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,278.1481,-0.1368,-0.5566
-2026-08-04,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,278.0965,-0.1368,-0.5566
-2026-08-05,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,278.0448,-0.1368,-0.5566
-2026-08-06,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.9932,-0.1368,-0.5566
-2026-08-07,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.9416,-0.1368,-0.5566
-2026-08-08,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.8899,-0.1368,-0.5566
-2026-08-09,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.8383,-0.1368,-0.5566
-2026-08-10,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.7867,-0.1368,-0.5566
-2026-08-11,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.735,-0.1368,-0.5566
-2026-08-12,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.6834,-0.1368,-0.5566
-2026-08-13,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.6318,-0.1368,-0.5566
-2026-08-14,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.5801,-0.1368,-0.5566
-2026-08-15,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.5285,-0.1368,-0.5566
-2026-08-16,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.4769,-0.1368,-0.5566
-2026-08-17,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.4252,-0.1368,-0.5566
-2026-08-18,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.3736,-0.1368,-0.5566
-2026-08-19,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.322,-0.1368,-0.5566
-2026-08-20,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.2703,-0.1368,-0.5566
-2026-08-21,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.2187,-0.1368,-0.5566
-2026-08-22,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.1671,-0.1368,-0.5566
-2026-08-23,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.1154,-0.1368,-0.5566
-2026-08-24,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.0638,-0.1368,-0.5566
-2026-08-25,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,277.0122,-0.1368,-0.5566
-2026-08-26,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,276.9605,-0.1368,-0.5566
-2026-08-27,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,276.9089,-0.1368,-0.5566
-2026-08-28,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,276.8573,-0.1368,-0.5566
-2026-08-29,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,276.8056,-0.1368,-0.5566
-2026-08-30,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,276.754,-0.1368,-0.5566
-2026-08-31,US,us_food_ppi,PPI: Processed Foods and Feeds,276.754,Index 1982=100,M,FRED,276.754,-0.1368,-0.5566
-2026-09-01,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.7695,-0.6704,0.1677
-2026-09-02,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.7849,-0.6704,0.1677
-2026-09-03,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.8004,-0.6704,0.1677
-2026-09-04,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.8159,-0.6704,0.1677
-2026-09-05,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.8313,-0.6704,0.1677
-2026-09-06,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.8468,-0.6704,0.1677
-2026-09-07,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.8623,-0.6704,0.1677
-2026-09-08,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.8777,-0.6704,0.1677
-2026-09-09,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.8932,-0.6704,0.1677
-2026-09-10,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.9087,-0.6704,0.1677
-2026-09-11,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.9241,-0.6704,0.1677
-2026-09-12,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.9396,-0.6704,0.1677
-2026-09-13,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.9551,-0.6704,0.1677
-2026-09-14,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.9705,-0.6704,0.1677
-2026-09-15,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,276.986,-0.6704,0.1677
-2026-09-16,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.0015,-0.6704,0.1677
-2026-09-17,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.0169,-0.6704,0.1677
-2026-09-18,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.0324,-0.6704,0.1677
-2026-09-19,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.0479,-0.6704,0.1677
-2026-09-20,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.0633,-0.6704,0.1677
-2026-09-21,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.0788,-0.6704,0.1677
-2026-09-22,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.0943,-0.6704,0.1677
-2026-09-23,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.1097,-0.6704,0.1677
-2026-09-24,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.1252,-0.6704,0.1677
-2026-09-25,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.1407,-0.6704,0.1677
-2026-09-26,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.1561,-0.6704,0.1677
-2026-09-27,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.1716,-0.6704,0.1677
-2026-09-28,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.1871,-0.6704,0.1677
-2026-09-29,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.2025,-0.6704,0.1677
-2026-09-30,US,us_food_ppi,PPI: Processed Foods and Feeds,277.218,Index 1982=100,M,FRED,277.218,-0.6704,0.1677
-2026-10-01,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.2319,0.8753,0.1504
-2026-10-02,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.2458,0.8753,0.1504
-2026-10-03,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.2597,0.8753,0.1504
-2026-10-04,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.2736,0.8753,0.1504
-2026-10-05,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.2875,0.8753,0.1504
-2026-10-06,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.3014,0.8753,0.1504
-2026-10-07,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.3153,0.8753,0.1504
-2026-10-08,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.3292,0.8753,0.1504
-2026-10-09,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.3431,0.8753,0.1504
-2026-10-10,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.357,0.8753,0.1504
-2026-10-11,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.3709,0.8753,0.1504
-2026-10-12,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.3848,0.8753,0.1504
-2026-10-13,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.3987,0.8753,0.1504
-2026-10-14,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.4126,0.8753,0.1504
-2026-10-15,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.4265,0.8753,0.1504
-2026-10-16,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.4404,0.8753,0.1504
-2026-10-17,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.4543,0.8753,0.1504
-2026-10-18,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.4682,0.8753,0.1504
-2026-10-19,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.4821,0.8753,0.1504
-2026-10-20,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.496,0.8753,0.1504
-2026-10-21,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.5099,0.8753,0.1504
-2026-10-22,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.5238,0.8753,0.1504
-2026-10-23,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.5377,0.8753,0.1504
-2026-10-24,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.5516,0.8753,0.1504
-2026-10-25,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.5655,0.8753,0.1504
-2026-10-26,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.5794,0.8753,0.1504
-2026-10-27,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.5933,0.8753,0.1504
-2026-10-28,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.6072,0.8753,0.1504
-2026-10-29,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.6211,0.8753,0.1504
-2026-10-30,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-10-31,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-01,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-02,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-03,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-04,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-05,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-06,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-07,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-08,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-09,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-10,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-11,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-12,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-13,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-14,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-15,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-16,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-17,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-18,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-19,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-20,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-21,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-22,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-23,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-24,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-25,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-26,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-27,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-28,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-29,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-11-30,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-01,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-02,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-03,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-04,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-05,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-06,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-07,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-08,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-09,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-10,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-11,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-12,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-13,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-14,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
-2026-12-15,US,us_food_ppi,PPI: Processed Foods and Feeds,277.635,Index 1982=100,M,FRED,277.635,0.8753,0.1504
+2026-08-01,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,278.2514,-0.1364,-0.5562
+2026-08-02,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,278.1998,-0.1364,-0.5562
+2026-08-03,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,278.1482,-0.1364,-0.5562
+2026-08-04,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,278.0966,-0.1364,-0.5562
+2026-08-05,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,278.045,-0.1364,-0.5562
+2026-08-06,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.9934,-0.1364,-0.5562
+2026-08-07,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.9418,-0.1364,-0.5562
+2026-08-08,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.8902,-0.1364,-0.5562
+2026-08-09,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.8386,-0.1364,-0.5562
+2026-08-10,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.787,-0.1364,-0.5562
+2026-08-11,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.7354,-0.1364,-0.5562
+2026-08-12,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.6838,-0.1364,-0.5562
+2026-08-13,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.6322,-0.1364,-0.5562
+2026-08-14,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.5806,-0.1364,-0.5562
+2026-08-15,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.529,-0.1364,-0.5562
+2026-08-16,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.4774,-0.1364,-0.5562
+2026-08-17,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.4258,-0.1364,-0.5562
+2026-08-18,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.3742,-0.1364,-0.5562
+2026-08-19,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.3226,-0.1364,-0.5562
+2026-08-20,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.271,-0.1364,-0.5562
+2026-08-21,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.2194,-0.1364,-0.5562
+2026-08-22,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.1678,-0.1364,-0.5562
+2026-08-23,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.1162,-0.1364,-0.5562
+2026-08-24,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.0646,-0.1364,-0.5562
+2026-08-25,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,277.013,-0.1364,-0.5562
+2026-08-26,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,276.9614,-0.1364,-0.5562
+2026-08-27,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,276.9098,-0.1364,-0.5562
+2026-08-28,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,276.8582,-0.1364,-0.5562
+2026-08-29,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,276.8066,-0.1364,-0.5562
+2026-08-30,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,276.755,-0.1364,-0.5562
+2026-08-31,US,us_food_ppi,PPI: Processed Foods and Feeds,276.755,Index 1982=100,M,FRED,276.755,-0.1364,-0.5562
+2026-09-01,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,276.779,-0.578,0.2605
+2026-09-02,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,276.8031,-0.578,0.2605
+2026-09-03,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,276.8271,-0.578,0.2605
+2026-09-04,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,276.8511,-0.578,0.2605
+2026-09-05,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,276.8752,-0.578,0.2605
+2026-09-06,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,276.8992,-0.578,0.2605
+2026-09-07,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,276.9232,-0.578,0.2605
+2026-09-08,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,276.9473,-0.578,0.2605
+2026-09-09,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,276.9713,-0.578,0.2605
+2026-09-10,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,276.9953,-0.578,0.2605
+2026-09-11,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.0194,-0.578,0.2605
+2026-09-12,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.0434,-0.578,0.2605
+2026-09-13,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.0674,-0.578,0.2605
+2026-09-14,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.0915,-0.578,0.2605
+2026-09-15,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.1155,-0.578,0.2605
+2026-09-16,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.1395,-0.578,0.2605
+2026-09-17,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.1636,-0.578,0.2605
+2026-09-18,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.1876,-0.578,0.2605
+2026-09-19,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.2116,-0.578,0.2605
+2026-09-20,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.2357,-0.578,0.2605
+2026-09-21,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.2597,-0.578,0.2605
+2026-09-22,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.2837,-0.578,0.2605
+2026-09-23,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.3078,-0.578,0.2605
+2026-09-24,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.3318,-0.578,0.2605
+2026-09-25,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.3558,-0.578,0.2605
+2026-09-26,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.3799,-0.578,0.2605
+2026-09-27,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.4039,-0.578,0.2605
+2026-09-28,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.4279,-0.578,0.2605
+2026-09-29,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.452,-0.578,0.2605
+2026-09-30,US,us_food_ppi,PPI: Processed Foods and Feeds,277.476,Index 1982=100,M,FRED,277.476,-0.578,0.2605
+2026-10-01,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4773,0.8317,0.0141
+2026-10-02,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4786,0.8317,0.0141
+2026-10-03,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4799,0.8317,0.0141
+2026-10-04,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4812,0.8317,0.0141
+2026-10-05,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4825,0.8317,0.0141
+2026-10-06,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4838,0.8317,0.0141
+2026-10-07,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4851,0.8317,0.0141
+2026-10-08,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4864,0.8317,0.0141
+2026-10-09,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4877,0.8317,0.0141
+2026-10-10,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.489,0.8317,0.0141
+2026-10-11,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4903,0.8317,0.0141
+2026-10-12,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4916,0.8317,0.0141
+2026-10-13,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4929,0.8317,0.0141
+2026-10-14,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4942,0.8317,0.0141
+2026-10-15,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4955,0.8317,0.0141
+2026-10-16,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4968,0.8317,0.0141
+2026-10-17,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4981,0.8317,0.0141
+2026-10-18,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.4994,0.8317,0.0141
+2026-10-19,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.5007,0.8317,0.0141
+2026-10-20,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.502,0.8317,0.0141
+2026-10-21,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.5033,0.8317,0.0141
+2026-10-22,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.5046,0.8317,0.0141
+2026-10-23,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.5059,0.8317,0.0141
+2026-10-24,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.5072,0.8317,0.0141
+2026-10-25,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.5085,0.8317,0.0141
+2026-10-26,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.5098,0.8317,0.0141
+2026-10-27,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.5111,0.8317,0.0141
+2026-10-28,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.5124,0.8317,0.0141
+2026-10-29,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.5137,0.8317,0.0141
+2026-10-30,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.515,0.8317,0.0141
+2026-10-31,US,us_food_ppi,PPI: Processed Foods and Feeds,277.515,Index 1982=100,M,FRED,277.515,0.8317,0.0141
+2026-11-01,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.4905,0.8545,-0.2645
+2026-11-02,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.4661,0.8545,-0.2645
+2026-11-03,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.4416,0.8545,-0.2645
+2026-11-04,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.4171,0.8545,-0.2645
+2026-11-05,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.3927,0.8545,-0.2645
+2026-11-06,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.3682,0.8545,-0.2645
+2026-11-07,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.3437,0.8545,-0.2645
+2026-11-08,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.3193,0.8545,-0.2645
+2026-11-09,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.2948,0.8545,-0.2645
+2026-11-10,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.2703,0.8545,-0.2645
+2026-11-11,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.2459,0.8545,-0.2645
+2026-11-12,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.2214,0.8545,-0.2645
+2026-11-13,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.1969,0.8545,-0.2645
+2026-11-14,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.1725,0.8545,-0.2645
+2026-11-15,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.148,0.8545,-0.2645
+2026-11-16,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.1235,0.8545,-0.2645
+2026-11-17,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.0991,0.8545,-0.2645
+2026-11-18,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.0746,0.8545,-0.2645
+2026-11-19,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.0501,0.8545,-0.2645
+2026-11-20,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.0257,0.8545,-0.2645
+2026-11-21,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,277.0012,0.8545,-0.2645
+2026-11-22,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.9767,0.8545,-0.2645
+2026-11-23,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.9523,0.8545,-0.2645
+2026-11-24,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.9278,0.8545,-0.2645
+2026-11-25,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.9033,0.8545,-0.2645
+2026-11-26,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.8789,0.8545,-0.2645
+2026-11-27,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.8544,0.8545,-0.2645
+2026-11-28,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.8299,0.8545,-0.2645
+2026-11-29,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.8055,0.8545,-0.2645
+2026-11-30,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-01,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-02,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-03,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-04,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-05,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-06,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-07,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-08,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-09,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-10,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-11,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-12,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-13,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-14,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-15,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-16,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-17,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
 2019-01-01,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",3.801,USD/lb,M,FRED,,,
 2019-01-02,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",3.801,USD/lb,M,FRED,,,
 2019-01-03,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",3.801,USD/lb,M,FRED,,,
@@ -116093,6 +116176,8 @@
 2026-12-13,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",6.761,USD/lb,M,FRED,6.761,3.3792,0.0888
 2026-12-14,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",6.761,USD/lb,M,FRED,6.761,3.3792,0.0888
 2026-12-15,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",6.761,USD/lb,M,FRED,6.761,3.3792,0.0888
+2026-12-16,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",6.761,USD/lb,M,FRED,6.761,3.3792,0.0888
+2026-12-17,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",6.761,USD/lb,M,FRED,6.761,3.3792,0.0888
 2019-01-01,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),123.525,US cents/lb,D,YAHOO,120.44,0.1419,5.6446
 2019-01-02,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),123.225,US cents/lb,D,YAHOO,120.6217,0.2237,5.4332
 2019-01-03,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),121.925,US cents/lb,D,YAHOO,120.76,-0.2658,3.5237
@@ -118996,9 +119081,11 @@
 2026-12-10,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),216.275,US cents/lb,D,YAHOO,221.1117,-6.1205,-1.233
 2026-12-11,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),216.275,US cents/lb,D,YAHOO,221.0242,-5.8856,-1.1992
 2026-12-12,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),216.275,US cents/lb,D,YAHOO,220.8783,-5.8856,-1.9828
-2026-12-13,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),220.35,US cents/lb,D,YAHOO,220.8683,-4.1123,-0.136
-2026-12-14,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),220.35,US cents/lb,D,YAHOO,220.8583,-4.5381,-0.136
-2026-12-15,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),220.35,US cents/lb,D,YAHOO,220.8592,-4.6723,0.0113
+2026-12-13,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),217.0,US cents/lb,D,YAHOO,220.7567,-5.5701,-1.6542
+2026-12-14,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),216.675,US cents/lb,D,YAHOO,220.6242,-6.1302,-1.8015
+2026-12-15,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),218.225,US cents/lb,D,YAHOO,220.5542,-5.5916,-0.9531
+2026-12-16,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),218.225,US cents/lb,D,YAHOO,220.5358,-5.2432,-0.2514
+2026-12-17,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),218.225,US cents/lb,D,YAHOO,220.4842,-4.4654,-0.7053
 2019-01-01,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),307.2,Index Jun 1988=100,M,FRED,,,
 2019-01-02,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),307.2,Index Jun 1988=100,M,FRED,,,
 2019-01-03,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),307.2,Index Jun 1988=100,M,FRED,,,
@@ -121829,82 +121916,84 @@
 2026-09-28,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),573.44,Index Jun 1988=100,M,FRED,571.4947,46.6786,5.3612
 2026-09-29,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),573.44,Index Jun 1988=100,M,FRED,572.4674,46.6786,5.3612
 2026-09-30,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),573.44,Index Jun 1988=100,M,FRED,573.44,46.6786,5.3612
-2026-10-01,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.4243,36.1953,-0.0823
-2026-10-02,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.4085,36.1953,-0.0823
-2026-10-03,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.3928,36.1953,-0.0823
-2026-10-04,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.3771,36.1953,-0.0823
-2026-10-05,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.3613,36.1953,-0.0823
-2026-10-06,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.3456,36.1953,-0.0823
-2026-10-07,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.3299,36.1953,-0.0823
-2026-10-08,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.3141,36.1953,-0.0823
-2026-10-09,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.2984,36.1953,-0.0823
-2026-10-10,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.2827,36.1953,-0.0823
-2026-10-11,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.2669,36.1953,-0.0823
-2026-10-12,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.2512,36.1953,-0.0823
-2026-10-13,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.2355,36.1953,-0.0823
-2026-10-14,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.2197,36.1953,-0.0823
-2026-10-15,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.204,36.1953,-0.0823
-2026-10-16,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.1883,36.1953,-0.0823
-2026-10-17,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.1725,36.1953,-0.0823
-2026-10-18,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.1568,36.1953,-0.0823
-2026-10-19,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.1411,36.1953,-0.0823
-2026-10-20,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.1253,36.1953,-0.0823
-2026-10-21,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.1096,36.1953,-0.0823
-2026-10-22,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.0939,36.1953,-0.0823
-2026-10-23,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.0781,36.1953,-0.0823
-2026-10-24,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.0624,36.1953,-0.0823
-2026-10-25,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.0467,36.1953,-0.0823
-2026-10-26,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.0309,36.1953,-0.0823
-2026-10-27,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,573.0152,36.1953,-0.0823
-2026-10-28,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.9995,36.1953,-0.0823
-2026-10-29,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.9837,36.1953,-0.0823
-2026-10-30,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-10-31,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-01,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-02,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-03,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-04,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-05,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-06,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-07,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-08,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-09,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-10,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-11,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-12,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-13,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-14,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-15,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-16,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-17,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-18,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-19,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-20,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-21,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-22,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-23,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-24,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-25,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-26,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-27,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-28,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-29,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-11-30,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-01,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-02,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-03,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-04,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-05,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-06,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-07,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-08,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-09,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-10,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-11,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-12,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-13,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-14,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
-2026-12-15,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),572.968,Index Jun 1988=100,M,FRED,572.968,36.1953,-0.0823
+2026-10-01,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,573.3628,35.7572,-0.4037
+2026-10-02,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,573.2857,35.7572,-0.4037
+2026-10-03,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,573.2085,35.7572,-0.4037
+2026-10-04,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,573.1313,35.7572,-0.4037
+2026-10-05,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,573.0542,35.7572,-0.4037
+2026-10-06,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,572.977,35.7572,-0.4037
+2026-10-07,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,572.8998,35.7572,-0.4037
+2026-10-08,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,572.8227,35.7572,-0.4037
+2026-10-09,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,572.7455,35.7572,-0.4037
+2026-10-10,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,572.6683,35.7572,-0.4037
+2026-10-11,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,572.5912,35.7572,-0.4037
+2026-10-12,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,572.514,35.7572,-0.4037
+2026-10-13,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,572.4368,35.7572,-0.4037
+2026-10-14,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,572.3597,35.7572,-0.4037
+2026-10-15,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,572.2825,35.7572,-0.4037
+2026-10-16,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,572.2053,35.7572,-0.4037
+2026-10-17,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,572.1282,35.7572,-0.4037
+2026-10-18,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,572.051,35.7572,-0.4037
+2026-10-19,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,571.9738,35.7572,-0.4037
+2026-10-20,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,571.8967,35.7572,-0.4037
+2026-10-21,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,571.8195,35.7572,-0.4037
+2026-10-22,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,571.7423,35.7572,-0.4037
+2026-10-23,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,571.6652,35.7572,-0.4037
+2026-10-24,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,571.588,35.7572,-0.4037
+2026-10-25,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,571.5108,35.7572,-0.4037
+2026-10-26,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,571.4337,35.7572,-0.4037
+2026-10-27,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,571.3565,35.7572,-0.4037
+2026-10-28,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,571.2793,35.7572,-0.4037
+2026-10-29,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,571.2022,35.7572,-0.4037
+2026-10-30,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,571.125,35.7572,-0.4037
+2026-10-31,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),571.125,Index Jun 1988=100,M,FRED,571.125,35.7572,-0.4037
+2026-11-01,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,571.6766,45.9239,2.8973
+2026-11-02,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,572.2281,45.9239,2.8973
+2026-11-03,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,572.7797,45.9239,2.8973
+2026-11-04,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,573.3313,45.9239,2.8973
+2026-11-05,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,573.8828,45.9239,2.8973
+2026-11-06,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,574.4344,45.9239,2.8973
+2026-11-07,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,574.986,45.9239,2.8973
+2026-11-08,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,575.5375,45.9239,2.8973
+2026-11-09,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,576.0891,45.9239,2.8973
+2026-11-10,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,576.6407,45.9239,2.8973
+2026-11-11,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,577.1922,45.9239,2.8973
+2026-11-12,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,577.7438,45.9239,2.8973
+2026-11-13,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,578.2954,45.9239,2.8973
+2026-11-14,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,578.8469,45.9239,2.8973
+2026-11-15,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,579.3985,45.9239,2.8973
+2026-11-16,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,579.9501,45.9239,2.8973
+2026-11-17,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,580.5016,45.9239,2.8973
+2026-11-18,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,581.0532,45.9239,2.8973
+2026-11-19,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,581.6048,45.9239,2.8973
+2026-11-20,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,582.1563,45.9239,2.8973
+2026-11-21,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,582.7079,45.9239,2.8973
+2026-11-22,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,583.2595,45.9239,2.8973
+2026-11-23,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,583.811,45.9239,2.8973
+2026-11-24,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,584.3626,45.9239,2.8973
+2026-11-25,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,584.9142,45.9239,2.8973
+2026-11-26,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,585.4657,45.9239,2.8973
+2026-11-27,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,586.0173,45.9239,2.8973
+2026-11-28,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,586.5689,45.9239,2.8973
+2026-11-29,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.1204,45.9239,2.8973
+2026-11-30,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-01,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-02,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-03,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-04,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-05,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-06,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-07,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-08,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-09,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-10,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-11,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-12,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-13,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-14,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-15,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-16,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-17,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
 2019-01-01,US,us_soybean,Global Price of Soybeans (사료비),333.7771,USD/metric ton,M,FRED,,,
 2019-01-02,US,us_soybean,Global Price of Soybeans (사료비),333.7771,USD/metric ton,M,FRED,,,
 2019-01-03,US,us_soybean,Global Price of Soybeans (사료비),333.7771,USD/metric ton,M,FRED,,,
@@ -124811,6 +124900,8 @@
 2026-12-13,US,us_soybean,Global Price of Soybeans (사료비),458.8316,USD/metric ton,M,FRED,458.8316,23.4832,-4.7518
 2026-12-14,US,us_soybean,Global Price of Soybeans (사료비),458.8316,USD/metric ton,M,FRED,458.8316,23.4832,-4.7518
 2026-12-15,US,us_soybean,Global Price of Soybeans (사료비),458.8316,USD/metric ton,M,FRED,458.8316,23.4832,-4.7518
+2026-12-16,US,us_soybean,Global Price of Soybeans (사료비),458.8316,USD/metric ton,M,FRED,458.8316,23.4832,-4.7518
+2026-12-17,US,us_soybean,Global Price of Soybeans (사료비),458.8316,USD/metric ton,M,FRED,458.8316,23.4832,-4.7518
 2019-01-01,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",344.7295,USD/metric ton,M,FRED,,,
 2019-01-02,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",344.7295,USD/metric ton,M,FRED,,,
 2019-01-03,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",344.7295,USD/metric ton,M,FRED,,,
@@ -127717,6 +127808,8 @@
 2026-12-13,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",488.256,USD/metric ton,M,FRED,488.256,63.9468,-0.002
 2026-12-14,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",488.256,USD/metric ton,M,FRED,488.256,63.9468,-0.002
 2026-12-15,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",488.256,USD/metric ton,M,FRED,488.256,63.9468,-0.002
+2026-12-16,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",488.256,USD/metric ton,M,FRED,488.256,63.9468,-0.002
+2026-12-17,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",488.256,USD/metric ton,M,FRED,488.256,63.9468,-0.002
 2019-01-02,US,us_wti,"WTI Crude Oil (Cushing, OK)",46.31,USD/barrel,D,FRED,,,
 2019-01-03,US,us_wti,"WTI Crude Oil (Cushing, OK)",46.92,USD/barrel,D,FRED,,,
 2019-01-04,US,us_wti,"WTI Crude Oil (Cushing, OK)",47.76,USD/barrel,D,FRED,,,
@@ -130615,7 +130708,12 @@
 2026-12-06,US,us_wti,"WTI Crude Oil (Cushing, OK)",85.15,USD/barrel,D,FRED,87.3583,41.3747,-9.7701
 2026-12-07,US,us_wti,"WTI Crude Oil (Cushing, OK)",83.58,USD/barrel,D,FRED,86.9987,38.7681,-11.4337
 2026-12-08,US,us_wti,"WTI Crude Oil (Cushing, OK)",84.21,USD/barrel,D,FRED,86.66,42.6321,-10.7661
-2026-12-09,US,us_wti,"WTI Crude Oil (Cushing, OK)",84.21,USD/barrel,D,FRED,86.4537,44.1952,-6.8473
-2026-12-10,US,us_wti,"WTI Crude Oil (Cushing, OK)",84.21,USD/barrel,D,FRED,86.2733,43.5316,-6.0366
-2026-12-11,US,us_wti,"WTI Crude Oil (Cushing, OK)",84.21,USD/barrel,D,FRED,86.093,45.7929,-6.0366
-2026-12-12,US,us_wti,"WTI Crude Oil (Cushing, OK)",84.21,USD/barrel,D,FRED,85.8233,46.1725,-8.7649
+2026-12-09,US,us_wti,"WTI Crude Oil (Cushing, OK)",83.93,USD/barrel,D,FRED,86.4443,43.7158,-7.1571
+2026-12-10,US,us_wti,"WTI Crude Oil (Cushing, OK)",83.75,USD/barrel,D,FRED,86.2487,42.7476,-6.5499
+2026-12-11,US,us_wti,"WTI Crude Oil (Cushing, OK)",79.0,USD/barrel,D,FRED,85.8947,36.7729,-11.85
+2026-12-12,US,us_wti,"WTI Crude Oil (Cushing, OK)",79.0,USD/barrel,D,FRED,85.4513,37.129,-14.4095
+2026-12-13,US,us_wti,"WTI Crude Oil (Cushing, OK)",79.0,USD/barrel,D,FRED,85.0193,37.129,-14.0931
+2026-12-14,US,us_wti,"WTI Crude Oil (Cushing, OK)",79.19,USD/barrel,D,FRED,84.5937,37.4588,-13.8865
+2026-12-15,US,us_wti,"WTI Crude Oil (Cushing, OK)",77.73,USD/barrel,D,FRED,84.1193,36.4402,-15.4741
+2026-12-16,US,us_wti,"WTI Crude Oil (Cushing, OK)",77.73,USD/barrel,D,FRED,83.7357,40.2056,-12.8978
+2026-12-17,US,us_wti,"WTI Crude Oil (Cushing, OK)",77.73,USD/barrel,D,FRED,83.3423,38.6303,-13.1799
