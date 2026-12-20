@@ -44418,12 +44418,26 @@
 2026-12-16,KR,kr_precip,일강수량(전국대표),9.54,mm,D,KMA
 2026-12-16,KR,kr_temp_avg,평균기온(전국대표),7.2,°C,D,KMA
 2026-12-16,KR,kr_temp_max,최고기온(전국대표),8.78,°C,D,KMA
-2026-12-16,US,us_corn_fut,CBOT Corn Futures (근월물 연속),441.0,US cents/bushel,D,YAHOO
-2026-12-16,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),312.0,US cents/lb,D,YAHOO
-2026-12-16,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),219.3,US cents/lb,D,YAHOO
+2026-12-16,US,us_corn_fut,CBOT Corn Futures (근월물 연속),441.5,US cents/bushel,D,YAHOO
+2026-12-16,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),317.275,US cents/lb,D,YAHOO
+2026-12-16,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),215.95,US cents/lb,D,YAHOO
 2026-12-17,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",1055.0084,AU c/kg cwt,D,MLA
 2026-12-17,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),471.7269,AU c/kg lwt,D,MLA
 2026-12-17,KR,kr_fx_aud,원/호주달러 환율(매매기준율),862.76,원,D,ECOS
 2026-12-17,KR,kr_precip,일강수량(전국대표),2.78,mm,D,KMA
 2026-12-17,KR,kr_temp_avg,평균기온(전국대표),6.18,°C,D,KMA
 2026-12-17,KR,kr_temp_max,최고기온(전국대표),8.36,°C,D,KMA
+2026-12-17,US,us_corn_fut,CBOT Corn Futures (근월물 연속),441.25,US cents/bushel,D,YAHOO
+2026-12-17,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),312.825,US cents/lb,D,YAHOO
+2026-12-17,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),221.425,US cents/lb,D,YAHOO
+2026-12-18,AU,au_heavy_steer,MLA National Heavy Steer Indicator (수출용 비육 거세우),479.2779,AU c/kg lwt,D,MLA
+2026-12-18,KR,kr_fx_aud,원/호주달러 환율(매매기준율),870.28,원,D,ECOS
+2026-12-18,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
+2026-12-18,KR,kr_temp_avg,평균기온(전국대표),3.48,°C,D,KMA
+2026-12-18,KR,kr_temp_max,최고기온(전국대표),6.72,°C,D,KMA
+2026-12-19,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
+2026-12-19,KR,kr_temp_avg,평균기온(전국대표),2.12,°C,D,KMA
+2026-12-19,KR,kr_temp_max,최고기온(전국대표),6.1,°C,D,KMA
+2026-12-20,KR,kr_precip,일강수량(전국대표),1.22,mm,D,KMA
+2026-12-20,KR,kr_temp_avg,평균기온(전국대표),0.8,°C,D,KMA
+2026-12-20,KR,kr_temp_max,최고기온(전국대표),4.66,°C,D,KMA
