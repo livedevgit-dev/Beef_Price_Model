@@ -114,7 +114,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 
 ## 부록: 자동생성 컬럼 스키마
 
-> 마지막 갱신: 2026-12-30 08:17
+> 마지막 갱신: 2026-12-30 08:33
 > `python src/utils/extract_data_schema.py` 또는 `python src/run_daily_update.py` 파이프라인에서 자동 갱신
 
 ### 폴더: `0_raw/`
@@ -658,7 +658,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | 데이터 | object | 미트박스 시세 | USDA 부위시세 |
 | 소스 | object | 미트박스 | USDA |
 | 주기 | object | 일 | 일 |
-| 최신데이터 | object | 2026-12-29 | 2026-12-28 |
+| 최신데이터 | object | 2026-12-30 | 2026-12-29 |
 | 지연(일) | int64 | 0 | 1 |
 | 상태 | object | 최신 | 최신 |
 
