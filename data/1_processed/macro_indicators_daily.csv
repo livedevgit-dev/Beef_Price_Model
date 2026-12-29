@@ -2919,6 +2919,7 @@
 2026-12-27,AU,au_beef_price,IMF Global Price of Beef (호주·NZ 냉동 정육 CIF 미국),293.5238,US cents/lb,M,FRED,293.5238,-9.8237,0.1632
 2026-12-28,AU,au_beef_price,IMF Global Price of Beef (호주·NZ 냉동 정육 CIF 미국),293.5238,US cents/lb,M,FRED,293.5238,-9.8237,0.1632
 2026-12-29,AU,au_beef_price,IMF Global Price of Beef (호주·NZ 냉동 정육 CIF 미국),293.5238,US cents/lb,M,FRED,293.5238,-9.8237,0.1632
+2026-12-30,AU,au_beef_price,IMF Global Price of Beef (호주·NZ 냉동 정육 CIF 미국),293.5238,US cents/lb,M,FRED,293.5238,-9.8237,0.1632
 2019-01-02,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",472.7273,AU c/kg cwt,D,MLA,,,
 2019-01-03,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",472.7273,AU c/kg cwt,D,MLA,,,
 2019-01-04,AU,au_eyci,"MLA Eastern Young Cattle Indicator (EYCI, 호주 소 가격 대표)",472.7273,AU c/kg cwt,D,MLA,,,
@@ -11580,6 +11581,7 @@
 2026-12-27,KR,kr_base_rate,한국은행 기준금리,3.25,연%,M,ECOS,3.25,30.0,8.3333
 2026-12-28,KR,kr_base_rate,한국은행 기준금리,3.25,연%,M,ECOS,3.25,30.0,8.3333
 2026-12-29,KR,kr_base_rate,한국은행 기준금리,3.25,연%,M,ECOS,3.25,30.0,8.3333
+2026-12-30,KR,kr_base_rate,한국은행 기준금리,3.25,연%,M,ECOS,3.25,30.0,8.3333
 2019-01-01,KR,kr_ccsi,소비자심리지수(CCSI),98.3,p (장기평균=100),M,ECOS,,,
 2019-01-02,KR,kr_ccsi,소비자심리지수(CCSI),98.3,p (장기평균=100),M,ECOS,,,
 2019-01-03,KR,kr_ccsi,소비자심리지수(CCSI),98.3,p (장기평균=100),M,ECOS,,,
@@ -14500,6 +14502,7 @@
 2026-12-27,KR,kr_ccsi,소비자심리지수(CCSI),102.0,p (장기평균=100),M,ECOS,102.11,-7.1038,-1.0669
 2026-12-28,KR,kr_ccsi,소비자심리지수(CCSI),102.0,p (장기평균=100),M,ECOS,102.0733,-7.1038,-1.0669
 2026-12-29,KR,kr_ccsi,소비자심리지수(CCSI),102.0,p (장기평균=100),M,ECOS,102.0367,-7.1038,-1.0669
+2026-12-30,KR,kr_ccsi,소비자심리지수(CCSI),102.0,p (장기평균=100),M,ECOS,102.0,-7.1038,-1.0669
 2019-01-01,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,91.195,2020=100,M,ECOS,91.0007,2.177,0.2209
 2019-01-02,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,91.195,2020=100,M,ECOS,91.0074,2.177,0.2209
 2019-01-03,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,91.195,2020=100,M,ECOS,91.0141,2.177,0.2209
@@ -17420,6 +17423,7 @@
 2026-12-27,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,119.47,2020=100,M,ECOS,119.47,9.3447,-0.3254
 2026-12-28,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,119.47,2020=100,M,ECOS,119.47,9.3447,-0.3254
 2026-12-29,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,119.47,2020=100,M,ECOS,119.47,9.3447,-0.3254
+2026-12-30,KR,kr_cpi_beef_dom,소비자물가지수 — 국산 쇠고기,119.47,2020=100,M,ECOS,119.47,9.3447,-0.3254
 2019-01-01,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,96.731,2020=100,M,ECOS,97.0751,3.3528,-0.3667
 2019-01-02,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,96.731,2020=100,M,ECOS,97.0633,3.3528,-0.3667
 2019-01-03,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,96.731,2020=100,M,ECOS,97.0514,3.3528,-0.3667
@@ -20340,6 +20344,7 @@
 2026-12-27,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,151.41,2020=100,M,ECOS,151.41,7.5279,2.1178
 2026-12-28,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,151.41,2020=100,M,ECOS,151.41,7.5279,2.1178
 2026-12-29,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,151.41,2020=100,M,ECOS,151.41,7.5279,2.1178
+2026-12-30,KR,kr_cpi_beef_imp,소비자물가지수 — 수입 쇠고기,151.41,2020=100,M,ECOS,151.41,7.5279,2.1178
 2019-01-01,KR,kr_cpi_diesel,소비자물가지수 — 경유,104.995,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_cpi_diesel,소비자물가지수 — 경유,104.995,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_cpi_diesel,소비자물가지수 — 경유,104.995,2020=100,M,ECOS,,,
@@ -23260,6 +23265,7 @@
 2026-12-27,KR,kr_cpi_diesel,소비자물가지수 — 경유,153.09,2020=100,M,ECOS,153.09,13.7032,-0.0653
 2026-12-28,KR,kr_cpi_diesel,소비자물가지수 — 경유,153.09,2020=100,M,ECOS,153.09,13.7032,-0.0653
 2026-12-29,KR,kr_cpi_diesel,소비자물가지수 — 경유,153.09,2020=100,M,ECOS,153.09,13.7032,-0.0653
+2026-12-30,KR,kr_cpi_diesel,소비자물가지수 — 경유,153.09,2020=100,M,ECOS,153.09,13.7032,-0.0653
 2019-01-01,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),98.891,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),98.891,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),98.891,2020=100,M,ECOS,,,
@@ -26180,6 +26186,7 @@
 2026-12-27,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),129.44,2020=100,M,ECOS,129.44,2.9753,0.2245
 2026-12-28,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),129.44,2020=100,M,ECOS,129.44,2.9753,0.2245
 2026-12-29,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),129.44,2020=100,M,ECOS,129.44,2.9753,0.2245
+2026-12-30,KR,kr_cpi_dineout,소비자물가지수 — 외식(음식 서비스),129.44,2020=100,M,ECOS,129.44,2.9753,0.2245
 2019-01-01,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),96.662,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),96.662,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),96.662,2020=100,M,ECOS,,,
@@ -29100,6 +29107,7 @@
 2026-12-27,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),124.53,2020=100,M,ECOS,124.53,3.1475,0.2092
 2026-12-28,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),124.53,2020=100,M,ECOS,124.53,3.1475,0.2092
 2026-12-29,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),124.53,2020=100,M,ECOS,124.53,3.1475,0.2092
+2026-12-30,KR,kr_cpi_dineout_beef,소비자물가지수 — 쇠고기(외식),124.53,2020=100,M,ECOS,124.53,3.1475,0.2092
 2019-01-01,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,95.789,2020=100,M,ECOS,95.8402,2.6413,-0.0553
 2019-01-02,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,95.789,2020=100,M,ECOS,95.8385,2.6413,-0.0553
 2019-01-03,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,95.789,2020=100,M,ECOS,95.8367,2.6413,-0.0553
@@ -32020,6 +32028,7 @@
 2026-12-27,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,127.42,2020=100,M,ECOS,127.42,0.2675,-1.5986
 2026-12-28,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,127.42,2020=100,M,ECOS,127.42,0.2675,-1.5986
 2026-12-29,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,127.42,2020=100,M,ECOS,127.42,0.2675,-1.5986
+2026-12-30,KR,kr_cpi_food,소비자물가지수 — 식료품 및 비주류음료,127.42,2020=100,M,ECOS,127.42,0.2675,-1.5986
 2019-01-01,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,84.205,2020=100,M,ECOS,87.425,-6.7032,-3.8053
 2019-01-02,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,84.205,2020=100,M,ECOS,87.3139,-6.7032,-3.8053
 2019-01-03,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,84.205,2020=100,M,ECOS,87.2029,-6.7032,-3.8053
@@ -34940,6 +34949,7 @@
 2026-12-27,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,131.14,2020=100,M,ECOS,131.14,0.9235,-5.2662
 2026-12-28,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,131.14,2020=100,M,ECOS,131.14,0.9235,-5.2662
 2026-12-29,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,131.14,2020=100,M,ECOS,131.14,0.9235,-5.2662
+2026-12-30,KR,kr_cpi_pork,소비자물가지수 — 돼지고기,131.14,2020=100,M,ECOS,131.14,0.9235,-5.2662
 2019-01-01,KR,kr_cpi_total,소비자물가지수 — 총지수,98.884,2020=100,M,ECOS,98.9845,0.793,-0.1051
 2019-01-02,KR,kr_cpi_total,소비자물가지수 — 총지수,98.884,2020=100,M,ECOS,98.9811,0.793,-0.1051
 2019-01-03,KR,kr_cpi_total,소비자물가지수 — 총지수,98.884,2020=100,M,ECOS,98.9776,0.793,-0.1051
@@ -37860,6 +37870,7 @@
 2026-12-27,KR,kr_cpi_total,소비자물가지수 — 총지수,120.4,2020=100,M,ECOS,120.4,2.7304,-0.2733
 2026-12-28,KR,kr_cpi_total,소비자물가지수 — 총지수,120.4,2020=100,M,ECOS,120.4,2.7304,-0.2733
 2026-12-29,KR,kr_cpi_total,소비자물가지수 — 총지수,120.4,2020=100,M,ECOS,120.4,2.7304,-0.2733
+2026-12-30,KR,kr_cpi_total,소비자물가지수 — 총지수,120.4,2020=100,M,ECOS,120.4,2.7304,-0.2733
 2019-01-01,KR,kr_esi,"경제심리지수(ESI, 원계열)",92.6,p,M,ECOS,,,
 2019-01-02,KR,kr_esi,"경제심리지수(ESI, 원계열)",92.6,p,M,ECOS,,,
 2019-01-03,KR,kr_esi,"경제심리지수(ESI, 원계열)",92.6,p,M,ECOS,,,
@@ -40780,6 +40791,7 @@
 2026-12-27,KR,kr_esi,"경제심리지수(ESI, 원계열)",97.7,p,M,ECOS,97.92,4.492,-2.2022
 2026-12-28,KR,kr_esi,"경제심리지수(ESI, 원계열)",97.7,p,M,ECOS,97.8467,4.492,-2.2022
 2026-12-29,KR,kr_esi,"경제심리지수(ESI, 원계열)",97.7,p,M,ECOS,97.7733,4.492,-2.2022
+2026-12-30,KR,kr_esi,"경제심리지수(ESI, 원계열)",97.7,p,M,ECOS,97.7,4.492,-2.2022
 2019-01-01,KR,kr_fx_aud,원/호주달러 환율(매매기준율),787.81,원,D,ECOS,804.2307,-5.6696,-4.0216
 2019-01-02,KR,kr_fx_aud,원/호주달러 환율(매매기준율),787.98,원,D,ECOS,803.0233,-5.7756,-4.0009
 2019-01-03,KR,kr_fx_aud,원/호주달러 환율(매매기준율),768.47,원,D,ECOS,801.331,-7.7733,-6.7617
@@ -43686,7 +43698,8 @@
 2026-12-26,KR,kr_fx_aud,원/호주달러 환율(매매기준율),870.03,원,D,ECOS,871.3427,-11.128,-2.3316
 2026-12-27,KR,kr_fx_aud,원/호주달러 환율(매매기준율),870.03,원,D,ECOS,870.6587,-11.128,-2.3042
 2026-12-28,KR,kr_fx_aud,원/호주달러 환율(매매기준율),869.41,원,D,ECOS,869.954,-11.1914,-2.3738
-2026-12-29,KR,kr_fx_aud,원/호주달러 환율(매매기준율),869.41,원,D,ECOS,869.2493,-10.2183,-2.3738
+2026-12-29,KR,kr_fx_aud,원/호주달러 환율(매매기준율),870.19,원,D,ECOS,869.2753,-10.1378,-2.2862
+2026-12-30,KR,kr_fx_aud,원/호주달러 환율(매매기준율),870.19,원,D,ECOS,868.5763,-9.3477,-2.3531
 2019-01-01,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),96.96,2020=100,M,ECOS,97.0373,14.5152,-0.0824
 2019-01-02,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),96.96,2020=100,M,ECOS,97.0347,14.5152,-0.0824
 2019-01-03,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),96.96,2020=100,M,ECOS,97.032,14.5152,-0.0824
@@ -46607,6 +46620,7 @@
 2026-12-27,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),151.62,2020=100,M,ECOS,151.62,-6.338,0.0462
 2026-12-28,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),151.62,2020=100,M,ECOS,151.62,-6.338,0.0462
 2026-12-29,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),151.62,2020=100,M,ECOS,151.62,-6.338,0.0462
+2026-12-30,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),151.62,2020=100,M,ECOS,151.62,-6.338,0.0462
 2019-01-01,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),101.98,2020=100,M,ECOS,101.98,8.8716,0.0
 2019-01-02,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),101.98,2020=100,M,ECOS,101.98,8.8716,0.0
 2019-01-03,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),101.98,2020=100,M,ECOS,101.98,8.8716,0.0
@@ -49527,6 +49541,7 @@
 2026-12-27,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),133.47,2020=100,M,ECOS,133.47,1.8466,-0.172
 2026-12-28,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),133.47,2020=100,M,ECOS,133.47,1.8466,-0.172
 2026-12-29,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),133.47,2020=100,M,ECOS,133.47,1.8466,-0.172
+2026-12-30,KR,kr_impi_beef_lc,수입물가지수 — 쇠고기(계약통화기준),133.47,2020=100,M,ECOS,133.47,1.8466,-0.172
 2019-01-01,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,102.69,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,102.69,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,102.69,2020=100,M,ECOS,,,
@@ -52447,6 +52462,7 @@
 2026-12-27,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,133.46,2020=100,M,ECOS,133.46,2.4016,0.0
 2026-12-28,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,133.46,2020=100,M,ECOS,133.46,2.4016,0.0
 2026-12-29,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,133.46,2020=100,M,ECOS,133.46,2.4016,0.0
+2026-12-30,KR,kr_ppi_cold_storage,생산자물가지수 — 냉장·냉동창고운영,133.46,2020=100,M,ECOS,133.46,2.4016,0.0
 2019-01-01,KR,kr_ppi_food,생산자물가지수 — 음식료품,98.7,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_ppi_food,생산자물가지수 — 음식료품,98.7,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_ppi_food,생산자물가지수 — 음식료품,98.7,2020=100,M,ECOS,,,
@@ -55367,6 +55383,7 @@
 2026-12-27,KR,kr_ppi_food,생산자물가지수 — 음식료품,128.37,2020=100,M,ECOS,128.37,2.1566,0.2108
 2026-12-28,KR,kr_ppi_food,생산자물가지수 — 음식료품,128.37,2020=100,M,ECOS,128.37,2.1566,0.2108
 2026-12-29,KR,kr_ppi_food,생산자물가지수 — 음식료품,128.37,2020=100,M,ECOS,128.37,2.1566,0.2108
+2026-12-30,KR,kr_ppi_food,생산자물가지수 — 음식료품,128.37,2020=100,M,ECOS,128.37,2.1566,0.2108
 2019-01-01,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,113.54,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,113.54,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,113.54,2020=100,M,ECOS,,,
@@ -58287,6 +58304,7 @@
 2026-12-27,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,135.01,2020=100,M,ECOS,135.01,49.7117,-0.8737
 2026-12-28,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,135.01,2020=100,M,ECOS,135.01,49.7117,-0.8737
 2026-12-29,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,135.01,2020=100,M,ECOS,135.01,49.7117,-0.8737
+2026-12-30,KR,kr_ppi_ocean_freight,생산자물가지수 — 외항화물,135.01,2020=100,M,ECOS,135.01,49.7117,-0.8737
 2019-01-01,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,98.47,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,98.47,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,98.47,2020=100,M,ECOS,,,
@@ -61207,6 +61225,7 @@
 2026-12-27,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,119.16,2020=100,M,ECOS,119.16,5.8071,-0.2094
 2026-12-28,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,119.16,2020=100,M,ECOS,119.16,5.8071,-0.2094
 2026-12-29,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,119.16,2020=100,M,ECOS,119.16,5.8071,-0.2094
+2026-12-30,KR,kr_ppi_road_freight,생산자물가지수 — 도로화물운송서비스,119.16,2020=100,M,ECOS,119.16,5.8071,-0.2094
 2019-01-01,KR,kr_precip,일강수량(전국대표),0.02,mm,D,KMA,,,
 2019-01-02,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA,,,
 2019-01-03,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA,,,
@@ -64126,6 +64145,7 @@
 2026-12-26,KR,kr_precip,일강수량(전국대표),0.38,mm,D,KMA,4.1007,,
 2026-12-27,KR,kr_precip,일강수량(전국대표),0.38,mm,D,KMA,4.1133,,
 2026-12-28,KR,kr_precip,일강수량(전국대표),0.1,mm,D,KMA,4.0393,,
+2026-12-29,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA,4.0393,,
 2019-01-01,KR,kr_retail_cvs,소매판매액지수 — 편의점,98.6,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_retail_cvs,소매판매액지수 — 편의점,98.6,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_retail_cvs,소매판매액지수 — 편의점,98.6,2020=100,M,ECOS,,,
@@ -67046,6 +67066,7 @@
 2026-12-27,KR,kr_retail_cvs,소매판매액지수 — 편의점,103.4,2020=100,M,ECOS,103.4,2.6812,1.0753
 2026-12-28,KR,kr_retail_cvs,소매판매액지수 — 편의점,103.4,2020=100,M,ECOS,103.4,2.6812,1.0753
 2026-12-29,KR,kr_retail_cvs,소매판매액지수 — 편의점,103.4,2020=100,M,ECOS,103.4,2.6812,1.0753
+2026-12-30,KR,kr_retail_cvs,소매판매액지수 — 편의점,103.4,2020=100,M,ECOS,103.4,2.6812,1.0753
 2019-01-01,KR,kr_retail_dept,소매판매액지수 — 백화점,112.4,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_retail_dept,소매판매액지수 — 백화점,112.4,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_retail_dept,소매판매액지수 — 백화점,112.4,2020=100,M,ECOS,,,
@@ -69966,6 +69987,7 @@
 2026-12-27,KR,kr_retail_dept,소매판매액지수 — 백화점,127.1,2020=100,M,ECOS,127.1,-5.9215,-6.7498
 2026-12-28,KR,kr_retail_dept,소매판매액지수 — 백화점,127.1,2020=100,M,ECOS,127.1,-5.9215,-6.7498
 2026-12-29,KR,kr_retail_dept,소매판매액지수 — 백화점,127.1,2020=100,M,ECOS,127.1,-5.9215,-6.7498
+2026-12-30,KR,kr_retail_dept,소매판매액지수 — 백화점,127.1,2020=100,M,ECOS,127.1,-5.9215,-6.7498
 2019-01-01,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),105.0,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),105.0,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),105.0,2020=100,M,ECOS,,,
@@ -72886,6 +72908,7 @@
 2026-12-27,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),95.6,2020=100,M,ECOS,95.6,-7.3643,-4.1123
 2026-12-28,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),95.6,2020=100,M,ECOS,95.6,-7.3643,-4.1123
 2026-12-29,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),95.6,2020=100,M,ECOS,95.6,-7.3643,-4.1123
+2026-12-30,KR,kr_retail_food,소매판매액지수 — 음식료품(계절조정),95.6,2020=100,M,ECOS,95.6,-7.3643,-4.1123
 2019-01-01,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,101.1,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,101.1,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,101.1,2020=100,M,ECOS,,,
@@ -75806,6 +75829,7 @@
 2026-12-27,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,79.1,2020=100,M,ECOS,79.1,-12.6932,-7.4854
 2026-12-28,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,79.1,2020=100,M,ECOS,79.1,-12.6932,-7.4854
 2026-12-29,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,79.1,2020=100,M,ECOS,79.1,-12.6932,-7.4854
+2026-12-30,KR,kr_retail_hypermarket,소매판매액지수 — 대형마트,79.1,2020=100,M,ECOS,79.1,-12.6932,-7.4854
 2019-01-01,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,120.8,2020=100,M,ECOS,,,
 2019-01-02,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,120.8,2020=100,M,ECOS,,,
 2019-01-03,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,120.8,2020=100,M,ECOS,,,
@@ -78726,6 +78750,7 @@
 2026-12-27,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,111.1,2020=100,M,ECOS,111.1,-3.6427,-3.223
 2026-12-28,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,111.1,2020=100,M,ECOS,111.1,-3.6427,-3.223
 2026-12-29,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,111.1,2020=100,M,ECOS,111.1,-3.6427,-3.223
+2026-12-30,KR,kr_service_food,서비스업생산지수 — 음식점·주점업,111.1,2020=100,M,ECOS,111.1,-3.6427,-3.223
 2019-01-01,KR,kr_temp_avg,평균기온(전국대표),-1.46,°C,D,KMA,,,
 2019-01-02,KR,kr_temp_avg,평균기온(전국대표),-1.52,°C,D,KMA,,,
 2019-01-03,KR,kr_temp_avg,평균기온(전국대표),-0.54,°C,D,KMA,,,
@@ -81645,6 +81670,7 @@
 2026-12-26,KR,kr_temp_avg,평균기온(전국대표),-5.72,°C,D,KMA,6.9993,,
 2026-12-27,KR,kr_temp_avg,평균기온(전국대표),-3.74,°C,D,KMA,6.4373,,
 2026-12-28,KR,kr_temp_avg,평균기온(전국대표),1.82,°C,D,KMA,6.2333,,
+2026-12-29,KR,kr_temp_avg,평균기온(전국대표),1.04,°C,D,KMA,6.1,,
 2019-01-01,KR,kr_temp_max,최고기온(전국대표),2.28,°C,D,KMA,,,
 2019-01-02,KR,kr_temp_max,최고기온(전국대표),3.58,°C,D,KMA,,,
 2019-01-03,KR,kr_temp_max,최고기온(전국대표),5.7,°C,D,KMA,,,
@@ -84564,6 +84590,7 @@
 2026-12-26,KR,kr_temp_max,최고기온(전국대표),-2.26,°C,D,KMA,10.7807,,
 2026-12-27,KR,kr_temp_max,최고기온(전국대표),1.2,°C,D,KMA,10.1747,,
 2026-12-28,KR,kr_temp_max,최고기온(전국대표),6.28,°C,D,KMA,9.9733,,
+2026-12-29,KR,kr_temp_max,최고기온(전국대표),5.92,°C,D,KMA,9.846,,
 2019-01-01,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",231429.177,t,M,NASS,225031.8621,1.6881,2.9438
 2019-01-02,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",231429.177,t,M,NASS,225252.4591,1.6881,2.9438
 2019-01-03,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",231429.177,t,M,NASS,225473.0562,1.6881,2.9438
@@ -87484,6 +87511,7 @@
 2026-12-27,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",190894.803,t,M,NASS,190894.803,1.5214,5.094
 2026-12-28,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",190894.803,t,M,NASS,190894.803,1.5214,5.094
 2026-12-29,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",190894.803,t,M,NASS,190894.803,1.5214,5.094
+2026-12-30,US,us_beef_cold_storage,"USDA NASS Cold Storage — 미국 냉동 쇠고기 재고 (월말, 전체)",190894.803,t,M,NASS,190894.803,1.5214,5.094
 2019-01-01,US,us_beef_production_wk,USDA NASS 주간 연방검사(FI) 쇠고기 생산량,165107.623,t,W,NASS,234768.8269,-12.7517,-31.5403
 2019-01-02,US,us_beef_production_wk,USDA NASS 주간 연방검사(FI) 쇠고기 생산량,165107.623,t,W,NASS,232233.2456,-12.7517,-31.5403
 2019-01-03,US,us_beef_production_wk,USDA NASS 주간 연방검사(FI) 쇠고기 생산량,165107.623,t,W,NASS,229697.6642,-12.7517,-31.5403
@@ -93307,6 +93335,7 @@
 2026-12-27,US,us_beef_steak_price,Average Price: All Uncooked Beef Steaks (미국 도시 평균),13.039,USD/lb,M,FRED,13.039,6.1376,1.5103
 2026-12-28,US,us_beef_steak_price,Average Price: All Uncooked Beef Steaks (미국 도시 평균),13.039,USD/lb,M,FRED,13.039,6.1376,1.5103
 2026-12-29,US,us_beef_steak_price,Average Price: All Uncooked Beef Steaks (미국 도시 평균),13.039,USD/lb,M,FRED,13.039,6.1376,1.5103
+2026-12-30,US,us_beef_steak_price,Average Price: All Uncooked Beef Steaks (미국 도시 평균),13.039,USD/lb,M,FRED,13.039,6.1376,1.5103
 2019-01-01,US,us_cattle_slaughter_wk,"USDA NASS 주간 연방검사(FI) 소 도축두수 (500lb 이상, 송아지 제외)",441600.0,head,W,NASS,628570.0,-11.2897,-31.1184
 2019-01-02,US,us_cattle_slaughter_wk,"USDA NASS 주간 연방검사(FI) 소 도축두수 (500lb 이상, 송아지 제외)",441600.0,head,W,NASS,621920.0,-11.2897,-31.1184
 2019-01-03,US,us_cattle_slaughter_wk,"USDA NASS 주간 연방검사(FI) 소 도축두수 (500lb 이상, 송아지 제외)",441600.0,head,W,NASS,615270.0,-11.2897,-31.1184
@@ -99130,6 +99159,7 @@
 2026-12-27,US,us_corn,Global Price of Corn (사료비 proxy),210.2919,USD/metric ton,M,FRED,210.2919,4.2815,-3.0571
 2026-12-28,US,us_corn,Global Price of Corn (사료비 proxy),210.2919,USD/metric ton,M,FRED,210.2919,4.2815,-3.0571
 2026-12-29,US,us_corn,Global Price of Corn (사료비 proxy),210.2919,USD/metric ton,M,FRED,210.2919,4.2815,-3.0571
+2026-12-30,US,us_corn,Global Price of Corn (사료비 proxy),210.2919,USD/metric ton,M,FRED,210.2919,4.2815,-3.0571
 2019-01-01,US,us_corn_fut,CBOT Corn Futures (근월물 연속),375.75,US cents/bushel,D,YAHOO,375.8667,6.3694,2.5239
 2019-01-02,US,us_corn_fut,CBOT Corn Futures (근월물 연속),379.75,US cents/bushel,D,YAHOO,376.05,7.5779,2.2896
 2019-01-03,US,us_corn_fut,CBOT Corn Futures (근월물 연속),383.0,US cents/bushel,D,YAHOO,376.3417,9.1168,2.338
@@ -102047,9 +102077,10 @@
 2026-12-24,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.75,US cents/bushel,D,YAHOO,440.9417,-1.1641,1.3644
 2026-12-25,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.75,US cents/bushel,D,YAHOO,441.1417,-0.9444,1.3644
 2026-12-26,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.75,US cents/bushel,D,YAHOO,441.3417,-0.9444,1.3644
-2026-12-27,US,us_corn_fut,CBOT Corn Futures (근월물 연속),438.0,US cents/bushel,D,YAHOO,441.05,-2.6667,-1.9586
-2026-12-28,US,us_corn_fut,CBOT Corn Futures (근월물 연속),438.0,US cents/bushel,D,YAHOO,440.7583,-0.961,-1.9586
-2026-12-29,US,us_corn_fut,CBOT Corn Futures (근월물 연속),438.0,US cents/bushel,D,YAHOO,440.675,-0.5675,-0.5675
+2026-12-27,US,us_corn_fut,CBOT Corn Futures (근월물 연속),437.5,US cents/bushel,D,YAHOO,441.0333,-2.7778,-2.0705
+2026-12-28,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.25,US cents/bushel,D,YAHOO,440.9833,0.6783,-0.3358
+2026-12-29,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.25,US cents/bushel,D,YAHOO,441.1417,1.0783,1.0783
+2026-12-30,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.25,US cents/bushel,D,YAHOO,441.1167,1.1357,-0.1682
 2019-01-07,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",3.013,USD/gallon,W,FRED,,,
 2019-01-08,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",3.013,USD/gallon,W,FRED,,,
 2019-01-09,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",3.013,USD/gallon,W,FRED,,,
@@ -104962,7 +104993,9 @@
 2026-12-25,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",4.786,USD/gallon,W,FRED,5.2378,35.0451,-15.9614
 2026-12-26,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",4.786,USD/gallon,W,FRED,5.2075,35.0451,-15.9614
 2026-12-27,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",4.786,USD/gallon,W,FRED,5.1772,35.0451,-15.9614
-2026-12-28,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",4.786,USD/gallon,W,FRED,5.1469,35.0451,-15.9614
+2026-12-28,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",4.708,USD/gallon,W,FRED,5.1443,32.8442,-17.331
+2026-12-29,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",4.708,USD/gallon,W,FRED,5.1114,34.5143,-17.331
+2026-12-30,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",4.708,USD/gallon,W,FRED,5.0859,34.5143,-13.9934
 2019-01-01,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),188.2,Index 1982=100,M,FRED,,,
 2019-01-02,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),188.2,Index 1982=100,M,FRED,,,
 2019-01-03,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),188.2,Index 1982=100,M,FRED,,,
@@ -107883,6 +107916,7 @@
 2026-12-27,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
 2026-12-28,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
 2026-12-29,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
+2026-12-30,US,us_fed_steer,PPI: Slaughter Steers and Heifers (미국 비육우 생체가),324.415,Index 1982=100,M,FRED,324.415,-6.0435,-5.55
 2019-01-01,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),147.95,US cents/lb,D,YAHOO,146.9558,-1.0533,1.8764
 2019-01-02,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),146.525,US cents/lb,D,YAHOO,147.0267,-1.9079,1.4014
 2019-01-03,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),144.9,US cents/lb,D,YAHOO,147.0433,-2.768,0.3463
@@ -110800,9 +110834,10 @@
 2026-12-24,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),329.325,US cents/lb,D,YAHOO,324.0792,-4.4673,0.5496
 2026-12-25,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),329.325,US cents/lb,D,YAHOO,324.1392,-4.8675,0.5496
 2026-12-26,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),329.325,US cents/lb,D,YAHOO,324.1992,-4.8675,0.5496
-2026-12-27,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),324.35,US cents/lb,D,YAHOO,323.9708,-6.3046,-2.0682
-2026-12-28,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),324.35,US cents/lb,D,YAHOO,323.7425,-6.5274,-2.0682
-2026-12-29,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),324.35,US cents/lb,D,YAHOO,323.6183,-7.2093,-1.1354
+2026-12-27,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),329.175,US cents/lb,D,YAHOO,324.1317,-4.9108,-0.6114
+2026-12-28,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),321.575,US cents/lb,D,YAHOO,323.8108,-7.3271,-2.9061
+2026-12-29,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),321.575,US cents/lb,D,YAHOO,323.5942,-8.0031,-1.9813
+2026-12-30,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),321.575,US cents/lb,D,YAHOO,323.1833,-8.187,-3.6912
 2019-01-01,US,us_food_ppi,PPI: Processed Foods and Feeds,206.2,Index 1982=100,M,FRED,,,
 2019-01-02,US,us_food_ppi,PPI: Processed Foods and Feeds,206.2,Index 1982=100,M,FRED,,,
 2019-01-03,US,us_food_ppi,PPI: Processed Foods and Feeds,206.2,Index 1982=100,M,FRED,,,
@@ -113723,6 +113758,7 @@
 2026-12-27,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
 2026-12-28,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
 2026-12-29,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
+2026-12-30,US,us_food_ppi,PPI: Processed Foods and Feeds,276.781,Index 1982=100,M,FRED,276.781,0.8545,-0.2645
 2019-01-01,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",3.801,USD/lb,M,FRED,,,
 2019-01-02,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",3.801,USD/lb,M,FRED,,,
 2019-01-03,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",3.801,USD/lb,M,FRED,,,
@@ -116643,6 +116679,7 @@
 2026-12-27,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",6.761,USD/lb,M,FRED,6.761,3.3792,0.0888
 2026-12-28,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",6.761,USD/lb,M,FRED,6.761,3.3792,0.0888
 2026-12-29,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",6.761,USD/lb,M,FRED,6.761,3.3792,0.0888
+2026-12-30,US,us_ground_beef_price,"Average Price: Ground Beef, 100% Beef (미국 도시 평균)",6.761,USD/lb,M,FRED,6.761,3.3792,0.0888
 2019-01-01,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),123.525,US cents/lb,D,YAHOO,120.44,0.1419,5.6446
 2019-01-02,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),123.225,US cents/lb,D,YAHOO,120.6217,0.2237,5.4332
 2019-01-03,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),121.925,US cents/lb,D,YAHOO,120.76,-0.2658,3.5237
@@ -119560,9 +119597,10 @@
 2026-12-24,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),222.575,US cents/lb,D,YAHOO,219.4,-2.6782,-0.3358
 2026-12-25,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),222.575,US cents/lb,D,YAHOO,219.375,-3.1546,-0.3358
 2026-12-26,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),222.575,US cents/lb,D,YAHOO,219.35,-3.1546,-0.3358
-2026-12-27,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),226.325,US cents/lb,D,YAHOO,219.4158,-1.5229,0.8803
-2026-12-28,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),226.325,US cents/lb,D,YAHOO,219.4817,-1.1249,0.8803
-2026-12-29,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),226.325,US cents/lb,D,YAHOO,219.5758,-2.098,1.264
+2026-12-27,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),222.975,US cents/lb,D,YAHOO,219.3042,-2.9805,-0.6129
+2026-12-28,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),226.275,US cents/lb,D,YAHOO,219.3683,-1.1468,0.858
+2026-12-29,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),226.275,US cents/lb,D,YAHOO,219.4608,-2.1196,1.2416
+2026-12-30,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),226.275,US cents/lb,D,YAHOO,219.5133,-2.4677,0.7009
 2019-01-01,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),307.2,Index Jun 1988=100,M,FRED,,,
 2019-01-02,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),307.2,Index Jun 1988=100,M,FRED,,,
 2019-01-03,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),307.2,Index Jun 1988=100,M,FRED,,,
@@ -122483,6 +122521,7 @@
 2026-12-27,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
 2026-12-28,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
 2026-12-29,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
+2026-12-30,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),587.672,Index Jun 1988=100,M,FRED,587.672,45.9239,2.8973
 2019-01-01,US,us_soybean,Global Price of Soybeans (사료비),333.7771,USD/metric ton,M,FRED,,,
 2019-01-02,US,us_soybean,Global Price of Soybeans (사료비),333.7771,USD/metric ton,M,FRED,,,
 2019-01-03,US,us_soybean,Global Price of Soybeans (사료비),333.7771,USD/metric ton,M,FRED,,,
@@ -125403,6 +125442,7 @@
 2026-12-27,US,us_soybean,Global Price of Soybeans (사료비),445.1715,USD/metric ton,M,FRED,445.1715,8.5336,-2.9772
 2026-12-28,US,us_soybean,Global Price of Soybeans (사료비),445.1715,USD/metric ton,M,FRED,445.1715,8.5336,-2.9772
 2026-12-29,US,us_soybean,Global Price of Soybeans (사료비),445.1715,USD/metric ton,M,FRED,445.1715,8.5336,-2.9772
+2026-12-30,US,us_soybean,Global Price of Soybeans (사료비),445.1715,USD/metric ton,M,FRED,445.1715,8.5336,-2.9772
 2019-01-01,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",344.7295,USD/metric ton,M,FRED,,,
 2019-01-02,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",344.7295,USD/metric ton,M,FRED,,,
 2019-01-03,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",344.7295,USD/metric ton,M,FRED,,,
@@ -128323,6 +128363,7 @@
 2026-12-27,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",401.9618,USD/metric ton,M,FRED,401.9618,25.9746,-17.674
 2026-12-28,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",401.9618,USD/metric ton,M,FRED,401.9618,25.9746,-17.674
 2026-12-29,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",401.9618,USD/metric ton,M,FRED,401.9618,25.9746,-17.674
+2026-12-30,US,us_soybean_meal,"Global Price of Soybean Meal (대두박, 사료 직접 투입재)",401.9618,USD/metric ton,M,FRED,401.9618,25.9746,-17.674
 2019-01-02,US,us_wti,"WTI Crude Oil (Cushing, OK)",46.31,USD/barrel,D,FRED,,,
 2019-01-03,US,us_wti,"WTI Crude Oil (Cushing, OK)",46.92,USD/barrel,D,FRED,,,
 2019-01-04,US,us_wti,"WTI Crude Oil (Cushing, OK)",47.76,USD/barrel,D,FRED,,,

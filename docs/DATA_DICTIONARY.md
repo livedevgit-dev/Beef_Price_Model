@@ -114,7 +114,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 
 ## 부록: 자동생성 컬럼 스키마
 
-> 마지막 갱신: 2026-12-29 08:15
+> 마지막 갱신: 2026-12-30 08:17
 > `python src/utils/extract_data_schema.py` 또는 `python src/run_daily_update.py` 파이프라인에서 자동 갱신
 
 ### 폴더: `0_raw/`
@@ -141,7 +141,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | 비고 | float64 | nan | nan |
 
 #### `exchange_rate_data.xlsx`
-- **총 행(Row) 수**: 약 5503행
+- **총 행(Row) 수**: 약 5504행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -167,7 +167,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | unit | int64 | 1 | 1 |
 
 #### `han_auction_raw.csv`
-- **총 행(Row) 수**: 약 379805행
+- **총 행(Row) 수**: 약 380015행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -190,7 +190,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | head_count | int64 | 18 | 28 |
 
 #### `kamis_hanwoo_raw.csv`
-- **총 행(Row) 수**: 약 51096행
+- **총 행(Row) 수**: 약 51115행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -206,7 +206,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | price | float64 | nan | nan |
 
 #### `kamis_pork_raw.csv`
-- **총 행(Row) 수**: 약 14600행
+- **총 행(Row) 수**: 약 14605행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -240,7 +240,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | source | object | KCS | KCS |
 
 #### `macro_indicators_raw.csv`
-- **총 행(Row) 수**: 약 44504행
+- **총 행(Row) 수**: 약 44512행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -277,18 +277,18 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 |---|---|---|---|
 | std_date | object | 2026-11 | 2026-11 |
 | 구분 | object | 미국 | 호주 |
-| 부위별_갈비_합계 | float64 | 0.0 | 0.0 |
-| 부위별_등심_합계 | float64 | 0.0 | 0.0 |
-| 부위별_목심_합계 | float64 | 0.0 | 0.0 |
-| 부위별_사태_합계 | float64 | 0.0 | 0.0 |
-| 부위별_설도_합계 | float64 | 0.0 | 0.0 |
-| 부위별_안심_합계 | float64 | 0.0 | 0.0 |
-| 부위별_앞다리_합계 | float64 | 0.0 | 0.0 |
-| 부위별_양지_합계 | float64 | 0.0 | 0.0 |
-| 부위별_우둔_합계 | float64 | 0.0 | 0.0 |
-| 부위별_채끝_합계 | float64 | 0.0 | 0.0 |
-| 부위별_기타_합계 | float64 | 0.0 | 0.0 |
-| 부위별_계_합계 | float64 | 0.0 | 0.0 |
+| 부위별_갈비_합계 | float64 | 4927.0 | 4225.0 |
+| 부위별_등심_합계 | float64 | 211.0 | 2901.0 |
+| 부위별_목심_합계 | float64 | 233.0 | 991.0 |
+| 부위별_사태_합계 | float64 | 90.0 | 421.0 |
+| 부위별_설도_합계 | float64 | 112.0 | 978.0 |
+| 부위별_안심_합계 | float64 | 36.0 | 3.0 |
+| 부위별_앞다리_합계 | float64 | 798.0 | 3305.0 |
+| 부위별_양지_합계 | float64 | 3055.0 | 3311.0 |
+| 부위별_우둔_합계 | float64 | 68.0 | 1450.0 |
+| 부위별_채끝_합계 | float64 | 0.0 | 229.0 |
+| 부위별_기타_합계 | float64 | 0.0 | 635.0 |
+| 부위별_계_합계 | float64 | 9530.0 | 18449.0 |
 | data_source | object | KMTA | KMTA |
 
 #### `us_cattle_on_feed.csv`
@@ -319,19 +319,19 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | source | object | FAS_GATS | FAS_GATS |
 
 #### `usda_beef_history.csv`
-- **총 행(Row) 수**: 약 175612행
+- **총 행(Row) 수**: 약 175698행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
-| report_date | object | 12/28/2026 | 12/28/2026 |
+| report_date | object | 12/29/2026 | 12/29/2026 |
 | narrative | float64 | nan | nan |
 | trend | float64 | nan | nan |
 | item_description | object | Brisket, deckle-off, bnls (120  1) | Brisket, point/off, bnls (120A  3) |
-| number_trades | float64 | 22.0 | 4.0 |
-| total_pounds | object | 66,139 | 2,360 |
-| price_range_low | float64 | 423.6 | 696.0 |
-| price_range_high | float64 | 480.0 | 770.0 |
-| weighted_average | float64 | 434.76 | 725.98 |
+| number_trades | float64 | 31.0 | 7.0 |
+| total_pounds | object | 88,842 | 2,342 |
+| price_range_low | float64 | 427.98 | 652.0 |
+| price_range_high | float64 | 498.0 | 743.0 |
+| weighted_average | float64 | 442.29 | 707.51 |
 | report_title | object | National Daily Boxed Beef Cutout & Boxed Beef Cuts - Negotiated Sales - PM (PDF) (LM_XB403) | National Daily Boxed Beef Cutout & Boxed Beef Cuts - Negotiated Sales - PM (PDF) (LM_XB403) |
 | slug_name | object | AMS_2453 | AMS_2453 |
 | slug_id | int64 | 2453 | 2453 |
@@ -344,12 +344,12 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | market_location_state | object | IA | IA |
 | market_type | object | Direct Livestock - LMR Beef | Direct Livestock - LMR Beef |
 | market_type_category | object | Direct Livestock - LMR Beef | Direct Livestock - LMR Beef |
-| published_date | object | 12/28/2026 14:46:44 | 12/28/2026 14:46:44 |
+| published_date | object | 12/29/2026 14:42:30 | 12/29/2026 14:42:30 |
 | grade | object | Choice | Choice |
 | trim_description | float64 | nan | nan |
 
 #### `usda_primal_history.csv`
-- **총 행(Row) 수**: 약 39130행
+- **총 행(Row) 수**: 약 39137행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -399,7 +399,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | quota_status | object | none | none |
 
 #### `han_auction_daily.csv`
-- **총 행(Row) 수**: 약 379805행
+- **총 행(Row) 수**: 약 380015행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -440,7 +440,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | yoy_kg_pct | float64 | nan | nan |
 
 #### `macro_indicators_daily.csv`
-- **총 행(Row) 수**: 약 131240행
+- **총 행(Row) 수**: 약 131281행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -457,7 +457,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | mom_pct | float64 | nan | nan |
 
 #### `master_price_data.csv`
-- **총 행(Row) 수**: 약 76514행
+- **총 행(Row) 수**: 약 76681행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -546,7 +546,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | usda_compare | object | direct(미국)/proxy(호주) | direct(미국)/proxy(호주) |
 
 #### `processed_usda_cost.csv`
-- **총 행(Row) 수**: 약 175809행
+- **총 행(Row) 수**: 약 175895행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -612,7 +612,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | yoy_qty_pct | float64 | nan | nan |
 
 #### `usda_plate_usd_kg.csv`
-- **총 행(Row) 수**: 약 5582행
+- **총 행(Row) 수**: 약 5583행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -635,7 +635,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 ### 폴더: `2_dashboard/`
 
 #### `dashboard_ready_data.csv`
-- **총 행(Row) 수**: 약 91218행
+- **총 행(Row) 수**: 약 91317행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -658,8 +658,8 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | 데이터 | object | 미트박스 시세 | USDA 부위시세 |
 | 소스 | object | 미트박스 | USDA |
 | 주기 | object | 일 | 일 |
-| 최신데이터 | object | 2026-12-24 | 2026-12-21 |
-| 지연(일) | int64 | 0 | 3 |
+| 최신데이터 | object | 2026-12-29 | 2026-12-28 |
+| 지연(일) | int64 | 0 | 1 |
 | 상태 | object | 최신 | 최신 |
 
 #### `fas_supply_signal.csv`
@@ -683,11 +683,11 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | korea_base | float64 | 4065.8 | 4678.1 |
 
 #### `hanwoo_dashboard_ready.csv`
-- **총 행(Row) 수**: 약 169978행
+- **총 행(Row) 수**: 약 170052행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
-| date | object | 2026-07-02 | 2026-07-03 |
+| date | object | 2026-07-03 | 2026-07-06 |
 | period_days | int64 | 1 | 1 |
 | source | object | ekape_auction | ekape_auction |
 | grade | int64 | 1 | 1 |
@@ -696,17 +696,17 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | market_name | object | 관성 | 관성 |
 | is_national_total | bool | False | False |
 | is_regional_total | bool | False | False |
-| price_won_per_kg | float64 | 19731.0 | 19927.0 |
-| head_count | int64 | 3 | 7 |
+| price_won_per_kg | float64 | 19927.0 | 14250.0 |
+| head_count | int64 | 7 | 2 |
 | part | object | 전체(도체) | 전체(도체) |
 | country_name | float64 | nan | nan |
 | origin | object | 국내산 | 국내산 |
-| ma7 | float64 | 18417.2 | 19012.6 |
-| ma30 | float64 | 18706.15 | 18764.285714285717 |
+| ma7 | float64 | 19012.6 | 18562.6 |
+| ma30 | float64 | 18764.285714285717 | 18523.2 |
 | is_outlier | bool | False | False |
 
 #### `macro_dashboard_ready.csv`
-- **총 행(Row) 수**: 약 2920행
+- **총 행(Row) 수**: 약 2921행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -807,12 +807,12 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
-| part | object | 황제늑간 | 척리블렛 |
-| n_days | int64 | 505 | 488 |
-| coverage_pct | int64 | 71 | 69 |
-| recent_days | int64 | 29 | 23 |
-| max_gap | int64 | 72 | 63 |
-| start | object | 2025-01-22 | 2025-01-23 |
+| part | object | 척리블렛 | 센터컷 |
+| n_days | int64 | 488 | 474 |
+| coverage_pct | int64 | 69 | 67 |
+| recent_days | int64 | 22 | 0 |
+| max_gap | int64 | 63 | 8 |
+| start | object | 2025-01-23 | 2025-01-22 |
 | tier | int64 | 0 | 0 |
 | status | object | 제외(거래끊김) | 제외(거래끊김) |
 
@@ -837,16 +837,16 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | model | float64 | nan | nan |
 
 #### `switch_signal.csv`
-- **총 행(Row) 수**: 약 24행
+- **총 행(Row) 수**: 약 25행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
 | part | object | 등갈비/백립 | 갈비살/늑간살 |
 | tier | int64 | 1 | 1 |
-| current_price | int64 | 11232 | 30334 |
+| current_price | int64 | 11273 | 30272 |
 | pct_rank | int64 | 99 | 95 |
-| momentum_30d | float64 | 5.0 | -4.3 |
+| momentum_30d | float64 | 5.0 | -4.2 |
 | signal | object | 매도후보(고평가) | 매도후보(고평가) |
-| n_obs | int64 | 707 | 678 |
+| n_obs | int64 | 708 | 679 |
 
 <!-- AUTO-GENERATED-SCHEMA:END -->
