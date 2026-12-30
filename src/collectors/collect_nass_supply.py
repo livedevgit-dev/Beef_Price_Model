@@ -28,6 +28,7 @@
     4. 오류 처리 (다른 macro 수집기와 동일)
        - 네트워크 예외 / HTTP 200 이외 / JSON 파싱 실패 / {"error":[...]} 응답 → 오류. 해당 시리즈는 한 연도라도 실패하면
          받은 행을 저장하지 않고 기존 값 유지(부분 연도로 구간을 지우지 않기 위해), 다른 시리즈는 정상 반영 후 exit 1
+       - 단, 서버 무응답·5xx·게이트웨이 HTML 403 으로 아무것도 못 받은 경우는 경고만 남기고 exit 0 (다음 실행에서 복구)
        - HTTP 200 + 0행(올해 미발표 등) → 정상(exit 0)
        - 기존 raw CSV 를 읽지 못하면 수집 전 중단(exit 1). 키 미설정은 graceful skip(exit 0)
     5. 발표 지연: 냉동 재고는 익월 ~23일(약 1개월), 주간 도축·생산은 해당 주 다음 목요일(약 1~2주)
@@ -71,7 +72,7 @@ load_dotenv()
 BASE_URL = "https://quickstats.nass.usda.gov/api/api_GET/"
 REQUEST_TIMEOUT = 45   # 정상 응답은 수 초. 2026-11-30 API 장애 때 90초×3회×6호출로 수십 분 소요 → 45초×2회, 무응답 시 즉시 중단
 RETRIES = 2
-_OUTAGE: list[str] = []   # 연결 실패(타임아웃 등) 기록 — 하나라도 생기면 남은 호출을 건너뜀
+_OUTAGE: list[str] = []   # 연결 실패(타임아웃 등)·서버 차단(5xx·게이트웨이 403) 기록 — 하나라도 생기면 남은 호출을 건너뜀
 SLEEP_BETWEEN_CALLS = 0.5
 REFETCH_YEARS = 2                         # 증분 시 재수집 연도 수 (올해·작년)
 MIN_BACKFILL_YEAR = 1990
@@ -184,6 +185,14 @@ def _to_month_start(year, ref: str):
 # --------------------------------------------------------------------------
 # API 호출
 # --------------------------------------------------------------------------
+def _is_server_block(r) -> bool:
+    """서버 측 장애·차단 응답인지 (5xx, 또는 API 앞단 게이트웨이의 HTML 403).
+    2026-12-29~: NASS 사이트 전체가 Azure 게이트웨이 HTML 403. JSON 으로 오는 403(키·권한 문제)은 실제 오류로 남긴다."""
+    if r.status_code >= 500:
+        return True
+    return r.status_code == 403 and r.text.lstrip()[:200].lower().startswith(("<html", "<!doctype html"))
+
+
 def _fetch_year(api_key: str, params: dict, year: int, label: str) -> list[dict] | None:
     """해당 연도 레코드 리스트. 오류(네트워크·HTTP·파싱·NASS error)면 None, 무자료면 []."""
     q = dict(params)
@@ -201,6 +210,8 @@ def _fetch_year(api_key: str, params: dict, year: int, label: str) -> list[dict]
         if r.status_code != 200:
             snippet = r.text[:160].replace("\n", " ")
             print(f"   └ [에러] HTTP {r.status_code} ({label} {year}): {snippet}")
+            if _is_server_block(r):
+                _OUTAGE.append(f"HTTP {r.status_code}")
             return None
         try:
             payload = r.json()
@@ -335,7 +346,7 @@ def collect_nass_supply(backfill_from: int | None = None) -> int:
         for y in years:
             if _OUTAGE:
                 # Quick Stats 무응답(2026-11-30) — 남은 호출도 같은 결과이므로 바로 멈춰 파이프라인을 끌지 않는다
-                print(f"   └ [중단] NASS API 무응답 — 남은 호출 건너뜀 ({label} {y}~)")
+                print(f"   └ [중단] NASS API 접속 불가 — 남은 호출 건너뜀 ({label} {y}~)")
                 failed = True
                 break
             recs = _fetch_year(api_key, query["params"], y, label)
@@ -378,8 +389,8 @@ def collect_nass_supply(backfill_from: int | None = None) -> int:
 
     if errors:
         if _OUTAGE and not new_rows:
-            # 서버 무응답은 우리 쪽 오류가 아니고 월·주간 자료라 다음 실행에서 복구 → 경고 후 정상 종료 (KMA 5xx 와 같은 정책)
-            print(f"[경고] NASS Quick Stats 무응답({_OUTAGE[0]}) — 이번 실행 수집 생략, 기존 값 유지. 다음 실행 때 재시도")
+            # 서버 무응답·차단(5xx·게이트웨이 403)은 우리 쪽 오류가 아니고 월·주간 자료라 다음 실행에서 복구 → 경고 후 정상 종료 (KMA 5xx 와 같은 정책)
+            print(f"[경고] NASS Quick Stats 접속 불가({_OUTAGE[0]}) — 이번 실행 수집 생략, 기존 값 유지. 다음 전체 갱신 때 재시도")
             return 0
         print(f"[오류] NASS 수집 실패 {len(errors)}종 (기존 값 유지): {errors}")
         return 1

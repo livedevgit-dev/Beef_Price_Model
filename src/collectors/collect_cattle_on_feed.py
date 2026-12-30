@@ -73,6 +73,14 @@ def _get_key() -> str | None:
     return os.getenv("NASS_API_KEY", "").strip() or None
 
 
+def _is_server_block(r) -> bool:
+    """서버 측 장애·차단 응답인지 (5xx, 또는 API 앞단 게이트웨이의 HTML 403).
+    2026-12-29~: NASS 사이트 전체가 Azure 게이트웨이 HTML 403. JSON 으로 오는 403(키·권한 문제)은 실제 오류로 남긴다."""
+    if r.status_code >= 500:
+        return True
+    return r.status_code == 403 and r.text.lstrip()[:200].lower().startswith(("<html", "<!doctype html"))
+
+
 def _fetch(api_key: str, short_desc: str) -> list[dict] | None:
     """레코드 리스트 반환. 오류(네트워크·HTTP·파싱·NASS error)면 None."""
     params = {
@@ -97,6 +105,8 @@ def _fetch(api_key: str, short_desc: str) -> list[dict] | None:
             # NASS 는 잘못된 필터/초과 시 JSON error 를 줌
             snippet = r.text[:160].replace("\n", " ")
             print(f"   └ [HTTP {r.status_code}] '{short_desc}': {snippet}")
+            if _is_server_block(r):
+                _OUTAGE.append(f"HTTP {r.status_code}")
             return None
         try:
             data = r.json()
@@ -170,7 +180,7 @@ def collect_cattle_on_feed() -> int:
         if _OUTAGE:
             # Quick Stats 가 응답하지 않는 날(2026-11-30: 전 요청 ReadTimeout) — 남은 시리즈도 같은 결과이므로 바로 멈춰
             # 파이프라인 전체를 수십 분 끌지 않는다. 월간 자료라 다음 실행에서 자연 복구된다.
-            print(f"   └ [중단] NASS API 무응답 — 남은 시리즈 건너뜀 ('{sd}')")
+            print(f"   └ [중단] NASS API 접속 불가 — 남은 시리즈 건너뜀 ('{sd}')")
             errors.append(sd)
             continue
         recs = _fetch(api_key, sd)
@@ -213,15 +223,15 @@ def collect_cattle_on_feed() -> int:
 
     if errors:
         if _OUTAGE and len(errors) == len(SHORT_DESCS):
-            # 서버 무응답은 우리 쪽 오류가 아니고 월간 자료라 다음 실행에서 복구 → 경고 후 정상 종료 (KMA 5xx 와 같은 정책)
-            print(f"[경고] NASS Quick Stats 무응답({_OUTAGE[0]}) — 이번 실행 수집 생략, 기존 값 유지. 다음 실행 때 재시도")
+            # 서버 무응답·차단(5xx·게이트웨이 403)은 우리 쪽 오류가 아니고 월간 자료라 다음 실행에서 복구 → 경고 후 정상 종료 (KMA 5xx 와 같은 정책)
+            print(f"[경고] NASS Quick Stats 접속 불가({_OUTAGE[0]}) — 이번 실행 수집 생략, 기존 값 유지. 다음 전체 갱신 때 재시도")
             return 0
         print(f"[오류] 실패 시리즈 {len(errors)}개 (기존 값 유지): {errors}")
         return 1
     return 0
 
 
-_OUTAGE: list[str] = []   # 연결 실패(타임아웃 등) 기록 — 하나라도 생기면 남은 호출을 건너뜀
+_OUTAGE: list[str] = []   # 연결 실패(타임아웃 등)·서버 차단(5xx·게이트웨이 403) 기록 — 하나라도 생기면 남은 호출을 건너뜀
 
 
 if __name__ == "__main__":
