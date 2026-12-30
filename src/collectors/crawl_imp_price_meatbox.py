@@ -10,6 +10,7 @@
 #   3. 페이지 이동 후 표 내용이 실제로 바뀔 때까지 대기 (이전 페이지 재수집 → 부분 수집 12일 발생했던 문제)
 #   4. 오늘 수집 건수가 최근 10일 중앙값의 75% 미만이면 실패 처리, 같은 날 재실행이 더 적게 수집하면 기존 유지
 #   5. 등급(프라임/초이스 등) 컬럼 저장 — 같은 품목의 등급별 가격이 평균되어 진동하던 문제 대응
+#   6. 품목별 시세번호도 별도 파일(meatbox_item_ids.csv)에 저장 — 놓친 날 복구용. 실패해도 시세 수집에는 영향 없음
 
 from selenium import webdriver
 from selenium.webdriver.common.by import By
@@ -30,7 +31,7 @@ from io import StringIO
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from config import DATA_PROCESSED, PROJECT_ROOT
+from config import DATA_PROCESSED, MEATBOX_ITEM_IDS_CSV, PROJECT_ROOT
 from utils.selenium_chrome import build_chrome_driver
 from utils.io_safe import atomic_to_csv
 
@@ -200,6 +201,20 @@ def _backup_master(master_file: Path, today_date: str):
     return dest
 
 
+def _save_item_ids(pages: list[str], today_date: str) -> None:
+    """수집한 화면에서 품목별 시세번호를 저장. 부가 기능이므로 어떤 오류도 시세 수집으로 번지지 않게 한다."""
+    try:
+        from utils.meatbox_items import extract_items, save_items
+        items = [it for page in pages for it in extract_items(page)]
+        if not items:
+            print("[경고] 시세번호를 찾지 못해 품목 번호 저장을 건너뜁니다 (시세 수집은 계속).", flush=True)
+            return
+        total, added = save_items(items, MEATBOX_ITEM_IDS_CSV, today_date)
+        print(f"[품목 번호] 저장 완료 (전체 {total}개, 신규 {added}개)", flush=True)
+    except Exception as e:
+        print(f"[경고] 품목 번호 저장 실패, 시세 수집은 계속합니다: {type(e).__name__}: {e}", flush=True)
+
+
 def _parse_meatbox_tables_from_html(html: str):
     """미트박스 시세 테이블 후보만 추출. 없으면 None."""
     try:
@@ -275,6 +290,7 @@ def get_price_data(min_expected_pages: int = MIN_EXPECTED_PAGES) -> bool:
     print("[시스템] 수집 루프 시작", flush=True)
 
     raw_dfs = []
+    raw_pages = []   # 품목 번호 추출용 화면 원문
     current_page = 1
     crawled_pages = 0
     reached_list_end = False
@@ -316,6 +332,7 @@ def get_price_data(min_expected_pages: int = MIN_EXPECTED_PAGES) -> bool:
 
             if target_df is not None:
                 raw_dfs.append(target_df)
+                raw_pages.append(html)
                 print(f"OK ({len(target_df)}건)", flush=True)
             else:
                 if under_min_pages:
@@ -370,6 +387,8 @@ def get_price_data(min_expected_pages: int = MIN_EXPECTED_PAGES) -> bool:
         print(f"\n[에러] 크롤링 중단: {e}")
     finally:
         driver.quit()
+
+    _save_item_ids(raw_pages, today_date)
 
     if crawled_pages < min_expected_pages and reached_list_end and crawled_pages >= MIN_PAGES_AT_LIST_END:
         print(

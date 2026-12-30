@@ -19,7 +19,7 @@
 
 | 등급 | 갱신 주기 | 대상 데이터 | 실행 방법 | 산출 파일 |
 |------|-----------|-------------|-----------|-----------|
-| **A. 일별** | 매 영업일 | 미트박스 B2B 도매가 | `run_daily_update.py` (기본) | `master_price_data.csv`, `dashboard_ready_data.csv` |
+| **A. 일별** | 매 영업일 | 미트박스 B2B 도매가 | `run_daily_update.py` (기본) | `master_price_data.csv`, `dashboard_ready_data.csv`, `meatbox_item_ids.csv`(품목별 시세번호, 놓친 날 복구용) |
 | **A-한우** | 매 영업일 | EKAPE 한우 경락+두수 / KAMIS 한우 도/소매 | `run_daily_update.py` (기본) | `han_auction_raw.csv`, `kamis_hanwoo_raw.csv`, `hanwoo_dashboard_ready.csv` |
 | **B. 일별 (외부)** | 매 영업일 | USDA 부위별·프라이멀, 환율 | `run_daily_update.py --full` 또는 개별 수집기 | `usda_beef_history.parquet`, `usda_primal_history.csv`, `exchange_rate_data.xlsx` |
 | **B-거시** | 일/월 (외부) | FRED(옥수수·WTI·Food PPI), ECOS(기준금리·CPI·PPI) | `run_daily_update.py --full` 또는 개별 수집기 (키 없으면 skip) | `macro_indicators_raw.csv`, `macro_indicators_daily.csv` |

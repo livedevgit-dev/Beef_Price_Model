@@ -114,7 +114,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 
 ## 부록: 자동생성 컬럼 스키마
 
-> 마지막 갱신: 2026-12-30 15:41
+> 마지막 갱신: 2026-12-30 17:10
 > `python src/utils/extract_data_schema.py` 또는 `python src/run_daily_update.py` 파이프라인에서 자동 갱신
 
 ### 폴더: `0_raw/`
@@ -290,6 +290,26 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | 부위별_기타_합계 | float64 | 0.0 | 635.0 |
 | 부위별_계_합계 | float64 | 9530.0 | 18449.0 |
 | data_source | object | KMTA | KMTA |
+
+#### `meatbox_item_ids.csv`
+- **총 행(Row) 수**: 약 167행
+
+| 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
+|---|---|---|---|
+| part_name | object | BBQ등갈비-미국 / 엑셀(86M) | BBQ등갈비-미국 / 오마하(960A) |
+| grade | object | 언그레이드 | 언그레이드 |
+| keeping | object | 냉동 | 냉동 |
+| sise_seq | int64 | 49142784 | 49146919 |
+| last_price | int64 | 12600 | 13120 |
+| first_seen | object | 2026-12-30 | 2026-12-30 |
+| last_seen | object | 2026-12-30 | 2026-12-30 |
+| item_kind_cd | object | A000 | A000 |
+| item_cat_seq | int64 | 50 | 50 |
+| origin_cd | object | E002 | E002 |
+| brand_cd | object | C001 | C042 |
+| grade_cd | object | D032 | D032 |
+| keeping_cd | object | F002 | F002 |
+| est_no | object | 86M | 960A |
 
 #### `us_cattle_on_feed.csv`
 - **총 행(Row) 수**: 약 286행

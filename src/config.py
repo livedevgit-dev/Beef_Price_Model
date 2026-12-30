@@ -28,6 +28,7 @@ DATA_REPORTS = PROJECT_ROOT / "data" / "3_reports"
 # 주요 파일 경로 (편의용)
 MASTER_PRICE_CSV = DATA_PROCESSED / "master_price_data.csv"
 DASHBOARD_READY_CSV = DATA_DASHBOARD / "dashboard_ready_data.csv"
+MEATBOX_ITEM_IDS_CSV = DATA_RAW / "meatbox_item_ids.csv"   # 품목별 시세번호 목록 (utils/meatbox_items.py)
 MASTER_IMPORT_VOLUME_CSV = DATA_RAW / "master_import_volume.csv"
 BEEF_STOCK_XLSX = DATA_RAW / "beef_stock_data.xlsx"
 EXCHANGE_RATE_XLSX = DATA_RAW / "exchange_rate_data.xlsx"
