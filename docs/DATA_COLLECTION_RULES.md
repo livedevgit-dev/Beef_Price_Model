@@ -21,7 +21,7 @@
 |------|-----------|-------------|-----------|-----------|
 | **A. 일별** | 매 영업일 | 미트박스 B2B 도매가 | `run_daily_update.py` (기본) | `master_price_data.csv`, `dashboard_ready_data.csv` |
 | **A-한우** | 매 영업일 | EKAPE 한우 경락+두수 / KAMIS 한우 도/소매 | `run_daily_update.py` (기본) | `han_auction_raw.csv`, `kamis_hanwoo_raw.csv`, `hanwoo_dashboard_ready.csv` |
-| **B. 일별 (외부)** | 매 영업일 | USDA 부위별·프라이멀, 환율 | `run_daily_update.py --full` 또는 개별 수집기 | `usda_beef_history.csv`, `usda_primal_history.csv`, `exchange_rate_data.xlsx` |
+| **B. 일별 (외부)** | 매 영업일 | USDA 부위별·프라이멀, 환율 | `run_daily_update.py --full` 또는 개별 수집기 | `usda_beef_history.parquet`, `usda_primal_history.csv`, `exchange_rate_data.xlsx` |
 | **B-거시** | 일/월 (외부) | FRED(옥수수·WTI·Food PPI), ECOS(기준금리·CPI·PPI) | `run_daily_update.py --full` 또는 개별 수집기 (키 없으면 skip) | `macro_indicators_raw.csv`, `macro_indicators_daily.csv`, `macro_dashboard_ready.csv` |
 | **C. 월별** | 월 1회 이상 (재시도 포함) | KMTA 수입량, KMTA 재고 | `--full` 또는 월별 수집기 단독 실행 | `master_import_volume.csv`, `beef_stock_data.xlsx` |
 | **C-보완** | 월별 공백 시 | 식약처 검역 실적 (수입량 잠정) | `crawl_imp_food_safety.py` | `master_import_volume.csv` (동일 파일 병합) |
@@ -240,7 +240,7 @@ python src/utils/preprocess_primal.py              # 5. Plate USD/kg
 
 | 파일 | 기준 |
 |------|------|
-| `usda_beef_history.csv` | `report_date` 최대값 = **전 영업일** |
+| `usda_beef_history.parquet` | `report_date` 최대값 = **전 영업일** |
 | `usda_primal_history.csv` | 동일 |
 | `exchange_rate_data.xlsx` | `Date` 최대값 = **오늘 또는 전일** |
 | `processed_usda_cost.csv` | `Date` = beef와 동일 범위 |
@@ -277,7 +277,7 @@ python src/utils/preprocess_primal.py              # 5. Plate USD/kg
 |------|------|------|
 | 재고가 2~3개월 전에서 멈춤 | `beef_stock_data.xlsx` `기준년월` max | `crawl_imp_stock_monthly.py` 실행, KMTA 사이트에서 해당 월 등록 여부 확인 |
 | 수입이 전월보다 뒤처짐 | `master_import_volume.csv` `std_date` max | KMTA → 식약처 순으로 보완 |
-| USDA가 1주 이상 뒤처짐 | `usda_beef_history.csv` max date | 5.1 순서로 수집·전처리 |
+| USDA가 1주 이상 뒤처짐 | `usda_beef_history.parquet` max date | 5.1 순서로 수집·전처리 |
 | `--full` 성공인데 데이터 안 늘어남 | 로그에 `[FAIL]` 여부 | 실패 단계 개별 재실행 |
 | pandas `read_html` 오류 | pandas 2.2+ | `StringIO(response.text)` 패턴 사용 (재고·수입 수집기 반영됨) |
 

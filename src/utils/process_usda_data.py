@@ -6,8 +6,9 @@ from pathlib import Path
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from config import USDA_BEEF_HISTORY_CSV, EXCHANGE_RATE_XLSX, PROCESSED_USDA_COST_CSV, ensure_dirs
+from config import USDA_BEEF_HISTORY_PARQUET, EXCHANGE_RATE_XLSX, PROCESSED_USDA_COST_CSV, ensure_dirs
 from utils.io_safe import atomic_to_csv
+from utils.usda_history import load_usda_history
 
 # [파일 정의서]
 # - 파일명: process_usda_data.py
@@ -28,7 +29,7 @@ from utils.io_safe import atomic_to_csv
 # ======================================================
 warnings.filterwarnings("ignore")
 
-USDA_FILE_PATH = USDA_BEEF_HISTORY_CSV
+USDA_FILE_PATH = USDA_BEEF_HISTORY_PARQUET
 EXCHANGE_FILE_PATH = EXCHANGE_RATE_XLSX
 OUTPUT_FILE_PATH = PROCESSED_USDA_COST_CSV
 
@@ -56,7 +57,7 @@ def process_usda_cost():
         return
 
     print(" - 데이터를 불러오는 중입니다...")
-    df_usda = pd.read_csv(str(USDA_FILE_PATH))
+    df_usda = load_usda_history(USDA_FILE_PATH)
     df_exch = pd.read_excel(str(EXCHANGE_FILE_PATH))
 
     df_usda.columns = df_usda.columns.str.strip()

@@ -9,8 +9,8 @@ from dotenv import load_dotenv
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from config import USDA_BEEF_HISTORY_CSV, ensure_dirs
-from utils.io_safe import atomic_to_csv
+from config import USDA_BEEF_HISTORY_PARQUET, ensure_dirs
+from utils.usda_history import load_usda_history, save_usda_history
 
 # [파일 정의서]
 # - 파일명: src/collectors/api_us_beef_collect_usda.py
@@ -26,7 +26,7 @@ from utils.io_safe import atomic_to_csv
 #   4. 실패 처리 (2026-10 정합성 수정):
 #      - 네트워크 예외 / HTTP 200 이외 / JSON 파싱 실패 = '오류'로 집계 → 받은 만큼 저장 후 exit 1
 #      - 'No Results Found.'(미국 공휴일·미게시) = 정상(데이터 없음) → exit 0
-#      - 기존 CSV 를 읽지 못하면 2019년부터 재수집하지 않고 즉시 중단(exit 1)
+#      - 기존 파일을 읽지 못하면 2019년부터 재수집하지 않고 즉시 중단(exit 1)
 #   ※ 무거래일은 원본에 가격 .00 + number_trades 빈 값으로 들어온다. raw 는 그대로 두고
 #     process_usda_data.py 에서 NaN 으로 바꾼다.
 
@@ -46,12 +46,12 @@ def get_api_key():
 
 def get_paths():
     ensure_dirs()
-    return str(USDA_BEEF_HISTORY_CSV)
+    return str(USDA_BEEF_HISTORY_PARQUET)
 
 def get_last_update_date(save_path):
     if os.path.exists(save_path):
         try:
-            df = pd.read_csv(save_path, usecols=['report_date'])
+            df = load_usda_history(save_path, columns=['report_date'])
             dt = pd.to_datetime(df['report_date'], errors='coerce').dropna()
         except Exception as e:
             raise ExistingFileError(f"기존 파일을 읽을 수 없습니다 ({type(e).__name__}: {e})")
@@ -79,7 +79,7 @@ def generate_new_dates(last_date, refetch=True):
     return date_strings
 
 def save_checkpoint(new_data, save_path):
-    """메모리에 쌓인 데이터를 CSV 파일에 병합하고 저장하는 헬퍼 함수입니다.
+    """메모리에 쌓인 데이터를 이력 파일(Parquet)에 병합하고 저장하는 헬퍼 함수입니다.
     새로 받은 (report_date, grade) 묶음은 기존 행을 통째로 교체한다 (정정·삭제분까지 반영)."""
     if not new_data:
         return 0
@@ -88,7 +88,7 @@ def save_checkpoint(new_data, save_path):
     df_new['_key_dt'] = pd.to_datetime(df_new['report_date'], errors='coerce')
 
     if os.path.exists(save_path):
-        df_old = pd.read_csv(save_path)
+        df_old = load_usda_history(save_path)
         df_old['_key_dt'] = pd.to_datetime(df_old['report_date'], errors='coerce')
         new_keys = set(zip(df_new['_key_dt'], df_new['grade']))
         replaced = pd.Series(list(zip(df_old['_key_dt'], df_old['grade'])), index=df_old.index).isin(new_keys)
@@ -107,15 +107,15 @@ def save_checkpoint(new_data, save_path):
     else:
          df_final.drop_duplicates(inplace=True)
 
-    # 정렬 (날짜 -> 등급 -> 품목명)
+    # 정렬 (날짜 오름차순 -> 등급 -> 품목명) — 새 날짜가 파일 끝에 붙어야 git 저장분이 작다 (usda_history.py 참고)
     sort_cols = ['_key_dt', 'grade']
     if 'item_description' in df_final.columns:
         sort_cols.append('item_description')
 
-    df_final = df_final.sort_values(by=sort_cols, ascending=[False, True, True])
+    df_final = df_final.sort_values(by=sort_cols, ascending=True)
     df_final = df_final.drop(columns=['_key_dt'])
 
-    atomic_to_csv(df_final, save_path, index=False, encoding='utf-8-sig')
+    save_usda_history(df_final, save_path)
     return len(df_final)
 
 def fetch_section(api_key, section, date_str):

@@ -13,7 +13,8 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from config import DATA_PROCESSED, MASTER_PRICE_CSV, USDA_BEEF_HISTORY_CSV, ensure_dirs
+from config import DATA_PROCESSED, MASTER_PRICE_CSV, USDA_BEEF_HISTORY_PARQUET, ensure_dirs
+from utils.usda_history import load_usda_history
 from utils.part_mapping import (
     build_usda_code_to_korean_map,
     meatbox_to_canonical,
@@ -176,11 +177,11 @@ def classify_row(
 def validate_mapping() -> pd.DataFrame | None:
     print("[Validation] USDA-한국 부위명 매핑 검증을 시작합니다.\n")
 
-    if not USDA_BEEF_HISTORY_CSV.exists():
-        print(f"USDA 원본 파일이 없습니다: {USDA_BEEF_HISTORY_CSV}")
+    if not USDA_BEEF_HISTORY_PARQUET.exists():
+        print(f"USDA 원본 파일이 없습니다: {USDA_BEEF_HISTORY_PARQUET}")
         return None
 
-    df_beef = pd.read_csv(str(USDA_BEEF_HISTORY_CSV), usecols=["item_description"])
+    df_beef = load_usda_history(USDA_BEEF_HISTORY_PARQUET, columns=["item_description"])
     desc_col = "item_description"
     df_beef = df_beef[
         df_beef[desc_col].notna()

@@ -28,7 +28,7 @@
 | 데이터 | 수집기 | 산출물 |
 |---|---|---|
 | 미트박스 B2B 도매시세(수입육) | `crawl_imp_price_meatbox.py` | `master_price_data.csv` |
-| USDA 부위별 시세 | `api_us_beef_collect_usda.py` | `usda_beef_history.csv` |
+| USDA 부위별 시세 | `api_us_beef_collect_usda.py` | `usda_beef_history.parquet` |
 | USDA 프라이멀 시세 | `collect_usda_primal.py` | `usda_primal_history.csv` |
 | USD/KRW 환율 | `crawl_com_usd_krw.py` | `exchange_rate_data.xlsx` |
 | 한우 경락가·도축두수(EKAPE) | `crawl_han_auction_api.py` | `han_auction_raw.csv` |

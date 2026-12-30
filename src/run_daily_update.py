@@ -28,9 +28,10 @@ from config import (
     MASTER_IMPORT_VOLUME_CSV,
     PROJECT_ROOT,
     SRC_DIR,
-    USDA_BEEF_HISTORY_CSV,
+    USDA_BEEF_HISTORY_PARQUET,
 )
 from utils.io_safe import PipelineLocked, pipeline_lock
+from utils.usda_history import load_usda_history
 
 # 파이프라인이 갱신하는 경로만 스테이징 (코드 변경은 포함하지 않음)
 GIT_PIPELINE_PATHS = [
@@ -310,13 +311,9 @@ def _read_meatbox_latest_date():
 
 
 def _read_usda_latest_date():
-    if not USDA_BEEF_HISTORY_CSV.exists():
+    if not USDA_BEEF_HISTORY_PARQUET.exists():
         return None
-    df = pd.read_csv(
-        USDA_BEEF_HISTORY_CSV,
-        usecols=["report_date"],
-        low_memory=False,
-    )
+    df = load_usda_history(USDA_BEEF_HISTORY_PARQUET, columns=["report_date"])
     return pd.to_datetime(df["report_date"], format="%m/%d/%Y", errors="coerce").max()
 
 

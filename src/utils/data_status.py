@@ -21,10 +21,11 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from config import (DASHBOARD_READY_CSV, MASTER_IMPORT_VOLUME_CSV, BEEF_STOCK_XLSX,
-                    USDA_BEEF_HISTORY_CSV, EXCHANGE_RATE_XLSX, HAN_AUCTION_RAW_CSV,
+                    USDA_BEEF_HISTORY_PARQUET, EXCHANGE_RATE_XLSX, HAN_AUCTION_RAW_CSV,
                     KAMIS_HANWOO_RAW_CSV, KAMIS_PORK_RAW_CSV, MACRO_RAW_CSV, FAS_EXPORT_SALES_CSV,
                     US_CATTLE_ON_FEED_CSV, DATA_DASHBOARD, ensure_dirs)
 from utils.io_safe import atomic_to_csv
+from utils.usda_history import load_usda_history
 
 TODAY = pd.Timestamp(datetime.now().date())
 
@@ -44,6 +45,17 @@ def _maxdate_csv(path, col, fmt=None, monthly_suffix=None):
     if monthly_suffix:
         s = s + monthly_suffix
     d = pd.to_datetime(s, format=fmt, errors="coerce").dropna()
+    return d.max() if not d.empty else None
+
+
+def _maxdate_usda():
+    if not USDA_BEEF_HISTORY_PARQUET.exists():
+        return None
+    try:
+        s = load_usda_history(USDA_BEEF_HISTORY_PARQUET, columns=["report_date"])["report_date"]
+    except Exception:
+        return None
+    d = pd.to_datetime(s, format="%m/%d/%Y", errors="coerce").dropna()
     return d.max() if not d.empty else None
 
 
@@ -151,7 +163,7 @@ def collect_status() -> pd.DataFrame:
 
     # 일별 (영업일 기준, 5일 이내면 최신)
     add("미트박스 시세", "미트박스", "일", _maxdate_csv(DASHBOARD_READY_CSV, "date"), 5)
-    add("USDA 부위시세", "USDA", "일", _maxdate_csv(USDA_BEEF_HISTORY_CSV, "report_date", fmt="%m/%d/%Y"), 7)
+    add("USDA 부위시세", "USDA", "일", _maxdate_usda(), 7)
     add("환율(USD/KRW)", "ECOS", "일", _maxdate_xlsx(EXCHANGE_RATE_XLSX, "Date"), 5)
     add("한우 경락가(EKAPE)", "EKAPE", "일", _maxdate_csv(HAN_AUCTION_RAW_CSV, "auction_end_ymd", fmt="%Y%m%d"), 7)
     add("한우 도/소매(KAMIS)", "KAMIS", "일", _maxdate_csv(KAMIS_HANWOO_RAW_CSV, "reg_date"), 7)

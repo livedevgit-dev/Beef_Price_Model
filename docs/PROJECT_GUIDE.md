@@ -172,7 +172,7 @@ python src/collectors/collect_cafe_b2b.py              # 미트미플 카페 B2B
 | `crawl_com_usd_krw` | 네이버 금융 USD/KRW 환율 | 일별 | `0_raw/exchange_rate_data.xlsx` |
 | `crawl_han_auction_api` | EKAPE 축산물품질평가원 한우 경락가격·도축장별 두수 | 일별 (증분) | `0_raw/han_auction_raw.csv` |
 | `collect_kamis_hanwoo` | KAMIS 한우 도매·소매가 (키 없으면 자동 skip) | 일별 (증분) | `0_raw/kamis_hanwoo_raw.csv` |
-| `api_us_beef_collect_usda` | USDA LM_XB403 부위별 시세 | 일별 | `0_raw/usda_beef_history.csv` |
+| `api_us_beef_collect_usda` | USDA LM_XB403 부위별 시세 | 일별 | `0_raw/usda_beef_history.parquet` |
 | `collect_usda_primal` | USDA LM_XB403 프라이멀 시세 | 일별 | `0_raw/usda_primal_history.csv` |
 | `collect_cafe_b2b` | 미트미플 카페 B2B 크롤링 | 수시 | `0_raw/raw_cafe_b2b_crawling.csv` |
 | `collect_macro_fred` | FRED 미국 거시지표 (옥수수·WTI·Food PPI, 키 없으면 자동 skip) | 일/월 (증분) | `0_raw/macro_indicators_raw.csv` |

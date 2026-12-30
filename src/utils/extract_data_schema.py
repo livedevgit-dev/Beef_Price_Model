@@ -3,7 +3,7 @@
 # - 역할: 분석
 # - 대상: 공통
 # - 데이터 소스: 로컬 데이터 폴더 (DATA_RAW, DATA_PROCESSED, DATA_DASHBOARD)
-# - 주요 기능: CSV 및 Excel 파일의 구조(컬럼, 타입, 샘플 등)를 분석하여
+# - 주요 기능: CSV·Excel·Parquet 파일의 구조(컬럼, 타입, 샘플 등)를 분석하여
 #              docs/DATA_DICTIONARY.md의 부록 섹션을 자동 갱신
 
 import pandas as pd
@@ -38,7 +38,7 @@ def _build_schema_markdown():
         lines.append(f"### 폴더: `{folder.name}/`")
         lines.append("")
 
-        valid_extensions = ['.csv', '.xlsx']
+        valid_extensions = ['.csv', '.xlsx', '.parquet']
         files = sorted(
             [f for f in folder.iterdir() if f.is_file() and f.suffix.lower() in valid_extensions],
             key=lambda x: x.name
@@ -57,6 +57,10 @@ def _build_schema_markdown():
                         total_rows = sum(1 for _ in open(file_path, 'r', encoding='utf-8', errors='ignore')) - 1
                     except Exception:
                         total_rows = "측정 불가"
+                elif file_path.suffix.lower() == '.parquet':
+                    df = pd.read_parquet(file_path)
+                    total_rows = len(df)
+                    df = df.head(5)
                 else:
                     df = pd.read_excel(file_path, nrows=5)
                     try:

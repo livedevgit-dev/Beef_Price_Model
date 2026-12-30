@@ -3,7 +3,7 @@
 - 파일명: io_safe.py
 - 역할: 공통 유틸 (안전 저장 · 실행 잠금)
 - 주요 기능:
-    1. atomic_to_csv / atomic_to_excel: 같은 폴더의 임시 파일에 쓴 뒤 os.replace 로 교체.
+    1. atomic_to_csv / atomic_to_excel / atomic_to_parquet: 같은 폴더의 임시 파일에 쓴 뒤 os.replace 로 교체.
        쓰기 도중 중단·예외가 나도 기존 파일은 그대로 남는다(잘린 파일 방지).
     2. pipeline_lock: 파이프라인 동시 실행 방지용 잠금 파일(data/.run_state/pipeline.lock).
        스케줄 실행과 수동 실행이 겹쳐 같은 날 데이터를 서로 덮어쓰던 문제(2026-10-07) 대응.
@@ -40,6 +40,11 @@ def atomic_to_csv(df, path, **kwargs):
 def atomic_to_excel(df, path, **kwargs):
     """DataFrame.to_excel 의 원자적 버전 (openpyxl 은 확장자로 형식을 판단하므로 임시 파일도 .xlsx)."""
     _atomic_write(path, lambda tmp: df.to_excel(tmp, **kwargs), ".tmp.xlsx")
+
+
+def atomic_to_parquet(df, path, **kwargs):
+    """DataFrame.to_parquet 의 원자적 버전."""
+    _atomic_write(path, lambda tmp: df.to_parquet(tmp, **kwargs), ".parquet.tmp")
 
 
 class PipelineLocked(RuntimeError):

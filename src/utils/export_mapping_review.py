@@ -3,7 +3,7 @@
 # - 역할: 산출물 생성 (External LLM Review Package)
 # - 대상: 공통 (미트박스·KMTA·USDA 품목 매핑)
 # - 데이터 소스: utils.part_mapping.CANONICAL_PARTS, master_price_data.csv(미트박스 미국·호주),
-#                master_import_volume.csv, beef_stock_data.xlsx, usda_beef_history.csv
+#                master_import_volume.csv, beef_stock_data.xlsx, usda_beef_history.parquet
 # - 주요 기능: 다른 LLM(GPT, Gemini 등)이 매핑 정확성을 더블체크할 수 있도록
 #              data/3_reports/mapping_review/ 아래에 CSV 4종 + README 1종을 생성
 
@@ -22,8 +22,9 @@ from config import (
     MAPPING_REVIEW_DIR,
     MASTER_PRICE_CSV,
     MASTER_IMPORT_VOLUME_CSV,
-    USDA_BEEF_HISTORY_CSV,
+    USDA_BEEF_HISTORY_PARQUET,
 )
+from utils.usda_history import load_usda_history
 from utils.part_mapping import (
     CANONICAL_PARTS,
     USDA_CODE_TO_CANONICAL,
@@ -78,11 +79,7 @@ def build_canonical_summary() -> pd.DataFrame:
 
 
 def build_usda_codes_detail() -> pd.DataFrame:
-    df = pd.read_csv(
-        str(USDA_BEEF_HISTORY_CSV),
-        usecols=["item_description"],
-        low_memory=False,
-    )
+    df = load_usda_history(USDA_BEEF_HISTORY_PARQUET, columns=["item_description"])
     items = df["item_description"].dropna().astype(str).unique()
 
     rows = []

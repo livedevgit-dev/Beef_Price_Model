@@ -29,9 +29,10 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from config import (DASHBOARD_READY_CSV, DATA_REPORTS, EXCHANGE_RATE_XLSX, MACRO_RAW_CSV,  # noqa: E402
-                    USDA_BEEF_HISTORY_CSV, USDA_PRIMAL_HISTORY_CSV)
+                    USDA_BEEF_HISTORY_PARQUET, USDA_PRIMAL_HISTORY_CSV)
 from utils.io_safe import atomic_to_csv  # noqa: E402
 from utils.part_mapping import CANONICAL_PARTS, meatbox_to_canonical  # noqa: E402
+from utils.usda_history import load_usda_history  # noqa: E402
 
 OUT = DATA_REPORTS / "analysis"
 MIN_TRAIN = {"M": 8, "W": 20}        # 패널은 기간당 행이 ~35개라 초기 학습 기간을 짧게 둘 수 있음
@@ -61,8 +62,8 @@ def chain_change(df, key, date_col, val_col, f):
 
 def usda_cut_cost(f):
     """USDA 코드별 Choice USD/kg 기간 평균 + 프라이멀 USD/kg (열 = 코드 또는 프라이멀명)."""
-    u = pd.read_csv(USDA_BEEF_HISTORY_CSV, low_memory=False,
-                    usecols=["report_date", "item_description", "weighted_average", "grade"])
+    u = load_usda_history(USDA_BEEF_HISTORY_PARQUET,
+                          columns=["report_date", "item_description", "weighted_average", "grade"])
     u = u[u["grade"] == "Choice"].copy()
     u["code"] = u["item_description"].str.extract(_CODE_RE)[0]
     u["d"] = pd.to_datetime(u["report_date"], format="%m/%d/%Y", errors="coerce")

@@ -17,7 +17,7 @@
 | 수입물량 | 미국산 소고기 수입량 (최근 12개월) | US Beef Import Recent 12M | `미국산소고기_202412_202511.csv` | 월별 (갱신) | `YYYY-MM` (예: `2025-01`) | `년월`, `부위`, `중량` |
 | 수입물량 | 미국산 소고기 부위별 일일 수입 | US Beef Parts Import Daily | `us_beef_parts_import_daily.csv` | 일별 | *(날짜 컬럼 없음 — 집계 스냅샷)* | `col_0`~`col_10` (품명, 구분, 부위, 국가, 전년도누계, 전년도12월누계, 당월상순, 당월중순, 당월하순, 당월소계, 당해년도누계) |
 | 재고 | 소고기 부위별 재고 | Beef Stock Data | `beef_stock_data.xlsx` / `BEEF_STOCK_XLSX` | 월별 | `YYYY-MM` (예: `2019-01`) | `기준년월`, `부위별 부위별`, `조사재고량 조사재고량`, `대비(%) 전월`, `대비(%) 전년` |
-| 미국 도매가 | USDA 소고기 부위별 시세 히스토리 | USDA Beef History | `usda_beef_history.csv` / `USDA_BEEF_HISTORY_CSV` | 일별 (USDA LM_XB403) | `MM/DD/YYYY` (예: `02/19/2026`) | `report_date`, `item_description`, `number_trades`, `total_pounds`, `price_range_low`, `price_range_high`, `weighted_average`, `grade`, `trim_description` 외 메타데이터 |
+| 미국 도매가 | USDA 소고기 부위별 시세 히스토리 | USDA Beef History | `usda_beef_history.parquet` / `USDA_BEEF_HISTORY_PARQUET` | 일별 (USDA LM_XB403) | `MM/DD/YYYY` (예: `02/19/2026`) | `report_date`, `item_description`, `number_trades`, `total_pounds`, `price_range_low`, `price_range_high`, `weighted_average`, `grade`, `trim_description` 외 메타데이터 |
 | 미국 도매가 | USDA 프라이멀 부위별 시세 히스토리 | USDA Primal History | `usda_primal_history.csv` / `USDA_PRIMAL_HISTORY_CSV` | 일별 (USDA LM_XB403) | `MM/DD/YYYY` (예: `12/31/2019`) | `report_date`, `primal_desc`, `choice_600_900`, `select_600_900` 외 메타데이터 |
 | 미국 도매가 | USDA 원시 보고서 스냅샷 | USDA Raw Snapshot | `usda_raw_20260212.csv` | 비정기 (스냅샷) | `MM/DD/YYYY` (예: `02/12/2026`) | `report_date`, `is_correction`, `narrative`, `trend`, `report_title` 외 메타데이터 |
 | 한국 도매가 | 한국 도매가 (수동 입력) | Manual Korean Wholesale Price | `manual_kor_price.csv` / `MANUAL_KOR_PRICE_CSV` | 월별 (수동) | `Mon-YY` (예: `Jan-18`) | `날짜`, `갈비_냉동_미국산`, `갈비_냉동_호주산`, `갈비살_냉장_`, `갈비살_냉장_호주산`, `척아이롤_냉장_미국산`, `척아이롤_냉장_호주산`, `척아이롤_냉동_미국산`, `척아이롤_냉동_호주산`, `양지_냉장_미국산`, `양지_냉장_호주산` |
@@ -59,7 +59,7 @@
 | `MASTER_IMPORT_VOLUME_CSV` | `data/0_raw/master_import_volume.csv` | O |
 | `BEEF_STOCK_XLSX` | `data/0_raw/beef_stock_data.xlsx` | O |
 | `EXCHANGE_RATE_XLSX` | `data/0_raw/exchange_rate_data.xlsx` | O |
-| `USDA_BEEF_HISTORY_CSV` | `data/0_raw/usda_beef_history.csv` | O |
+| `USDA_BEEF_HISTORY_PARQUET` | `data/0_raw/usda_beef_history.parquet` | O |
 | `USDA_PRIMAL_HISTORY_CSV` | `data/0_raw/usda_primal_history.csv` | O |
 | `PROCESSED_USDA_COST_CSV` | `data/1_processed/processed_usda_cost.csv` | O |
 | `USDA_PLATE_USD_KG_CSV` | `data/1_processed/usda_plate_usd_kg.csv` | O |
@@ -74,7 +74,7 @@
 ```
 [외부 소스]                     [0_raw]                    [1_processed]              [2_dashboard]
 ───────────────────────────────────────────────────────────────────────────────────────────────────
-USDA LM_XB403 API         → usda_beef_history.csv    → processed_usda_cost.csv
+USDA LM_XB403 API         → usda_beef_history.parquet    → processed_usda_cost.csv
                           → usda_primal_history.csv  → usda_plate_usd_kg.csv
 식품안전정보원              → raw_food_safety_data.csv → master_import_volume.csv
 관세청/수입통계             → 미국산소고기_*.csv
@@ -92,7 +92,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 
 | 원본 포맷 | 해당 파일 | 병합 시 권장 변환 |
 |----------|----------|-----------------|
-| `MM/DD/YYYY` | `usda_beef_history.csv`, `usda_primal_history.csv`, `usda_raw_*.csv`, `processed_usda_cost.csv`(report_date) | `pd.to_datetime(col, format='%m/%d/%Y')` |
+| `MM/DD/YYYY` | `usda_beef_history.parquet`, `usda_primal_history.csv`, `usda_raw_*.csv`, `processed_usda_cost.csv`(report_date) | `pd.to_datetime(col, format='%m/%d/%Y')` |
 | `Mon-YY` | `manual_kor_price.csv` | `pd.to_datetime(col, format='%b-%y')` |
 | `YYYY-MM` | `master_import_volume.csv`, `raw_food_safety_data.csv`, `beef_stock_data.xlsx`, `미국산소고기_*.csv` | `pd.to_datetime(col + '-01')` 또는 `Period` 사용 |
 | `YYYY-MM-DD` | 나머지 대부분 (processed·dashboard 계열) | 별도 변환 불필요 (표준 ISO 8601) |
