@@ -91,7 +91,7 @@
 | `preprocess_meat_data.py` | master_price → `dashboard_ready_data.csv` | 기본·full |
 | `preprocess_hanwoo.py` | EKAPE+KAMIS raw → `hanwoo_dashboard_ready.csv` | 기본·full |
 | `process_usda_data.py`, `preprocess_primal.py` | USDA+환율 → 원가/plate | full |
-| `preprocess_macro.py` | macro raw → `macro_indicators_daily.csv` + `macro_dashboard_ready.csv` | full |
+| `preprocess_macro.py` | macro raw → `macro_indicators_daily.csv` | full |
 | `extract_data_schema.py` | 전체 → `DATA_DICTIONARY.md` 갱신 | 기본·full |
 
 ---
@@ -146,5 +146,6 @@ python src/run_daily_update.py --monthly  # 매월 10·20일
 ## 8. 변경 이력
 | 날짜 | 내용 |
 |------|------|
+| 2026-12-30 | 미사용 파일 삭제(`data/_archive`·`2_analyzed`·`2_final`, `src/z_*`, `macro_dashboard_ready.csv`, 구형 예측기) — 필요 시 커밋 `a62db9c` 에서 복구 |
 | 2026-12-30 | 저장 방식 실측 결과, 모드·화면 목록 현행화, 저장소 자동 정리 |
 | 2026-06-17 | 데이터 파이프라인 전체 지도 신규 작성 (주기·실행방법·백필vs증분·수동항목 정리) |

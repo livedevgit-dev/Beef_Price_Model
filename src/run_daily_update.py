@@ -232,7 +232,7 @@ MACRO_COLLECTORS = [
 ]
 
 MACRO_PROCESSORS = [
-    ("거시지표 전처리 (raw → daily ffill → macro_dashboard_ready)", _util("preprocess_macro.py")),
+    ("거시지표 전처리 (raw → 일별 macro_indicators_daily)", _util("preprocess_macro.py")),
     ("FAS 공급경보 전처리 (중국행 급감/한국행 과잉 → 다이버전 경보)", _util("preprocess_fas_signal.py")),
     ("관세청 수입실적 전처리 (국가×부위군 월별 / 호주산 ASG 소진율)", _util("preprocess_kr_customs_beef.py")),
     ("GATS 월별 집계 (냉장/냉동 × 정육/골부 물량·단가·yoy)", _util("preprocess_us_export_gats.py")),

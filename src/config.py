@@ -55,7 +55,6 @@ HANWOO_DASHBOARD_CSV = DATA_DASHBOARD / "hanwoo_dashboard_ready.csv"
 # 환율(USD/KRW)은 EXCHANGE_RATE_XLSX 에 이미 있으므로 macro 에서 중복 수집하지 않음
 MACRO_RAW_CSV = DATA_RAW / "macro_indicators_raw.csv"             # API 원본(long format)
 MACRO_PROCESSED_CSV = DATA_PROCESSED / "macro_indicators_daily.csv"  # 일별 ffill + ma30/yoy/mom
-MACRO_DASHBOARD_CSV = DATA_DASHBOARD / "macro_dashboard_ready.csv"   # 가격 데이터와 date 기준 merge용
 
 # 미국 수출선약 (USDA FAS Export Sales/ESR) — 중국/한국 등 국가별 주간 수출 (덤핑 조기경보)
 FAS_EXPORT_SALES_CSV = DATA_RAW / "fas_export_sales_raw.csv"

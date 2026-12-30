@@ -63,7 +63,6 @@ Beef_Price_Model/
 │   │   ├── analyze_shortplate_multivar.py
 │   │   └── analyze_shortplate_lag.py
 │   │
-│   └── z_archive/                   # 레거시·디버그 스크립트 (~23개)
 │
 ├── data/
 │   ├── 0_raw/                       # 원시 데이터
@@ -188,7 +187,7 @@ python src/collectors/collect_cafe_b2b.py              # 미트미플 카페 B2B
 | `extract_data_schema` | 데이터 파일 스키마 분석 → DATA_DICTIONARY.md 갱신 | **자동** (일일 · `--full`) |
 | `process_usda_data` | USDA 시세 + 환율 → KRW 원가 산출 | **자동** (`--full`) |
 | `preprocess_primal` | Primal 시세 → plate USD/kg 변환 | **자동** (`--full`) |
-| `preprocess_macro` | 거시지표 raw → 일별 ffill(ma30/yoy/mom) → `macro_dashboard_ready.csv` | **자동** (`--full`) |
+| `preprocess_macro` | 거시지표 raw → 일별 ffill(ma30/yoy/mom) → `macro_indicators_daily.csv` | **자동** (`--full`) |
 | `feature_engineering` | 월별 ML 피처 생성 (lag, YoY, MoM 등) | 수동 |
 | `feature_engineering_rolling` | 롤링 윈도우 기반 ML 피처 생성 | 수동 |
 | `init_manual_data` | 수동 가격 입력 템플릿 생성 | 수동 (초기 1회) |

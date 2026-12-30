@@ -21,7 +21,6 @@
          (예전엔 강수량 yoy inf 582행·mom inf 660행 발생)
     4. 산출물:
        - data/1_processed/macro_indicators_daily.csv  (long + ma30/yoy/mom)
-       - data/2_dashboard/macro_dashboard_ready.csv    (wide: date × indicator, 가격 데이터와 merge용)
 
 날짜 정책: raw 의 월별 date 는 YYYY-MM-01 로 통일되어 있으며, 전처리에서 일별로 확장한다.
 """
@@ -36,7 +35,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from config import (
     MACRO_RAW_CSV,
     MACRO_PROCESSED_CSV,
-    MACRO_DASHBOARD_CSV,
     ensure_dirs,
 )
 from utils.io_safe import atomic_to_csv
@@ -166,28 +164,6 @@ def build_daily(df_raw: pd.DataFrame) -> pd.DataFrame:
     return daily
 
 
-def build_dashboard(daily: pd.DataFrame) -> pd.DataFrame:
-    """가격 데이터와 date 기준 merge 가능한 wide 포맷.
-    컬럼: date, <indicator_id>(value), <indicator_id>_yoy_pct ...
-    """
-    if daily.empty:
-        return pd.DataFrame()
-
-    value_wide = daily.pivot_table(
-        index="date", columns="indicator_id", values="value", aggfunc="last"
-    )
-    yoy_wide = daily.pivot_table(
-        index="date", columns="indicator_id", values="yoy_pct", aggfunc="last"
-    )
-    # yoy 를 산출하지 않는 지표(기상)도 컬럼은 유지 (스키마 호환)
-    yoy_wide = yoy_wide.reindex(columns=value_wide.columns)
-    yoy_wide.columns = [f"{c}_yoy_pct" for c in yoy_wide.columns]
-
-    wide = value_wide.join(yoy_wide, how="left").reset_index()
-    wide = wide.sort_values("date").reset_index(drop=True)
-    return wide
-
-
 def main():
     ensure_dirs()
     df_raw = load_raw()
@@ -203,11 +179,6 @@ def main():
     atomic_to_csv(daily, MACRO_PROCESSED_CSV, index=False, encoding="utf-8-sig")
     print(f"[완료] processed 저장: {MACRO_PROCESSED_CSV} "
           f"({len(daily)} rows, indicator {daily['indicator_id'].nunique()}종)")
-
-    wide = build_dashboard(daily)
-    atomic_to_csv(wide, MACRO_DASHBOARD_CSV, index=False, encoding="utf-8-sig")
-    print(f"[완료] dashboard 저장: {MACRO_DASHBOARD_CSV} "
-          f"({len(wide)} rows, {wide.shape[1]-1} cols)")
 
 
 if __name__ == "__main__":

@@ -24,7 +24,7 @@
 
 | 구분 | 파일 | 내용 |
 |---|---|---|
-| 수정 | `src/config.py` | `MACRO_RAW_CSV`, `MACRO_PROCESSED_CSV`, `MACRO_DASHBOARD_CSV` 경로 추가 |
+| 수정 | `src/config.py` | `MACRO_RAW_CSV`, `MACRO_PROCESSED_CSV` 경로 추가 |
 | 수정 | `.env.example` | `FRED_API_KEY`, `ECOS_API_KEY`, `KMA_API_KEY` (이름·발급 URL만, 값 없음) |
 | 신규 | `src/collectors/collect_macro_fred.py` | FRED 미국 지표 수집기 |
 | 신규 | `src/collectors/collect_macro_ecos.py` | 한국은행 ECOS 국내 지표 수집기 |
@@ -78,7 +78,6 @@
 |---|---|---|
 | Raw | `data/0_raw/macro_indicators_raw.csv` | `date, country, indicator_id, indicator_name, value, unit, freq, source` |
 | Processed | `data/1_processed/macro_indicators_daily.csv` | 위 + `ma30, yoy_pct, mom_pct` (일별 ffill) |
-| Dashboard | `data/2_dashboard/macro_dashboard_ready.csv` | wide(`date` × 지표값 + `_yoy_pct`), 가격 데이터와 `date` merge |
 
 - `country`: `US` / `KR`, `source`: `FRED` / `ECOS` / `KMA`
 - 월별 지표 date = `YYYY-MM-01` 통일 / 일별은 관측일 그대로

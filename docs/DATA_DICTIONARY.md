@@ -114,7 +114,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 
 ## 부록: 자동생성 컬럼 스키마
 
-> 마지막 갱신: 2026-12-30 15:15
+> 마지막 갱신: 2026-12-30 15:41
 > `python src/utils/extract_data_schema.py` 또는 `python src/run_daily_update.py` 파이프라인에서 자동 갱신
 
 ### 폴더: `0_raw/`
@@ -704,103 +704,6 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | ma7 | float64 | 19012.6 | 18562.6 |
 | ma30 | float64 | 18764.285714285717 | 18523.2 |
 | is_outlier | bool | False | False |
-
-#### `macro_dashboard_ready.csv`
-- **총 행(Row) 수**: 약 2921행
-
-| 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
-|---|---|---|---|
-| date | object | 2019-01-01 | 2019-01-02 |
-| au_beef_price | float64 | 185.9565 | 185.9565 |
-| au_eyci | float64 | nan | 472.7273 |
-| au_heavy_steer | float64 | nan | 280.5917 |
-| kr_base_rate | float64 | 1.75 | 1.75 |
-| kr_ccsi | float64 | 98.3 | 98.3 |
-| kr_cpi_beef_dom | float64 | 91.195 | 91.195 |
-| kr_cpi_beef_imp | float64 | 96.731 | 96.731 |
-| kr_cpi_diesel | float64 | 104.995 | 104.995 |
-| kr_cpi_dineout | float64 | 98.891 | 98.891 |
-| kr_cpi_dineout_beef | float64 | 96.662 | 96.662 |
-| kr_cpi_food | float64 | 95.789 | 95.789 |
-| kr_cpi_pork | float64 | 84.205 | 84.205 |
-| kr_cpi_total | float64 | 98.884 | 98.884 |
-| kr_esi | float64 | 92.6 | 92.6 |
-| kr_fx_aud | float64 | 787.81 | 787.98 |
-| kr_impi_beef_krw | float64 | 96.96 | 96.96 |
-| kr_impi_beef_lc | float64 | 101.98 | 101.98 |
-| kr_ppi_cold_storage | float64 | 102.69 | 102.69 |
-| kr_ppi_food | float64 | 98.7 | 98.7 |
-| kr_ppi_ocean_freight | float64 | 113.54 | 113.54 |
-| kr_ppi_road_freight | float64 | 98.47 | 98.47 |
-| kr_precip | float64 | 0.02 | 0.0 |
-| kr_retail_cvs | float64 | 98.6 | 98.6 |
-| kr_retail_dept | float64 | 112.4 | 112.4 |
-| kr_retail_food | float64 | 105.0 | 105.0 |
-| kr_retail_hypermarket | float64 | 101.1 | 101.1 |
-| kr_service_food | float64 | 120.8 | 120.8 |
-| kr_temp_avg | float64 | -1.46 | -1.52 |
-| kr_temp_max | float64 | 2.28 | 3.58 |
-| us_beef_cold_storage | float64 | 231429.177 | 231429.177 |
-| us_beef_production_wk | float64 | 165107.623 | 165107.623 |
-| us_beef_steak_price | float64 | 7.598 | 7.598 |
-| us_cattle_slaughter_wk | float64 | 441600.0 | 441600.0 |
-| us_corn | float64 | 166.8462 | 166.8462 |
-| us_corn_fut | float64 | 375.75 | 379.75 |
-| us_diesel | float64 | nan | nan |
-| us_fed_steer | float64 | 188.2 | 188.2 |
-| us_feeder_cattle_fut | float64 | 147.95 | 146.525 |
-| us_food_ppi | float64 | 206.2 | 206.2 |
-| us_ground_beef_price | float64 | 3.801 | 3.801 |
-| us_live_cattle_fut | float64 | 123.525 | 123.225 |
-| us_ppi_ocean_freight | float64 | 307.2 | 307.2 |
-| us_soybean | float64 | 333.7771 | 333.7771 |
-| us_soybean_meal | float64 | 344.7295 | 344.7295 |
-| us_wti | float64 | nan | 46.31 |
-| au_beef_price_yoy_pct | float64 | nan | nan |
-| au_eyci_yoy_pct | float64 | nan | nan |
-| au_heavy_steer_yoy_pct | float64 | nan | nan |
-| kr_base_rate_yoy_pct | float64 | nan | nan |
-| kr_ccsi_yoy_pct | float64 | nan | nan |
-| kr_cpi_beef_dom_yoy_pct | float64 | 2.177 | 2.177 |
-| kr_cpi_beef_imp_yoy_pct | float64 | 3.3528 | 3.3528 |
-| kr_cpi_diesel_yoy_pct | float64 | nan | nan |
-| kr_cpi_dineout_yoy_pct | float64 | nan | nan |
-| kr_cpi_dineout_beef_yoy_pct | float64 | nan | nan |
-| kr_cpi_food_yoy_pct | float64 | 2.6413 | 2.6413 |
-| kr_cpi_pork_yoy_pct | float64 | -6.7032 | -6.7032 |
-| kr_cpi_total_yoy_pct | float64 | 0.793 | 0.793 |
-| kr_esi_yoy_pct | float64 | nan | nan |
-| kr_fx_aud_yoy_pct | float64 | -5.6696 | -5.7756 |
-| kr_impi_beef_krw_yoy_pct | float64 | 14.5152 | 14.5152 |
-| kr_impi_beef_lc_yoy_pct | float64 | 8.8716 | 8.8716 |
-| kr_ppi_cold_storage_yoy_pct | float64 | nan | nan |
-| kr_ppi_food_yoy_pct | float64 | nan | nan |
-| kr_ppi_ocean_freight_yoy_pct | float64 | nan | nan |
-| kr_ppi_road_freight_yoy_pct | float64 | nan | nan |
-| kr_precip_yoy_pct | float64 | nan | nan |
-| kr_retail_cvs_yoy_pct | float64 | nan | nan |
-| kr_retail_dept_yoy_pct | float64 | nan | nan |
-| kr_retail_food_yoy_pct | float64 | nan | nan |
-| kr_retail_hypermarket_yoy_pct | float64 | nan | nan |
-| kr_service_food_yoy_pct | float64 | nan | nan |
-| kr_temp_avg_yoy_pct | float64 | nan | nan |
-| kr_temp_max_yoy_pct | float64 | nan | nan |
-| us_beef_cold_storage_yoy_pct | float64 | 1.6881 | 1.6881 |
-| us_beef_production_wk_yoy_pct | float64 | -12.7517 | -12.7517 |
-| us_beef_steak_price_yoy_pct | float64 | nan | nan |
-| us_cattle_slaughter_wk_yoy_pct | float64 | -11.2897 | -11.2897 |
-| us_corn_yoy_pct | float64 | nan | nan |
-| us_corn_fut_yoy_pct | float64 | 6.3694 | 7.5779 |
-| us_diesel_yoy_pct | float64 | nan | nan |
-| us_fed_steer_yoy_pct | float64 | nan | nan |
-| us_feeder_cattle_fut_yoy_pct | float64 | -1.0533 | -1.9079 |
-| us_food_ppi_yoy_pct | float64 | nan | nan |
-| us_ground_beef_price_yoy_pct | float64 | nan | nan |
-| us_live_cattle_fut_yoy_pct | float64 | 0.1419 | 0.2237 |
-| us_ppi_ocean_freight_yoy_pct | float64 | nan | nan |
-| us_soybean_yoy_pct | float64 | nan | nan |
-| us_soybean_meal_yoy_pct | float64 | nan | nan |
-| us_wti_yoy_pct | float64 | nan | nan |
 
 #### `meatbox_universe.csv`
 - **총 행(Row) 수**: 약 32행

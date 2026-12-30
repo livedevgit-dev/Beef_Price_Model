@@ -22,7 +22,7 @@
 | **A. 일별** | 매 영업일 | 미트박스 B2B 도매가 | `run_daily_update.py` (기본) | `master_price_data.csv`, `dashboard_ready_data.csv` |
 | **A-한우** | 매 영업일 | EKAPE 한우 경락+두수 / KAMIS 한우 도/소매 | `run_daily_update.py` (기본) | `han_auction_raw.csv`, `kamis_hanwoo_raw.csv`, `hanwoo_dashboard_ready.csv` |
 | **B. 일별 (외부)** | 매 영업일 | USDA 부위별·프라이멀, 환율 | `run_daily_update.py --full` 또는 개별 수집기 | `usda_beef_history.parquet`, `usda_primal_history.csv`, `exchange_rate_data.xlsx` |
-| **B-거시** | 일/월 (외부) | FRED(옥수수·WTI·Food PPI), ECOS(기준금리·CPI·PPI) | `run_daily_update.py --full` 또는 개별 수집기 (키 없으면 skip) | `macro_indicators_raw.csv`, `macro_indicators_daily.csv`, `macro_dashboard_ready.csv` |
+| **B-거시** | 일/월 (외부) | FRED(옥수수·WTI·Food PPI), ECOS(기준금리·CPI·PPI) | `run_daily_update.py --full` 또는 개별 수집기 (키 없으면 skip) | `macro_indicators_raw.csv`, `macro_indicators_daily.csv` |
 | **C. 월별** | 월 1회 이상 (재시도 포함) | KMTA 수입량, KMTA 재고 | `--full` 또는 월별 수집기 단독 실행 | `master_import_volume.csv`, `beef_stock_data.xlsx` |
 | **C-보완** | 월별 공백 시 | 식약처 검역 실적 (수입량 잠정) | `crawl_imp_food_safety.py` | `master_import_volume.csv` (동일 파일 병합) |
 | **D. 수동** | 필요 시 | 한국 도매가 수기, 숏플레이트 이력 | 엑셀/CSV 직접 입력 | `manual_kor_price.csv` 등 |
@@ -191,7 +191,6 @@ crawl_han_auction_api → collect_kamis_hanwoo → preprocess_hanwoo
 |------|------|--------|
 | Raw | `0_raw/macro_indicators_raw.csv` | `date, country, indicator_id, indicator_name, value, unit, freq, source` (FRED+ECOS 공유) |
 | Processed | `1_processed/macro_indicators_daily.csv` | 위 + `ma30, yoy_pct, mom_pct` (일별 ffill) |
-| Dashboard | `2_dashboard/macro_dashboard_ready.csv` | wide: `date` × 지표값 + `<id>_yoy_pct` — 가격 데이터와 `date` 기준 merge |
 
 - `country`: `US` / `KR`, `source`: `FRED` / `ECOS`
 - **월별 지표의 `date` 는 해당 월 1일(`YYYY-MM-01`)로 통일** (FRED 월별 규약과 정합). 일별(WTI)은 관측일 그대로.
