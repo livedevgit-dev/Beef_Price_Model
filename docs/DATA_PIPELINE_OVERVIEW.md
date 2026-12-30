@@ -55,8 +55,8 @@
 
 | 모드 | 명령 | 포함 수집·전처리 |
 |---|---|---|
-| **기본(price-only)** | `python src/run_daily_update.py` | 미트박스(필수) + 한우(EKAPE+KAMIS) + 각 전처리 + 스키마 + GAP리포트 |
-| **전체(full)** | `python src/run_daily_update.py --full` | [1]일별 6종 [2]월별 3종 [2-1]거시 3종(FRED/ECOS/KMA) → [3]USDA전처리 [4]미트박스전처리 [5]한우전처리 [5-1]거시전처리 [6]스키마 |
+| **기본(price-only)** | `python src/run_daily_update.py` | 미트박스(필수) + 환율 + 한우(EKAPE+KAMIS)·돼지(KAMIS) + 각 전처리 + 스키마 + GAP리포트 |
+| **전체(full)** | `python src/run_daily_update.py --full` | [1]일별 7종 [2]월별 4종 [2-1]거시·해외 9종(FRED/ECOS/KMA/MLA/Yahoo/NASS 2종/FAS 2종) → [3]USDA전처리 [4]미트박스전처리 [5]한우전처리 [5-1]거시전처리 [5-2]삼겹양지 분석·예측 [6]스키마 → 커밋 → 저장소 정리(git gc) |
 | **월별(monthly)** | `python src/run_daily_update.py --monthly` | KMTA 수입량(+`--with-stock` 시 재고) + 수입 공백 시 식약처 보완 + GAP |
 | **검증만** | `python src/run_daily_update.py --gap-check` | 수집 없이 데이터 최신성 GAP 리포트만 |
 
@@ -100,9 +100,11 @@
 
 | 페이지 | 데이터 |
 |---|---|
-| 01 Price / 02 Import / 03 Inventory / 04 Backtesting / 05 USDA | 미트박스·수입·재고·USDA |
-| 06 Hanwoo | `hanwoo_dashboard_ready.csv` (EKAPE 경락 + KAMIS 부위별 도/소매) |
-| 07 Macro | `macro_indicators_daily.csv` (금리·물가·사료·유가·심리·기후) |
+| Home | 예측·공급 경보·거시·품목 전환 요약 |
+| 01 가격 / 02 수입 / 03 재고 / 04 USDA | 미트박스·수입량·재고·`processed_usda_cost.csv` |
+| 05 한우 시장 | `hanwoo_dashboard_ready.csv` (EKAPE 경락 + KAMIS 부위별 소매) |
+| 06 거시환경 | `macro_indicators_daily.csv` (금리·물가·사료·유가·심리·기후) |
+| 07 삼겹양지 예측 / 08 백테스팅 | `samgyup_forecast.csv` 등 / 삼겹양지 통합 시계열·USDA Plate·환율 |
 
 실행: `streamlit run src/Home.py`
 
@@ -130,7 +132,19 @@ python src/run_daily_update.py --monthly  # 매월 10·20일
 
 ---
 
-## 7. 변경 이력
+## 7. 저장 방식 — 왜 DB 나 전면 Parquet 이 아닌가 (2026-12-30 실측)
+
+데이터를 git 으로 배포(Streamlit Cloud)하므로 '한 번 갱신할 때 저장소가 얼마나 느는가'가 핵심이다.
+정리(`git gc`) 후 1회 갱신당 증가량: **CSV 1~3KB, Parquet 54~103KB** (한우 경락·USDA 원가·거시 등 큰 파일 5종). 읽기 속도도 차이가 없었다.
+
+- 기본은 CSV 유지. 단일 바이너리 DB(SQLite 등)는 한 줄만 바뀌어도 파일 전체가 바뀌므로 같은 이유로 부적합
+- 예외: `usda_beef_history` 는 50MB 를 넘어 GitHub 파일 한도(100MB)에 다가가므로 Parquet
+- 저장소가 커지던 원인은 형식이 아니라 정리 부족 → `--full` 끝에서 자동 `git gc`
+
+---
+
+## 8. 변경 이력
 | 날짜 | 내용 |
 |------|------|
+| 2026-12-30 | 저장 방식 실측 결과, 모드·화면 목록 현행화, 저장소 자동 정리 |
 | 2026-06-17 | 데이터 파이프라인 전체 지도 신규 작성 (주기·실행방법·백필vs증분·수동항목 정리) |

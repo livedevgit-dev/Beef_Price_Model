@@ -38,6 +38,7 @@ GIT_PIPELINE_PATHS = [
     "data/0_raw",
     "data/1_processed",
     "data/2_dashboard",
+    "data/3_reports/analysis",   # 2026-12-30: --full 의 지표 스크리닝 등 분석 산출물 (매 실행 미커밋으로 남던 문제)
     "data/3_reports/ml",         # 2026-12-01: 월간 ML 산출물·예측 이력 로그(forecast_log.csv)도 자동 커밋 → 성적 추적 가능
     "docs/DATA_DICTIONARY.md",
 ]
@@ -102,6 +103,21 @@ def _git_available() -> bool:
         return r.returncode == 0
     except (OSError, subprocess.TimeoutExpired):
         return False
+
+
+def _git_compact() -> None:
+    """매 실행 통째로 다시 쓰는 CSV 는 정리(gc) 전까지 판마다 수 MB 씩 쌓이고, 정리하면 판당 수 KB 로 줄어든다.
+    gc.auto 는 객체 '개수' 기준이라 큰 파일 위주인 이 저장소에서는 거의 발동하지 않아(2026-12-30: 284MB → 72MB) 전체 갱신 때 직접 실행.
+    실패해도 데이터·종료 코드에는 영향 없음."""
+    if not (PROJECT_ROOT / ".git").is_dir() or not _git_available():
+        return
+    start = time.time()
+    try:
+        r = subprocess.run(["git", "gc", "--quiet"], cwd=PROJECT_ROOT, capture_output=True, text=True, timeout=600)
+        ok = r.returncode == 0
+    except (OSError, subprocess.TimeoutExpired):
+        ok = False
+    print(f"[Git] 저장소 정리 {'완료' if ok else '건너뜀 (다음 전체 갱신 때 재시도)'} ({time.time() - start:.1f}초)")
 
 
 def _try_git_commit_and_push(
@@ -932,6 +948,8 @@ def main():
             do_commit=not args.no_commit and mode_label != "gap-check",
             do_push=want_push,
         )
+        if args.full and not args.no_commit:
+            _git_compact()
     raise SystemExit(0 if fail == 0 else 1)
 
 
