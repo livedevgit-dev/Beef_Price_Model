@@ -43699,7 +43699,7 @@
 2026-12-27,KR,kr_fx_aud,원/호주달러 환율(매매기준율),870.03,원,D,ECOS,870.6587,-11.128,-2.3042
 2026-12-28,KR,kr_fx_aud,원/호주달러 환율(매매기준율),869.41,원,D,ECOS,869.954,-11.1914,-2.3738
 2026-12-29,KR,kr_fx_aud,원/호주달러 환율(매매기준율),870.19,원,D,ECOS,869.2753,-10.1378,-2.2862
-2026-12-30,KR,kr_fx_aud,원/호주달러 환율(매매기준율),870.19,원,D,ECOS,868.5763,-9.3477,-2.3531
+2026-12-30,KR,kr_fx_aud,원/호주달러 환율(매매기준율),865.79,원,D,ECOS,868.4297,-9.806,-2.8469
 2019-01-01,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),96.96,2020=100,M,ECOS,97.0373,14.5152,-0.0824
 2019-01-02,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),96.96,2020=100,M,ECOS,97.0347,14.5152,-0.0824
 2019-01-03,KR,kr_impi_beef_krw,수입물가지수 — 쇠고기(원화기준),96.96,2020=100,M,ECOS,97.032,14.5152,-0.0824
@@ -102078,9 +102078,9 @@
 2026-12-25,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.75,US cents/bushel,D,YAHOO,441.1417,-0.9444,1.3644
 2026-12-26,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.75,US cents/bushel,D,YAHOO,441.3417,-0.9444,1.3644
 2026-12-27,US,us_corn_fut,CBOT Corn Futures (근월물 연속),437.5,US cents/bushel,D,YAHOO,441.0333,-2.7778,-2.0705
-2026-12-28,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.25,US cents/bushel,D,YAHOO,440.9833,0.6783,-0.3358
-2026-12-29,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.25,US cents/bushel,D,YAHOO,441.1417,1.0783,1.0783
-2026-12-30,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.25,US cents/bushel,D,YAHOO,441.1167,1.1357,-0.1682
+2026-12-28,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.75,US cents/bushel,D,YAHOO,441.0,0.7914,-0.2238
+2026-12-29,US,us_corn_fut,CBOT Corn Futures (근월물 연속),444.5,US cents/bushel,D,YAHOO,441.1333,0.9081,0.9081
+2026-12-30,US,us_corn_fut,CBOT Corn Futures (근월물 연속),444.5,US cents/bushel,D,YAHOO,441.0833,0.9654,-0.3363
 2019-01-07,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",3.013,USD/gallon,W,FRED,,,
 2019-01-08,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",3.013,USD/gallon,W,FRED,,,
 2019-01-09,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",3.013,USD/gallon,W,FRED,,,
@@ -110835,9 +110835,9 @@
 2026-12-25,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),329.325,US cents/lb,D,YAHOO,324.1392,-4.8675,0.5496
 2026-12-26,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),329.325,US cents/lb,D,YAHOO,324.1992,-4.8675,0.5496
 2026-12-27,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),329.175,US cents/lb,D,YAHOO,324.1317,-4.9108,-0.6114
-2026-12-28,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),321.575,US cents/lb,D,YAHOO,323.8108,-7.3271,-2.9061
-2026-12-29,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),321.575,US cents/lb,D,YAHOO,323.5942,-8.0031,-1.9813
-2026-12-30,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),321.575,US cents/lb,D,YAHOO,323.1833,-8.187,-3.6912
+2026-12-28,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),326.725,US cents/lb,D,YAHOO,323.9825,-5.8429,-1.3511
+2026-12-29,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),326.725,US cents/lb,D,YAHOO,323.9375,-6.5298,-0.4115
+2026-12-30,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),326.725,US cents/lb,D,YAHOO,323.6983,-6.7166,-2.1488
 2019-01-01,US,us_food_ppi,PPI: Processed Foods and Feeds,206.2,Index 1982=100,M,FRED,,,
 2019-01-02,US,us_food_ppi,PPI: Processed Foods and Feeds,206.2,Index 1982=100,M,FRED,,,
 2019-01-03,US,us_food_ppi,PPI: Processed Foods and Feeds,206.2,Index 1982=100,M,FRED,,,
@@ -119598,9 +119598,9 @@
 2026-12-25,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),222.575,US cents/lb,D,YAHOO,219.375,-3.1546,-0.3358
 2026-12-26,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),222.575,US cents/lb,D,YAHOO,219.35,-3.1546,-0.3358
 2026-12-27,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),222.975,US cents/lb,D,YAHOO,219.3042,-2.9805,-0.6129
-2026-12-28,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),226.275,US cents/lb,D,YAHOO,219.3683,-1.1468,0.858
-2026-12-29,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),226.275,US cents/lb,D,YAHOO,219.4608,-2.1196,1.2416
-2026-12-30,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),226.275,US cents/lb,D,YAHOO,219.5133,-2.4677,0.7009
+2026-12-28,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),222.6,US cents/lb,D,YAHOO,219.2458,-2.7523,-0.78
+2026-12-29,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),222.6,US cents/lb,D,YAHOO,219.2158,-3.7093,-0.4027
+2026-12-30,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),222.6,US cents/lb,D,YAHOO,219.1458,-4.0517,-0.9346
 2019-01-01,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),307.2,Index Jun 1988=100,M,FRED,,,
 2019-01-02,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),307.2,Index Jun 1988=100,M,FRED,,,
 2019-01-03,US,us_ppi_ocean_freight,PPI: Deep Sea Freight Transportation (해상 화물운임),307.2,Index Jun 1988=100,M,FRED,,,

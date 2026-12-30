@@ -44503,11 +44503,13 @@
 2026-12-28,KR,kr_precip,일강수량(전국대표),0.1,mm,D,KMA
 2026-12-28,KR,kr_temp_avg,평균기온(전국대표),1.82,°C,D,KMA
 2026-12-28,KR,kr_temp_max,최고기온(전국대표),6.28,°C,D,KMA
-2026-12-28,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.25,US cents/bushel,D,YAHOO
+2026-12-28,US,us_corn_fut,CBOT Corn Futures (근월물 연속),445.75,US cents/bushel,D,YAHOO
 2026-12-28,US,us_diesel,"US Diesel Sales Price (EIA, 주별)",4.708,USD/gallon,W,FRED
-2026-12-28,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),321.575,US cents/lb,D,YAHOO
-2026-12-28,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),226.275,US cents/lb,D,YAHOO
+2026-12-28,US,us_feeder_cattle_fut,CME Feeder Cattle Futures (근월물 연속),326.725,US cents/lb,D,YAHOO
+2026-12-28,US,us_live_cattle_fut,CME Live Cattle Futures (근월물 연속),222.6,US cents/lb,D,YAHOO
 2026-12-29,KR,kr_fx_aud,원/호주달러 환율(매매기준율),870.19,원,D,ECOS
 2026-12-29,KR,kr_precip,일강수량(전국대표),0.0,mm,D,KMA
 2026-12-29,KR,kr_temp_avg,평균기온(전국대표),1.04,°C,D,KMA
 2026-12-29,KR,kr_temp_max,최고기온(전국대표),5.92,°C,D,KMA
+2026-12-29,US,us_corn_fut,CBOT Corn Futures (근월물 연속),444.5,US cents/bushel,D,YAHOO
+2026-12-30,KR,kr_fx_aud,원/호주달러 환율(매매기준율),865.79,원,D,ECOS

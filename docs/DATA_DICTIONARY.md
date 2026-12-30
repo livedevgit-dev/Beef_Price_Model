@@ -114,7 +114,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 
 ## 부록: 자동생성 컬럼 스키마
 
-> 마지막 갱신: 2026-12-30 08:33
+> 마지막 갱신: 2026-12-30 15:15
 > `python src/utils/extract_data_schema.py` 또는 `python src/run_daily_update.py` 파이프라인에서 자동 갱신
 
 ### 폴더: `0_raw/`
@@ -141,7 +141,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | 비고 | float64 | nan | nan |
 
 #### `exchange_rate_data.xlsx`
-- **총 행(Row) 수**: 약 5504행
+- **총 행(Row) 수**: 약 5505행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -240,7 +240,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | source | object | KCS | KCS |
 
 #### `macro_indicators_raw.csv`
-- **총 행(Row) 수**: 약 44512행
+- **총 행(Row) 수**: 약 44514행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -318,35 +318,35 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | unit_value_usd_kg | float64 | 3.4849 | 6.4181 |
 | source | object | FAS_GATS | FAS_GATS |
 
-#### `usda_beef_history.csv`
-- **총 행(Row) 수**: 약 175698행
+#### `usda_beef_history.parquet`
+- **총 행(Row) 수**: 약 175010행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
-| report_date | object | 12/29/2026 | 12/29/2026 |
-| narrative | float64 | nan | nan |
-| trend | float64 | nan | nan |
-| item_description | object | Brisket, deckle-off, bnls (120  1) | Brisket, point/off, bnls (120A  3) |
-| number_trades | float64 | 31.0 | 7.0 |
-| total_pounds | object | 88,842 | 2,342 |
-| price_range_low | float64 | 427.98 | 652.0 |
-| price_range_high | float64 | 498.0 | 743.0 |
-| weighted_average | float64 | 442.29 | 707.51 |
-| report_title | object | National Daily Boxed Beef Cutout & Boxed Beef Cuts - Negotiated Sales - PM (PDF) (LM_XB403) | National Daily Boxed Beef Cutout & Boxed Beef Cuts - Negotiated Sales - PM (PDF) (LM_XB403) |
-| slug_name | object | AMS_2453 | AMS_2453 |
-| slug_id | int64 | 2453 | 2453 |
-| office_name | object | Des Moines, IA | Des Moines, IA |
-| office_code | object | LS-NW | LS-NW |
-| office_city | object | Des Moines | Des Moines |
-| office_state | object | IA | IA |
-| market_location_name | object | Des Moines, IA | Des Moines, IA |
-| market_location_city | object | Des Moines | Des Moines |
-| market_location_state | object | IA | IA |
-| market_type | object | Direct Livestock - LMR Beef | Direct Livestock - LMR Beef |
-| market_type_category | object | Direct Livestock - LMR Beef | Direct Livestock - LMR Beef |
-| published_date | object | 12/29/2026 14:42:30 | 12/29/2026 14:42:30 |
-| grade | object | Choice | Choice |
-| trim_description | float64 | nan | nan |
+| report_date | string | 01/02/2019 | 01/02/2019 |
+| narrative | string | <NA> | <NA> |
+| trend | string | <NA> | <NA> |
+| item_description | string | Brisket, deckle-off, bnls (120  1) | Brisket, point/off, bnls (120A  3) |
+| number_trades | float64 | 32.0 | 9.0 |
+| total_pounds | string | 124,354 | 5,498 |
+| price_range_low | string | 280.00 | 490.00 |
+| price_range_high | string | 310.00 | 555.20 |
+| weighted_average | string | 291.82 | 509.30 |
+| report_title | string | National Daily Boxed Beef Cutout & Boxed Beef Cuts - Negotiated Sales - PM (PDF) (LM_XB403) | National Daily Boxed Beef Cutout & Boxed Beef Cuts - Negotiated Sales - PM (PDF) (LM_XB403) |
+| slug_name | string | AMS_2453 | AMS_2453 |
+| slug_id | Int64 | 2453 | 2453 |
+| office_name | string | Des Moines, IA | Des Moines, IA |
+| office_code | string | LS-NW | LS-NW |
+| office_city | string | Des Moines | Des Moines |
+| office_state | string | IA | IA |
+| market_location_name | string | Des Moines, IA | Des Moines, IA |
+| market_location_city | string | Des Moines | Des Moines |
+| market_location_state | string | IA | IA |
+| market_type | string | Direct Livestock - LMR Beef | Direct Livestock - LMR Beef |
+| market_type_category | string | Direct Livestock - LMR Beef | Direct Livestock - LMR Beef |
+| published_date | string | 01/02/2019 14:59:12 | 01/02/2019 14:59:12 |
+| grade | string | Choice | Choice |
+| trim_description | string | <NA> | <NA> |
 
 #### `usda_primal_history.csv`
 - **총 행(Row) 수**: 약 39137행
