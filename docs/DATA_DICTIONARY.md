@@ -114,7 +114,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 
 ## 부록: 자동생성 컬럼 스키마
 
-> 마지막 갱신: 2026-12-30 17:10
+> 마지막 갱신: 2026-12-31 08:38
 > `python src/utils/extract_data_schema.py` 또는 `python src/run_daily_update.py` 파이프라인에서 자동 갱신
 
 ### 폴더: `0_raw/`
@@ -167,7 +167,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | unit | int64 | 1 | 1 |
 
 #### `han_auction_raw.csv`
-- **총 행(Row) 수**: 약 380015행
+- **총 행(Row) 수**: 약 380232행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -190,7 +190,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | head_count | int64 | 18 | 28 |
 
 #### `kamis_hanwoo_raw.csv`
-- **총 행(Row) 수**: 약 51115행
+- **총 행(Row) 수**: 약 51134행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -206,7 +206,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | price | float64 | nan | nan |
 
 #### `kamis_pork_raw.csv`
-- **총 행(Row) 수**: 약 14605행
+- **총 행(Row) 수**: 약 14610행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -292,17 +292,17 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | data_source | object | KMTA | KMTA |
 
 #### `meatbox_item_ids.csv`
-- **총 행(Row) 수**: 약 167행
+- **총 행(Row) 수**: 약 171행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
 | part_name | object | BBQ등갈비-미국 / 엑셀(86M) | BBQ등갈비-미국 / 오마하(960A) |
 | grade | object | 언그레이드 | 언그레이드 |
 | keeping | object | 냉동 | 냉동 |
-| sise_seq | int64 | 49142784 | 49146919 |
+| sise_seq | int64 | 49159167 | 49163302 |
 | last_price | int64 | 12600 | 13120 |
 | first_seen | object | 2026-12-30 | 2026-12-30 |
-| last_seen | object | 2026-12-30 | 2026-12-30 |
+| last_seen | object | 2026-12-31 | 2026-12-31 |
 | item_kind_cd | object | A000 | A000 |
 | item_cat_seq | int64 | 50 | 50 |
 | origin_cd | object | E002 | E002 |
@@ -310,6 +310,21 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | grade_cd | object | D032 | D032 |
 | keeping_cd | object | F002 | F002 |
 | est_no | object | 86M | 960A |
+
+#### `meatbox_recovered_rows.csv`
+- **총 행(Row) 수**: 약 717행
+
+| 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
+|---|---|---|---|
+| date | object | 2026-11-10 | 2026-11-10 |
+| part_name | object | BBQ등갈비-미국 / 엑셀(86M) | LA갈비-미국 / 샘케인/STX(337) |
+| country | object | 미국 | 미국 |
+| wholesale_price | float64 | 14280.0 | 24580.0 |
+| brand | object | - | - |
+| grade | object | 언그레이드 | 언그레이드 |
+| sise_seq | int64 | 49142784 | 49152085 |
+| recovered_on | object | 2026-12-31 | 2026-12-31 |
+| source | object | getSiseChartInfoList(year).marketPrice | getSiseChartInfoList(year).marketPrice |
 
 #### `us_cattle_on_feed.csv`
 - **총 행(Row) 수**: 약 286행
@@ -419,7 +434,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | quota_status | object | none | none |
 
 #### `han_auction_daily.csv`
-- **총 행(Row) 수**: 약 380015행
+- **총 행(Row) 수**: 약 380232행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -477,7 +492,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | mom_pct | float64 | nan | nan |
 
 #### `master_price_data.csv`
-- **총 행(Row) 수**: 약 76681행
+- **총 행(Row) 수**: 약 77562행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -655,7 +670,7 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 ### 폴더: `2_dashboard/`
 
 #### `dashboard_ready_data.csv`
-- **총 행(Row) 수**: 약 91317행
+- **총 행(Row) 수**: 약 91418행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
@@ -703,11 +718,11 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | korea_base | float64 | 4065.8 | 4678.1 |
 
 #### `hanwoo_dashboard_ready.csv`
-- **총 행(Row) 수**: 약 170052행
+- **총 행(Row) 수**: 약 170154행
 
 | 컬럼명 | 데이터 타입 | 샘플 데이터 1 | 샘플 데이터 2 |
 |---|---|---|---|
-| date | object | 2026-07-03 | 2026-07-06 |
+| date | object | 2026-07-06 | 2026-07-07 |
 | period_days | int64 | 1 | 1 |
 | source | object | ekape_auction | ekape_auction |
 | grade | int64 | 1 | 1 |
@@ -716,13 +731,13 @@ Yahoo Finance / 한국은행   → exchange_rate_data.xlsx
 | market_name | object | 관성 | 관성 |
 | is_national_total | bool | False | False |
 | is_regional_total | bool | False | False |
-| price_won_per_kg | float64 | 19927.0 | 14250.0 |
-| head_count | int64 | 7 | 2 |
+| price_won_per_kg | float64 | 14250.0 | 19757.0 |
+| head_count | int64 | 2 | 39 |
 | part | object | 전체(도체) | 전체(도체) |
 | country_name | float64 | nan | nan |
 | origin | object | 국내산 | 국내산 |
-| ma7 | float64 | 19012.6 | 18562.6 |
-| ma30 | float64 | 18764.285714285717 | 18523.2 |
+| ma7 | float64 | 18562.6 | 18620.8 |
+| ma30 | float64 | 18523.2 | 18581.95238095238 |
 | is_outlier | bool | False | False |
 
 #### `meatbox_universe.csv`
